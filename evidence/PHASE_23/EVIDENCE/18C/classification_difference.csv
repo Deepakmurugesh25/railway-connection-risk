@@ -1,0 +1,2 @@
+earlier_horizon,eva,arrival_event_id,departure_event_id,feature_group,algorithm,risk_score_early,risk_score_15,threshold_early,threshold_15,predicted_label_early,predicted_label_15,margin_early,margin_15,both_margins_within_tolerance
+30,08000152,-7324985626915628890-2501310831-11,-2013517440059942356-2501310904-16,C_upstream_schedule,Random_Forest,0.25760670206781155,0.25760670206781161,0.25760670206781161,0.25760670206781155,0,1,-5.5511151231257827e-17,5.5511151231257827e-17,True

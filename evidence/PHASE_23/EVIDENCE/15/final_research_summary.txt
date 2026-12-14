@@ -1,0 +1,157 @@
+FINAL THESIS RESEARCH SUMMARY
+======================================================================
+Evidence consolidation; not academic approval or external validation.
+
+DATASET SELECTION FUNNEL
+                               stage  records
+  Unique train event outcome records  1543350
+               Candidate connections   270170
+Eligible timing-based proxy outcomes   244891
+             ML-selected connections    47153
+                Training connections    27663
+              Validation connections     9022
+                    Test connections    10468
+
+ML selected share of eligible proxy outcomes: 19.25%
+
+CHRONOLOGICAL PARTITIONS
+ partition  connections  positive_proxy_labels  positive_rate    first_prediction     last_prediction
+     train        27663                   3096       0.111918 2025-01-08 00:02:00 2025-01-21 17:11:00
+validation         9022                   1103       0.122257 2025-01-22 00:02:00 2025-01-26 17:27:00
+      test        10468                   1064       0.101643 2025-01-27 00:02:00 2025-01-31 23:38:00
+
+PRIMARY MODEL
+C_upstream_schedule__Random_Forest
+Test AP: 0.393821
+Test ROC-AUC: 0.828099
+Test accuracy: 0.851165
+Test F1: 0.428886
+Test precision: 0.351562
+Test recall: 0.549812
+No-skill AP reference: 0.101643
+Majority-class accuracy: 0.898357
+TN=8325, FP=1079, FN=479, TP=585
+
+TEST MODEL COMPARISON (DESCRIPTIVE ONLY)
+         experiment           algorithm  average_precision  roc_auc       f1
+C_upstream_schedule       Random_Forest           0.393821 0.828099 0.428886
+C_upstream_schedule             XGBoost           0.392822 0.831385 0.431708
+    D_network_aware             XGBoost           0.390871 0.830994 0.427632
+         A_baseline       Random_Forest           0.388834 0.827665 0.431432
+  B_station_network       Random_Forest           0.386965 0.824383 0.436423
+    D_network_aware       Random_Forest           0.382980 0.823181 0.421201
+  B_station_network             XGBoost           0.379332 0.822652 0.421834
+         A_baseline             XGBoost           0.374941 0.821778 0.416286
+C_upstream_schedule Logistic_Regression           0.369868 0.819753 0.429162
+    D_network_aware Logistic_Regression           0.365096 0.816138 0.423709
+  B_station_network Logistic_Regression           0.356399 0.813743 0.418840
+         A_baseline Logistic_Regression           0.355288 0.813566 0.417633
+
+PAIRED NETWORK COMPARISONS (EXPLORATORY)
+          algorithm enhanced_experiment reference_experiment  delta_average_precision  lower_95_percentile  upper_95_percentile  interval_contains_zero
+Logistic_Regression   B_station_network           A_baseline                 0.001111            -0.000387             0.002431                    True
+Logistic_Regression C_upstream_schedule           A_baseline                 0.014580             0.009512             0.018934                   False
+Logistic_Regression     D_network_aware           A_baseline                 0.009808            -0.004648             0.027935                    True
+Logistic_Regression     D_network_aware  C_upstream_schedule                -0.004772            -0.017163             0.009688                    True
+      Random_Forest   B_station_network           A_baseline                -0.001869            -0.004900             0.003618                    True
+      Random_Forest C_upstream_schedule           A_baseline                 0.004986            -0.009015             0.016796                    True
+      Random_Forest     D_network_aware           A_baseline                -0.005854            -0.023380             0.014255                    True
+      Random_Forest     D_network_aware  C_upstream_schedule                -0.010841            -0.018668            -0.001919                   False
+            XGBoost   B_station_network           A_baseline                 0.004391            -0.000288             0.007979                    True
+            XGBoost C_upstream_schedule           A_baseline                 0.017881            -0.000732             0.032539                    True
+            XGBoost     D_network_aware           A_baseline                 0.015930            -0.004984             0.032669                    True
+            XGBoost     D_network_aware  C_upstream_schedule                -0.001951            -0.005547             0.001493                    True
+
+TEST RISK CATEGORIES
+               connections  missed_connections  mean_risk_score  observed_missed_percentage  connection_percentage partition
+risk_category                                                                                                               
+Low                   4392                  85         0.044579                    1.935337              41.956439      test
+Medium                4412                 394         0.104709                    8.930190              42.147497      test
+High                  1664                 585         0.312361                   35.156250              15.896064      test
+
+SMALL-DELAY SCENARIOS
+ arrival_delay_minutes  connections  simulated_missed_connections  simulated_feasible_connections  simulated_missed_percentage  minimum_transfer_minutes
+                     0        10468                             0                           10468                     0.000000                         5
+                     1        10468                           592                            9876                     5.655331                         5
+                     2        10468                           802                            9666                     7.661444                         5
+                     3        10468                          1018                            9450                     9.724876                         5
+                     4        10468                          1776                            8692                    16.965992                         5
+                     5        10468                          1922                            8546                    18.360718                         5
+                    10        10468                          4123                            6345                    39.386702                         5
+                    15        10468                          5977                            4491                    57.097822                         5
+                    30        10468                          9586                             882                    91.574322                         5
+
+CONDITIONAL DOWNSTREAM CONSEQUENCES
+ simulated_arrival_delay  simulated_missed_connections  alternatives_identified  mean_extra_wait_minutes  median_extra_wait_minutes  maximum_extra_wait_minutes  alternatives_not_identified  alternative_coverage_percentage
+                       1                           592                      539                62.332096                       60.0                       120.0                           53                        91.047297
+                       2                           802                      711                61.199719                       60.0                       120.0                           91                        88.653367
+                       3                          1018                      912                62.889254                       60.0                       128.0                          106                        89.587426
+                       4                          1776                     1620                65.023457                       60.0                       180.0                          156                        91.216216
+                       5                          1922                     1762                64.317253                       60.0                       180.0                          160                        91.675338
+                      10                          4123                     3760                61.862234                       60.0                       180.0                          363                        91.195731
+                      15                          5977                     5444                63.365724                       60.0                       180.0                          533                        91.082483
+                      30                          9586                     8679                65.256251                       60.0                       180.0                          907                        90.538285
+
+Comparable later scheduled departures: 9,467/10,468 (90.44%)
+Missed proxies with comparable later departures: 953/1,064
+
+RESEARCH QUESTION EVIDENCE (THEMES; VERIFY APPROVED WORDING)
+RQ1: Small delays and connection vulnerability
+Five-minute arrival-delay scenario: 1,922/10,468 infeasible candidate connections (18.36%).
+Controlled simulation with five-minute transfer assumption and on-time departures.
+Evidence: journey_delay_scenarios.csv; journey_transfer_buffer_risk.csv
+
+RQ2: Network-aware versus baseline features
+Upstream AP gains in 3/3 algorithms; full network AP gains in 2/3 algorithms. Primary test AP=0.393821; ROC-AUC=0.828099.
+Chronological holdout; exploratory intervals, not a significance claim.
+Evidence: ml_test_results.csv; paired_network_comparisons.csv
+
+RQ3: Downstream journey consequences and alternatives
+Five-minute scenario: 1,762/1,922 disrupted connections have comparable scheduled alternatives; conditional median departure gap=60.00 minutes.
+Scheduled departure gap, not measured passenger waiting or destination arrival delay.
+Evidence: journey_downstream_impact_summary.csv; journey_alternative_coverage.csv
+
+LIMITATIONS
+- Outcomes represent timing-based connection proxies
+- Eligible connection selection bias
+- Only three pilot stations evaluated
+- Only five chronological test dates
+- Day-block bootstrap intervals are exploratory
+- Dependence may extend across day boundaries
+- Earlier dataset-wide exploratory analysis included test dates
+- Risk scores are not explicitly calibrated
+- Correlated predictors may affect permutation importance
+- Snapshot provenance requires verification
+- No external or unseen-station validation
+- Candidate connections are not passenger counts.
+- Missed outcomes are timing-based proxies.
+- Risk categories are relative score categories.
+- Model scores are not explicitly calibrated.
+- Alternative timetable analysis is retrospective.
+- Comparable scheduled services are not confirmed operated replacement trains.
+- Simulations assume outgoing trains depart on time.
+- Five minutes is an assumed minimum transfer time.
+- Missing alternatives remain unknown.
+- Waiting-time estimates are conditional on coverage.
+- Dataset boundaries may censor later departures.
+- Actual passenger destinations are unknown.
+- Final destination arrival delays are not measured.
+- Selection bias and limited pilot station coverage.
+- ML-eligible connections are a selected subset; report the selection funnel and class imbalance.
+- Hannover dominates the test sample; no unseen-station generalisation claim.
+- No passenger demand, itinerary observations, or observed final journey outcomes.
+- The historical next-departure gap does not prove that the alternative was reachable or operated.
+- Scenario recovery assumes a comparable scheduled train after simulated arrival plus transfer time.
+- No full journey cascade, rerouting policy or train-holding intervention was evaluated.
+- Earlier exploratory analysis included dates later assigned to test; not external validation.
+- Source-time availability and upstream feature provenance require documentation for real-time claims.
+- Figure existence checks do not replace manual review of figure contents.
+- Formal research question wording must be reconciled with the approved thesis proposal.
+
+REPRODUCIBILITY
+Run the numbered scripts in order (11A then 11B before 12).
+Use original datasets and recorded environment; inspect earlier phase assumptions.
+Manifest hashes scripts, earlier text reports and CSV/JSON inputs; Parquet and binary models are listed by size.
+No raw or intermediate datasets, fitted models or existing result files changed by Phase 15.
+PNG figures inventoried: 27 (manual review still required).
+Consistency checks passed: 170

@@ -1,0 +1,30 @@
+{
+  "source": "https://huggingface.co/datasets/piebro/deutsche-bahn-data",
+  "license": "CC BY 4.0 (reported in prior dataset audit; confirm before redistribution)",
+  "files": [
+    {
+      "month": "2025-01",
+      "kind": "plan",
+      "path": "DATASETS/DATASET 1 PLANNED TRAIN  DATASET/data-2025-01 (5).parquet",
+      "sha256": "8268c8138ceeaa67db23018036701d5feea4fba3885428f168b5b924c6dee688"
+    },
+    {
+      "month": "2025-01",
+      "kind": "change",
+      "path": "DATASETS/DATASET 2, CHANGES TRAIN DATASET/data-2025-01.parquet",
+      "sha256": "6cbcdd49a7800d6c5b57f1ef4fc759e48bb2d80960b0dbac5ec3b312b8a70084"
+    },
+    {
+      "month": "2025-02",
+      "kind": "plan",
+      "path": "DATASETS/FEBRUARY_2025/PLAN/data-2025-02.parquet",
+      "sha256": "ae7f4c9de919f5296b1d782ebe8e2e025729891bd257e103a7f5a3c74412aecb"
+    },
+    {
+      "month": "2025-02",
+      "kind": "change",
+      "path": "DATASETS/FEBRUARY_2025/CHANGE/data-2025-02.parquet",
+      "sha256": "1243ab2fb699a79528b818463f2b71289b03716381dc93fe3768298fdc349a49"
+    }
+  ]
+}

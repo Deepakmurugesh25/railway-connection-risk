@@ -1,0 +1,109 @@
+PHASE 18B - EXPLORATORY HORIZON MODEL EVALUATION
+{
+  "fits": 42,
+  "metrics_rows": 84,
+  "horizons_evaluated": [
+    15,
+    30,
+    45
+  ],
+  "unsupported_horizon": 60,
+  "feature_groups": {
+    "A_baseline": [
+      "scheduled_transfer_minutes",
+      "arrival_hour",
+      "departure_hour",
+      "day_of_week",
+      "is_weekend",
+      "is_peak_hour",
+      "hour_sin",
+      "hour_cos"
+    ],
+    "C_upstream_schedule": [
+      "scheduled_transfer_minutes",
+      "arrival_hour",
+      "departure_hour",
+      "day_of_week",
+      "is_weekend",
+      "is_peak_hour",
+      "hour_sin",
+      "hour_cos",
+      "upstream_available",
+      "upstream_sequence_gap",
+      "upstream_scheduled_travel_minutes"
+    ]
+  },
+  "categorical_features": [
+    "eva",
+    "arrival_train_type",
+    "departure_train_type",
+    "platform_group"
+  ],
+  "fixed_parameters": {
+    "Logistic_Regression": {
+      "C": 1.0
+    },
+    "Random_Forest": {
+      "n_estimators": 150,
+      "max_depth": 8,
+      "min_samples_leaf": 10
+    },
+    "XGBoost": {
+      "n_estimators": 150,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    }
+  },
+  "seed": 42,
+  "threshold_rule": "Maximum validation F1; no test threshold tuning",
+  "cohort_design": "Native horizons and paired 15 vs 30/45, matching all three splits",
+  "source_sha256": {
+    "horizon_features.parquet": "4a8b410bb1b181f4afc5fb6a2bfe7bc13150141fb62e0f21ab8c1ed4bc876d9c",
+    "feature_policy.json": "9e758bc2b069c78d65629f7b69305f98a3ca5161c15a024a23c199cc4319f571",
+    "horizon_feature_coverage.csv": "de9ccc0d0e71210636d94c70ac4a016314216dd44546eb97d50ac9645221cbc9"
+  },
+  "limitations": [
+    "Exploratory extension using previously analysed January test dates; no external validation.",
+    "15-minute models newly fitted with fixed parameters and recomputed Phase 18A features; not replacements for Phase 12 frozen models.",
+    "No live operational validation; schedule snapshot availability is a proxy.",
+    "45-minute cohort small; native cohorts differ in composition and prevalence.",
+    "No current delay updates used as predictors.",
+    "AP differences descriptive, no statistical significance or calibrated probability claims."
+  ]
+}
+
+NATIVE TEST RESULTS
+cohort  horizon_minutes       feature_group           algorithm split  connections  positive_proxy_labels  positive_rate  average_precision  roc_auc       f1  precision   recall    brier   tn   fp  fn  tp  threshold
+native               15          A_baseline Logistic_Regression  test        10468                   1064       0.101643           0.356138 0.813614 0.414205   0.311143 0.619361 0.077297 7945 1459 405 659   0.202661
+native               15          A_baseline       Random_Forest  test        10468                   1064       0.101643           0.386624 0.827079 0.430520   0.393916 0.474624 0.075839 8627  777 559 505   0.211671
+native               15          A_baseline             XGBoost  test        10468                   1064       0.101643           0.376811 0.822722 0.409615   0.310798 0.600564 0.075682 7987 1417 425 639   0.188143
+native               15 C_upstream_schedule Logistic_Regression  test        10468                   1064       0.101643           0.369777 0.820037 0.432767   0.367454 0.526316 0.076329 8440  964 504 560   0.249790
+native               15 C_upstream_schedule       Random_Forest  test        10468                   1064       0.101643           0.389221 0.826554 0.427041   0.351795 0.543233 0.075562 8339 1065 486 578   0.188983
+native               15 C_upstream_schedule             XGBoost  test        10468                   1064       0.101643           0.393685 0.831045 0.427009   0.356648 0.531955 0.074628 8383 1021 498 566   0.230508
+native               30          A_baseline Logistic_Regression  test         3663                    576       0.157248           0.376439 0.772648 0.420811   0.376197 0.477431 0.115162 2631  456 301 275   0.295107
+native               30          A_baseline       Random_Forest  test         3663                    576       0.157248           0.388908 0.766386 0.427273   0.379032 0.489583 0.114360 2625  462 294 282   0.240358
+native               30          A_baseline             XGBoost  test         3663                    576       0.157248           0.390589 0.769920 0.415534   0.331269 0.557292 0.114479 2439  648 255 321   0.213709
+native               30 C_upstream_schedule Logistic_Regression  test         3663                    576       0.157248           0.402913 0.780501 0.430152   0.357471 0.539931 0.113430 2528  559 265 311   0.263449
+native               30 C_upstream_schedule       Random_Forest  test         3663                    576       0.157248           0.392801 0.769319 0.431373   0.393419 0.477431 0.114296 2663  424 301 275   0.257607
+native               30 C_upstream_schedule             XGBoost  test         3663                    576       0.157248           0.403520 0.776357 0.434605   0.357623 0.553819 0.113747 2514  573 257 319   0.228485
+native               45          A_baseline Logistic_Regression  test          519                    137       0.263969           0.432286 0.666316 0.488312   0.379032 0.686131 0.180624  228  154  43  94   0.254576
+native               45          A_baseline       Random_Forest  test          519                    137       0.263969           0.435037 0.685157 0.467153   0.350365 0.700730 0.178010  204  178  41  96   0.223445
+native               45          A_baseline             XGBoost  test          519                    137       0.263969           0.443624 0.696927 0.492386   0.377432 0.708029 0.177992  222  160  40  97   0.221186
+native               45 C_upstream_schedule Logistic_Regression  test          519                    137       0.263969           0.431081 0.667214 0.492308   0.379447 0.700730 0.181649  225  157  41  96   0.234267
+native               45 C_upstream_schedule       Random_Forest  test          519                    137       0.263969           0.433698 0.691386 0.479167   0.372470 0.671533 0.176997  227  155  45  92   0.254117
+native               45 C_upstream_schedule             XGBoost  test          519                    137       0.263969           0.436643 0.696985 0.486842   0.347962 0.810219 0.178870  174  208  26 111   0.173004
+
+MATCHED COMPARISONS
+ earlier_horizon       feature_group           algorithm  test_connections    ap_15  ap_earlier  delta_ap_earlier_minus_15  delta_roc_auc
+              30          A_baseline Logistic_Regression              3663 0.376439    0.376439                        0.0            0.0
+              30          A_baseline       Random_Forest              3663 0.388908    0.388908                        0.0            0.0
+              30          A_baseline             XGBoost              3663 0.390589    0.390589                        0.0            0.0
+              30 C_upstream_schedule Logistic_Regression              3663 0.402913    0.402913                        0.0            0.0
+              30 C_upstream_schedule       Random_Forest              3663 0.392801    0.392801                        0.0            0.0
+              30 C_upstream_schedule             XGBoost              3663 0.403520    0.403520                        0.0            0.0
+              45          A_baseline Logistic_Regression               519 0.432286    0.432286                        0.0            0.0
+              45          A_baseline       Random_Forest               519 0.435037    0.435037                        0.0            0.0
+              45          A_baseline             XGBoost               519 0.443624    0.443624                        0.0            0.0
+              45 C_upstream_schedule Logistic_Regression               519 0.431081    0.431081                        0.0            0.0
+              45 C_upstream_schedule       Random_Forest               519 0.433698    0.433698                        0.0            0.0
+              45 C_upstream_schedule             XGBoost               519 0.436643    0.436643                        0.0            0.0

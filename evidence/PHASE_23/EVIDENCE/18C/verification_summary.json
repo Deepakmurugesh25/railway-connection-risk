@@ -1,0 +1,13 @@
+{
+  "source_sha256": {
+    "PHASE_18B_HORIZON_MODELS\\horizon_test_predictions.parquet": "7cef4405c1ef072ba0da2618de0b92714228a5ffd60b9d9a2939016e9222e05b",
+    "PHASE_18B_HORIZON_MODELS\\matched_horizon_comparison.csv": "5e14f6b63c5d3f561c9e4e84884101fcdd4207205ded61fa370ee6c76a88544c",
+    "PHASE_18B_HORIZON_MODELS\\FIGURES\\18B_02_matched_horizon_ap.png": "eb324e5f0d1f45385e4d8f70aa91e35a8a5212aa505e61b78648d16989e6c9b4"
+  },
+  "tolerance": 1e-12,
+  "classification_difference_near_threshold": true,
+  "ap_differences_all_zero": true,
+  "interpretation": "Near-threshold numerical difference consistent with floating-point rounding; no operational or population equivalence claim.",
+  "original_files_modified": false,
+  "model_retraining": false
+}

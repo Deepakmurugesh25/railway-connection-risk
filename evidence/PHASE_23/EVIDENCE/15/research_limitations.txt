@@ -1,0 +1,35 @@
+1. Outcomes represent timing-based connection proxies
+2. Eligible connection selection bias
+3. Only three pilot stations evaluated
+4. Only five chronological test dates
+5. Day-block bootstrap intervals are exploratory
+6. Dependence may extend across day boundaries
+7. Earlier dataset-wide exploratory analysis included test dates
+8. Risk scores are not explicitly calibrated
+9. Correlated predictors may affect permutation importance
+10. Snapshot provenance requires verification
+11. No external or unseen-station validation
+12. Candidate connections are not passenger counts.
+13. Missed outcomes are timing-based proxies.
+14. Risk categories are relative score categories.
+15. Model scores are not explicitly calibrated.
+16. Alternative timetable analysis is retrospective.
+17. Comparable scheduled services are not confirmed operated replacement trains.
+18. Simulations assume outgoing trains depart on time.
+19. Five minutes is an assumed minimum transfer time.
+20. Missing alternatives remain unknown.
+21. Waiting-time estimates are conditional on coverage.
+22. Dataset boundaries may censor later departures.
+23. Actual passenger destinations are unknown.
+24. Final destination arrival delays are not measured.
+25. Selection bias and limited pilot station coverage.
+26. ML-eligible connections are a selected subset; report the selection funnel and class imbalance.
+27. Hannover dominates the test sample; no unseen-station generalisation claim.
+28. No passenger demand, itinerary observations, or observed final journey outcomes.
+29. The historical next-departure gap does not prove that the alternative was reachable or operated.
+30. Scenario recovery assumes a comparable scheduled train after simulated arrival plus transfer time.
+31. No full journey cascade, rerouting policy or train-holding intervention was evaluated.
+32. Earlier exploratory analysis included dates later assigned to test; not external validation.
+33. Source-time availability and upstream feature provenance require documentation for real-time claims.
+34. Figure existence checks do not replace manual review of figure contents.
+35. Formal research question wording must be reconciled with the approved thesis proposal.

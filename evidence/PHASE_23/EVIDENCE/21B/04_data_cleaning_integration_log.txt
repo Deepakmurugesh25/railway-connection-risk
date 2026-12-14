@@ -1,0 +1,26 @@
+RAILWAY DATA CLEANING AND INTEGRATION
+============================================================
+
+DATA CLEANING SUMMARY
+planned : 2010079
+clean_planned : 1973426
+regional_planned : 1413426
+integrated : 2481314
+
+INTEGRATION QUALITY
+ integrated_records  unique_events  matched_events  unmatched_events
+            2481314        1413426         1412619               807
+
+REGIONAL TRAIN DISTRIBUTION
+train_type  events
+         S  761015
+        RE  327955
+        RB  255564
+       NWB   22134
+        ME   16972
+       erx   14434
+       WFB    7966
+       ENO    7386
+
+PROCESSED DATASETS SAVED
+DATA CLEANING AND INTEGRATION COMPLETED

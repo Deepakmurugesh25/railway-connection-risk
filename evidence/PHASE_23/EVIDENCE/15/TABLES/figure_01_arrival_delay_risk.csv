@@ -1,0 +1,7 @@
+delay_group,connections,missed_connections,missed_percentage
+01 Early arrival,11662,0,0.0
+02 On time,57986,3,0.01
+03 1-5 min,113715,2659,2.34
+04 6-10 min,32731,2782,8.5
+05 11-30 min,24334,5504,22.62
+06 Over 30 min,4463,2986,66.91

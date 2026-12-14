@@ -1,0 +1,32 @@
+PASSENGER CONNECTION CONSTRUCTION
+============================================================
+
+CONNECTION DATASET SUMMARY
+ total_candidate_connections  labelled_connections  missed_connections  feasible_connections  unlabelled_connections  missed_connection_percentage
+                      284985                262546               12459                250087                   22439                          4.75
+
+CONNECTION OUTCOME QUALITY
+        outcome_quality  connections
+ eligible_outcome_proxy       262546
+  cancellation_evidence        18782
+       timing_uncertain         3549
+        missing_outcome           67
+outside_delay_threshold           41
+
+STATION LEVEL CONNECTION ANALYSIS
+  station_name  candidate_connections  labelled_connections  missed_connections  missed_percentage
+  Hannover Hbf                 248463                228723             11042.0               4.83
+Hildesheim Hbf                  21483                 19625               668.0               3.40
+     Göttingen                  15039                 14198               749.0               5.28
+
+ARRIVAL DELAY AND CONNECTION RISK
+            delay_group  connections  missed_connections  missed_percentage
+       01 Early arrival        10520                 0.0               0.00
+             02 On time        73792                 8.0               0.01
+03 Small delay: 1-5 min       125203              2911.0               2.33
+     04 Delay: 6-10 min        28476              2504.0               8.79
+    05 Delay: 11-30 min        21211              4901.0              23.11
+  06 Delay: over 30 min         3344              2135.0              63.85
+
+PASSENGER CONNECTION DATASET SAVED
+PASSENGER CONNECTION CONSTRUCTION COMPLETED

@@ -1,0 +1,13 @@
+model_name,true_negatives,false_positives,false_negatives,true_positives
+C_upstream_schedule__Random_Forest,8325,1079,479,585
+C_upstream_schedule__XGBoost,8361,1043,484,580
+D_network_aware__XGBoost,8317,1087,479,585
+A_baseline__Random_Forest,8392,1012,493,571
+B_station_network__Random_Forest,8562,842,532,532
+D_network_aware__Random_Forest,8234,1170,468,596
+B_station_network__XGBoost,8343,1061,496,568
+A_baseline__XGBoost,8212,1192,471,593
+C_upstream_schedule__Logistic_Regression,8378,1026,493,571
+D_network_aware__Logistic_Regression,8407,997,510,554
+B_station_network__Logistic_Regression,8437,967,526,538
+A_baseline__Logistic_Regression,8422,982,524,540

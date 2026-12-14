@@ -1,0 +1,43 @@
+{
+  "primary_model": "C_upstream_schedule__Random_Forest",
+  "february_candidates": 284985,
+  "preliminary_eligible": 70898,
+  "removed_overlapping_journeys": 0,
+  "final_connections": 70898,
+  "positive_proxy_labels": 6624,
+  "models_evaluated": 12,
+  "model_retraining_performed": false,
+  "test_threshold_optimisation_performed": false,
+  "limitations": [
+    "Historical proxy outcomes, not observed passenger trips",
+    "Retrospective February temporal holdout at original pilot stations; no unseen-station generalisation",
+    "January graph frozen; upstream features reconstructed from February schedule snapshots before cutoff",
+    "Month-specific prevalence and sample selection affect AP; February must not be used to select a replacement primary model"
+  ]
+}
+
+                              model_name          experiment           algorithm   period  connections  positive_cases  positive_rate  threshold  average_precision  roc_auc  precision   recall       f1  accuracy  brier_score  true_negatives  false_positives  false_negatives  true_positives
+         A_baseline__Logistic_Regression          A_baseline Logistic_Regression  January        10468            1064       0.101643   0.252133           0.355288 0.813566   0.354796 0.507519 0.417633  0.856133     0.077330            8422              982              524             540
+         A_baseline__Logistic_Regression          A_baseline Logistic_Regression February        70898            6624       0.093430   0.252133           0.354840 0.827893   0.363799 0.491546 0.418133  0.872183     0.071234           58580             5694             3368            3256
+               A_baseline__Random_Forest          A_baseline       Random_Forest  January        10468            1064       0.101643   0.191661           0.388834 0.827665   0.360708 0.536654 0.431432  0.856229     0.075745            8392             1012              493             571
+               A_baseline__Random_Forest          A_baseline       Random_Forest February        70898            6624       0.093430   0.191661           0.390392 0.827195   0.349599 0.546196 0.426324  0.862662     0.070053           57543             6731             3006            3618
+                     A_baseline__XGBoost          A_baseline             XGBoost  January        10468            1064       0.101643   0.204492           0.374941 0.821778   0.332213 0.557331 0.416286  0.841135     0.075790            8212             1192              471             593
+                     A_baseline__XGBoost          A_baseline             XGBoost February        70898            6624       0.093430   0.204492           0.380536 0.833478   0.340849 0.563708 0.424825  0.857387     0.069348           57053             7221             2890            3734
+  B_station_network__Logistic_Regression   B_station_network Logistic_Regression  January        10468            1064       0.101643   0.255575           0.356399 0.813743   0.357475 0.505639 0.418840  0.857375     0.077287            8437              967              526             538
+  B_station_network__Logistic_Regression   B_station_network Logistic_Regression February        70898            6624       0.093430   0.255575           0.352254 0.827160   0.364921 0.487168 0.417275  0.872874     0.071312           58658             5616             3397            3227
+        B_station_network__Random_Forest   B_station_network       Random_Forest  January        10468            1064       0.101643   0.192883           0.386965 0.824383   0.387191 0.500000 0.436423  0.868743     0.076286            8562              842              532             532
+        B_station_network__Random_Forest   B_station_network       Random_Forest February        70898            6624       0.093430   0.192883           0.388398 0.823337   0.368243 0.508001 0.426976  0.872606     0.070587           58501             5773             3259            3365
+              B_station_network__XGBoost   B_station_network             XGBoost  January        10468            1064       0.101643   0.222855           0.379332 0.822652   0.348680 0.533835 0.421834  0.851261     0.075614            8343             1061              496             568
+              B_station_network__XGBoost   B_station_network             XGBoost February        70898            6624       0.093430   0.222855           0.381842 0.833262   0.363778 0.527929 0.430745  0.869630     0.069303           58158             6116             3127            3497
+C_upstream_schedule__Logistic_Regression C_upstream_schedule Logistic_Regression  January        10468            1064       0.101643   0.243007           0.369868 0.819753   0.357545 0.536654 0.429162  0.854891     0.076361            8378             1026              493             571
+C_upstream_schedule__Logistic_Regression C_upstream_schedule Logistic_Regression February        70898            6624       0.093430   0.243007           0.350351 0.827042   0.341480 0.520984 0.412552  0.861378     0.071398           57619             6655             3173            3451
+      C_upstream_schedule__Random_Forest C_upstream_schedule       Random_Forest  January        10468            1064       0.101643   0.189591           0.393821 0.828099   0.351562 0.549812 0.428886  0.851165     0.075452            8325             1079              479             585
+      C_upstream_schedule__Random_Forest C_upstream_schedule       Random_Forest February        70898            6624       0.093430   0.189591           0.397606 0.825430   0.352582 0.557669 0.432022  0.863000     0.069594           57491             6783             2930            3694
+            C_upstream_schedule__XGBoost C_upstream_schedule             XGBoost  January        10468            1064       0.101643   0.224154           0.392822 0.831385   0.357363 0.545113 0.431708  0.854127     0.074578            8361             1043              484             580
+            C_upstream_schedule__XGBoost C_upstream_schedule             XGBoost February        70898            6624       0.093430   0.224154           0.385214 0.836132   0.363874 0.547403 0.437157  0.868304     0.068927           57935             6339             2998            3626
+    D_network_aware__Logistic_Regression     D_network_aware Logistic_Regression  January        10468            1064       0.101643   0.247876           0.365096 0.816138   0.357189 0.520677 0.423709  0.856037     0.076818            8407              997              510             554
+    D_network_aware__Logistic_Regression     D_network_aware Logistic_Regression February        70898            6624       0.093430   0.247876           0.367178 0.829890   0.357896 0.507397 0.419732  0.868924     0.070559           58244             6030             3263            3361
+          D_network_aware__Random_Forest     D_network_aware       Random_Forest  January        10468            1064       0.101643   0.183903           0.382980 0.823181   0.337486 0.560150 0.421201  0.843523     0.075893            8234             1170              468             596
+          D_network_aware__Random_Forest     D_network_aware       Random_Forest February        70898            6624       0.093430   0.183903           0.387168 0.820093   0.336328 0.570803 0.423262  0.854664     0.070066           56813             7461             2843            3781
+                D_network_aware__XGBoost     D_network_aware             XGBoost  January        10468            1064       0.101643   0.222800           0.390871 0.830994   0.349880 0.549812 0.427632  0.850401     0.074690            8317             1087              479             585
+                D_network_aware__XGBoost     D_network_aware             XGBoost February        70898            6624       0.093430   0.222800           0.383155 0.834945   0.360904 0.547403 0.435007  0.867147     0.069079           57853             6421             2998            3626

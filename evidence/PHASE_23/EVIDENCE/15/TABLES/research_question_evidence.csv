@@ -1,0 +1,4 @@
+question,finding,evidence,scope
+RQ1: Small delays and connection vulnerability,"Five-minute arrival-delay scenario: 1,922/10,468 infeasible candidate connections (18.36%).",journey_delay_scenarios.csv; journey_transfer_buffer_risk.csv,Controlled simulation with five-minute transfer assumption and on-time departures.
+RQ2: Network-aware versus baseline features,Upstream AP gains in 3/3 algorithms; full network AP gains in 2/3 algorithms. Primary test AP=0.393821; ROC-AUC=0.828099.,ml_test_results.csv; paired_network_comparisons.csv,"Chronological holdout; exploratory intervals, not a significance claim."
+RQ3: Downstream journey consequences and alternatives,"Five-minute scenario: 1,762/1,922 disrupted connections have comparable scheduled alternatives; conditional median departure gap=60.00 minutes.",journey_downstream_impact_summary.csv; journey_alternative_coverage.csv,"Scheduled departure gap, not measured passenger waiting or destination arrival delay."

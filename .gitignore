@@ -1,0 +1,24 @@
+# Raw data, generated local artefacts and sensitive files
+/DATASETS/
+/PROCESSED_DATASETS/
+/RESULTS/
+/MODELS/
+/FIGURES/
+/FIGURES_REVISED/
+/FIGURES_ORIGINAL_BACKUP/
+/FINAL_RESEARCH_RESULTS/
+/PHASE_*/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.joblib
+*.parquet
+*.duckdb
+*.zip
+*.docx
+*.pdf
+*.pem
+*.key
+.vscode/

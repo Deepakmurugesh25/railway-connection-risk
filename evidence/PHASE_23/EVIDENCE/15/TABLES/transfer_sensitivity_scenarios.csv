@@ -1,0 +1,4 @@
+minimum_transfer_minutes,candidate_connections,labelled_connections,unlabelled_connections,missed_connections,feasible_connections,missed_percentage,small_delay_connections,small_delay_missed,small_delay_missed_percentage
+3,277406,251500,25906,13239,238261,5.264,116945,2560,2.1891
+5,270170,244891,25279,13934,230957,5.6899,113715,2659,2.3383
+10,249304,225998,23306,16311,209687,7.2173,104781,3781,3.6085

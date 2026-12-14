@@ -1,0 +1,61 @@
+PHASE 20 — VALIDATION-SELECTED LOCAL HOLDING POLICIES
+
+family  validation_budget     policy  preserved_connections  after_infeasible  total_holding_minutes  mean_hold_per_departure  test_budget_exceeded
+   all               1.25      all_1                    146              1776                   1826                   1.0000                 False
+   all               2.50      all_2                    904              1018                   3652                   2.0000                 False
+   all               3.75      all_3                   1120               802                   5478                   3.0000                 False
+ slack               1.25  slack_4_0                    259              1663                   2116                   1.1588                 False
+ slack               2.50  slack_5_2                   1348               574                   4560                   2.4973                 False
+ slack               3.75 slack_4_10                   1330               592                   6848                   3.7503                  True
+  risk               1.25   risk_2_1                    489              1433                   2234                   1.2234                 False
+  risk               2.50   risk_5_2                   1346               576                   4815                   2.6369                  True
+  risk               3.75   risk_5_0                   1730               192                   7150                   3.9157                  True
+hybrid               1.25 hybrid_4_3                    386              1536                   2000                   1.0953                 False
+hybrid               2.50 hybrid_5_2                   1346               576                   4770                   2.6123                  True
+hybrid               3.75 hybrid_5_0                   1730               192                   6730                   3.6857                 False
+
+ASSUMPTIONS
+- Exploratory offline local holding experiment; prior test sample already analysed in earlier phases.
+- Policies selected on validation by mean preserved candidate opportunities across 3, 5, 10 and 15 minute equal-weight scenario delays; no test-based policy selection or model tuning.
+- Holding budgets are mean minutes per sampled local departure, inclusive of zero holds. They constrain validation selection; test excess is reported, not corrected.
+- Candidate policy grid: fixed holds 1–5 minutes, slack thresholds 0/2/5/10 minutes, risk thresholds from validation departure-level score quantiles and original frozen classifier threshold, hybrid uses slack <=5 AND risk cutoff. Zero hold always allowed.
+- Risk scores and timetable features are frozen. A single fixed hold per local departure uses the maximum risk or minimum scheduled slack of sampled incoming candidates. No realised labels or realised delay are used by the policy.
+- Simulated incoming delays are common to all candidates; outgoing trains initially on time. Minimum transfer 5 minutes. Benefit counts candidate opportunities, not passengers; cost is local departure holding minutes, not actual passenger or network cost.
+- No operational constraints, passenger demand, downstream propagation, real rerouting or field validation. No real-world disruption reduction claim. Test comparisons are descriptive and not independent external validation.
+- Supervisory approval and required AI/code disclosure remain necessary.
+
+CHECKS
+Synthetic shared departure cost counted once
+Synthetic partial recovery
+Synthetic budget-constrained policy selection
+validation expected rows
+validation complete unique keys
+validation complete unique keys
+validation keys and labels reconciled
+validation frozen predictions and thresholds
+validation arrival_planned_time complete
+validation departure_planned_time complete
+validation prediction_time complete
+validation prediction_time_frozen complete
+validation scores precede departure
+validation transfer range
+validation local departure consistency
+All 12 policies selected using validation only
+test expected rows
+test complete unique keys
+test complete unique keys
+test keys and labels reconciled
+test frozen predictions and thresholds
+test arrival_planned_time complete
+test departure_planned_time complete
+test prediction_time complete
+test prediction_time_frozen complete
+test scores precede departure
+test transfer range
+test local departure consistency
+Expected test local departure count
+Validation precedes test chronologically
+All 63 Phase 17 primary scenario-policy results reproduced
+All 12 frozen selections evaluated on nine test scenarios
+Five-minute original baseline reproduced
+All six source files unchanged

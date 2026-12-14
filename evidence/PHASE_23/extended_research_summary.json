@@ -1,0 +1,38 @@
+{
+  "primary_model": "C_upstream_schedule__Random_Forest",
+  "january_test_connections": 10468,
+  "february_original_station_connections": 70898,
+  "february_additional_station_connections": 562207,
+  "primary_ap": {
+    "January": 0.39382053855218013,
+    "February original stations": 0.3976064747565134,
+    "February additional stations": 0.18727459969821453
+  },
+  "primary_roc_auc": {
+    "January": 0.8280987653630034,
+    "February original stations": 0.8254296955504807,
+    "February additional stations": 0.8213186019281221
+  },
+  "hybrid_five_minute_preserved": 1730,
+  "hybrid_holding_minutes": 6730,
+  "risk_holding_minutes": 7150,
+  "hybrid_reduction_pct": 90.01040582726327,
+  "model_retraining_performed_by_phase23": false,
+  "test_threshold_tuning_performed_by_phase23": false,
+  "figures": 39,
+  "checks_passed": 125,
+  "unique_recorded_sources_hashed": 47,
+  "limitations": [
+    "Connection opportunities and timing-based proxy outcomes are not passenger counts or observed passenger waiting times.",
+    "January test dates were reused in exploratory phases 17\u201320; results are descriptive, not independent confirmatory evidence.",
+    "Holding simulations use simplified local delays and costs, without actual passenger demand, capacity, network-wide propagation or dispatcher constraints. No real-world disruption reduction demonstrated.",
+    "Phase 20 budgets constrain validation selection; some test policies exceed them. No test tuning.",
+    "Phase 18 earlier cutoffs have lower coverage; 45-minute results exploratory, 60 minutes unsupported. Identical matched AP is not population equivalence.",
+    "Static station features can duplicate station identity; feature associations are not causal.",
+    "February is one later month. Additional stations were absent from supervised January data but present in the January graph; the geographical evaluation also changes month relative to January.",
+    "Two Hamburg identifiers retained separately. Hamburg dominates pooled results. Report station and macro/exclusion metrics and consider differing positive-label rates.",
+    "Frozen classification threshold transfers poorly to some new stations. Do not select a replacement primary model on the external evaluation data.",
+    "No claim of nationwide generalisability, calibrated probabilities, statistical superiority or actual intervention efficacy.",
+    "Final research questions, scope and academic integrity compliance require supervisor/university confirmation."
+  ]
+}

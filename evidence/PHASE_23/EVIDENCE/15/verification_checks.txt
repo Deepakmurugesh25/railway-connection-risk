@@ -1,0 +1,170 @@
+PASS: 12 frozen model configurations in registry
+PASS: Registry records no test loading during training
+PASS: Same validation-selected primary model across phases
+PASS: Saved summary records no retraining or test threshold tuning
+PASS: Saved summary records no retraining or test threshold tuning
+PASS: train: 27663 rows and correct split labels
+PASS: train: binary proxy labels, both classes present
+PASS: train: complete unique connection keys
+PASS: validation: 9022 rows and correct split labels
+PASS: validation: binary proxy labels, both classes present
+PASS: validation: complete unique connection keys
+PASS: test: 10468 rows and correct split labels
+PASS: test: binary proxy labels, both classes present
+PASS: test: complete unique connection keys
+PASS: 47,153 ML connections without duplicated connection keys across splits
+PASS: Chronological training, validation and test separation
+PASS: Five test prediction dates
+PASS: Connection selection funnel counts are consistent
+PASS: All 12 test leaderboard entries present
+PASS: Complete saved predictions for 12 models
+PASS: A_baseline__Logistic_Regression: unique complete predictions
+PASS: A_baseline__Logistic_Regression: proxy labels agree with test data
+PASS: A_baseline__Logistic_Regression: finite bounded scores
+PASS: A_baseline__Logistic_Regression: frozen classification threshold reproduced
+PASS: A_baseline__Logistic_Regression: all stored test metrics and confusion counts reproduced
+PASS: A_baseline__Random_Forest: unique complete predictions
+PASS: A_baseline__Random_Forest: proxy labels agree with test data
+PASS: A_baseline__Random_Forest: finite bounded scores
+PASS: A_baseline__Random_Forest: frozen classification threshold reproduced
+PASS: A_baseline__Random_Forest: all stored test metrics and confusion counts reproduced
+PASS: A_baseline__XGBoost: unique complete predictions
+PASS: A_baseline__XGBoost: proxy labels agree with test data
+PASS: A_baseline__XGBoost: finite bounded scores
+PASS: A_baseline__XGBoost: frozen classification threshold reproduced
+PASS: A_baseline__XGBoost: all stored test metrics and confusion counts reproduced
+PASS: B_station_network__Logistic_Regression: unique complete predictions
+PASS: B_station_network__Logistic_Regression: proxy labels agree with test data
+PASS: B_station_network__Logistic_Regression: finite bounded scores
+PASS: B_station_network__Logistic_Regression: frozen classification threshold reproduced
+PASS: B_station_network__Logistic_Regression: all stored test metrics and confusion counts reproduced
+PASS: B_station_network__Random_Forest: unique complete predictions
+PASS: B_station_network__Random_Forest: proxy labels agree with test data
+PASS: B_station_network__Random_Forest: finite bounded scores
+PASS: B_station_network__Random_Forest: frozen classification threshold reproduced
+PASS: B_station_network__Random_Forest: all stored test metrics and confusion counts reproduced
+PASS: B_station_network__XGBoost: unique complete predictions
+PASS: B_station_network__XGBoost: proxy labels agree with test data
+PASS: B_station_network__XGBoost: finite bounded scores
+PASS: B_station_network__XGBoost: frozen classification threshold reproduced
+PASS: B_station_network__XGBoost: all stored test metrics and confusion counts reproduced
+PASS: C_upstream_schedule__Logistic_Regression: unique complete predictions
+PASS: C_upstream_schedule__Logistic_Regression: proxy labels agree with test data
+PASS: C_upstream_schedule__Logistic_Regression: finite bounded scores
+PASS: C_upstream_schedule__Logistic_Regression: frozen classification threshold reproduced
+PASS: C_upstream_schedule__Logistic_Regression: all stored test metrics and confusion counts reproduced
+PASS: C_upstream_schedule__Random_Forest: unique complete predictions
+PASS: C_upstream_schedule__Random_Forest: proxy labels agree with test data
+PASS: C_upstream_schedule__Random_Forest: finite bounded scores
+PASS: C_upstream_schedule__Random_Forest: frozen classification threshold reproduced
+PASS: C_upstream_schedule__Random_Forest: all stored test metrics and confusion counts reproduced
+PASS: C_upstream_schedule__XGBoost: unique complete predictions
+PASS: C_upstream_schedule__XGBoost: proxy labels agree with test data
+PASS: C_upstream_schedule__XGBoost: finite bounded scores
+PASS: C_upstream_schedule__XGBoost: frozen classification threshold reproduced
+PASS: C_upstream_schedule__XGBoost: all stored test metrics and confusion counts reproduced
+PASS: D_network_aware__Logistic_Regression: unique complete predictions
+PASS: D_network_aware__Logistic_Regression: proxy labels agree with test data
+PASS: D_network_aware__Logistic_Regression: finite bounded scores
+PASS: D_network_aware__Logistic_Regression: frozen classification threshold reproduced
+PASS: D_network_aware__Logistic_Regression: all stored test metrics and confusion counts reproduced
+PASS: D_network_aware__Random_Forest: unique complete predictions
+PASS: D_network_aware__Random_Forest: proxy labels agree with test data
+PASS: D_network_aware__Random_Forest: finite bounded scores
+PASS: D_network_aware__Random_Forest: frozen classification threshold reproduced
+PASS: D_network_aware__Random_Forest: all stored test metrics and confusion counts reproduced
+PASS: D_network_aware__XGBoost: unique complete predictions
+PASS: D_network_aware__XGBoost: proxy labels agree with test data
+PASS: D_network_aware__XGBoost: finite bounded scores
+PASS: D_network_aware__XGBoost: frozen classification threshold reproduced
+PASS: D_network_aware__XGBoost: all stored test metrics and confusion counts reproduced
+PASS: Test summary counts agree
+PASS: Primary test AP matches summary
+PASS: 12 unique paired comparisons and intervals
+PASS: Paired comparisons use five day blocks
+PASS: Exploratory paired intervals are ordered and nonempty
+PASS: B_station_network__Logistic_Regression vs A_baseline__Logistic_Regression: AP difference reproduced
+PASS: C_upstream_schedule__Logistic_Regression vs A_baseline__Logistic_Regression: AP difference reproduced
+PASS: D_network_aware__Logistic_Regression vs A_baseline__Logistic_Regression: AP difference reproduced
+PASS: D_network_aware__Logistic_Regression vs C_upstream_schedule__Logistic_Regression: AP difference reproduced
+PASS: B_station_network__Random_Forest vs A_baseline__Random_Forest: AP difference reproduced
+PASS: C_upstream_schedule__Random_Forest vs A_baseline__Random_Forest: AP difference reproduced
+PASS: D_network_aware__Random_Forest vs A_baseline__Random_Forest: AP difference reproduced
+PASS: D_network_aware__Random_Forest vs C_upstream_schedule__Random_Forest: AP difference reproduced
+PASS: B_station_network__XGBoost vs A_baseline__XGBoost: AP difference reproduced
+PASS: C_upstream_schedule__XGBoost vs A_baseline__XGBoost: AP difference reproduced
+PASS: D_network_aware__XGBoost vs A_baseline__XGBoost: AP difference reproduced
+PASS: D_network_aware__XGBoost vs C_upstream_schedule__XGBoost: AP difference reproduced
+PASS: Complete primary-model journey assessment
+PASS: Journey risk uses unchanged primary-model predictions
+PASS: Risk boundaries match frozen classification threshold
+PASS: Low risk boundary reproduced from validation scores only
+PASS: All risk categories reproduced
+PASS: Low risk counts reproduced
+PASS: Medium risk counts reproduced
+PASS: High risk counts reproduced
+PASS: Alternative-service coverage counts agree
+PASS: Route coverage counts agree
+PASS: Alternative coverage among missed proxies agrees
+PASS: Conditional departure-gap median reproduced
+PASS: Five-minute transfer and 180-minute search assumptions preserved
+PASS: Nine monotonic delay scenarios
+PASS: Scenario delays match saved assumptions
+PASS: 0-minute scenario counts reproduced
+PASS: Zero-delay scenario feasible by construction
+PASS: 1-minute scenario counts reproduced
+PASS: 1-minute downstream rows agree
+PASS: 1-minute downstream rows match vulnerable connections
+PASS: 1-minute known gaps within search horizon
+PASS: 1-minute downstream summary reproduced
+PASS: 2-minute scenario counts reproduced
+PASS: 2-minute downstream rows agree
+PASS: 2-minute downstream rows match vulnerable connections
+PASS: 2-minute known gaps within search horizon
+PASS: 2-minute downstream summary reproduced
+PASS: 3-minute scenario counts reproduced
+PASS: 3-minute downstream rows agree
+PASS: 3-minute downstream rows match vulnerable connections
+PASS: 3-minute known gaps within search horizon
+PASS: 3-minute downstream summary reproduced
+PASS: 4-minute scenario counts reproduced
+PASS: 4-minute downstream rows agree
+PASS: 4-minute downstream rows match vulnerable connections
+PASS: 4-minute known gaps within search horizon
+PASS: 4-minute downstream summary reproduced
+PASS: 5-minute scenario counts reproduced
+PASS: 5-minute downstream rows agree
+PASS: 5-minute downstream rows match vulnerable connections
+PASS: 5-minute known gaps within search horizon
+PASS: 5-minute downstream summary reproduced
+PASS: 10-minute scenario counts reproduced
+PASS: 10-minute downstream rows agree
+PASS: 10-minute downstream rows match vulnerable connections
+PASS: 10-minute known gaps within search horizon
+PASS: 10-minute downstream summary reproduced
+PASS: 15-minute scenario counts reproduced
+PASS: 15-minute downstream rows agree
+PASS: 15-minute downstream rows match vulnerable connections
+PASS: 15-minute known gaps within search horizon
+PASS: 15-minute downstream summary reproduced
+PASS: 30-minute scenario counts reproduced
+PASS: 30-minute downstream rows agree
+PASS: 30-minute downstream rows match vulnerable connections
+PASS: 30-minute known gaps within search horizon
+PASS: 30-minute downstream summary reproduced
+PASS: Nine Phase 13 PNG figures found
+PASS: Seven Phase 14 PNG figures found
+PASS: All inventoried PNG files are nonempty
+PASS: A_baseline__Logistic_Regression: saved model file present
+PASS: A_baseline__Random_Forest: saved model file present
+PASS: A_baseline__XGBoost: saved model file present
+PASS: B_station_network__Logistic_Regression: saved model file present
+PASS: B_station_network__Random_Forest: saved model file present
+PASS: B_station_network__XGBoost: saved model file present
+PASS: C_upstream_schedule__Logistic_Regression: saved model file present
+PASS: C_upstream_schedule__Random_Forest: saved model file present
+PASS: C_upstream_schedule__XGBoost: saved model file present
+PASS: D_network_aware__Logistic_Regression: saved model file present
+PASS: D_network_aware__Random_Forest: saved model file present
+PASS: D_network_aware__XGBoost: saved model file present
+PASS: Three algorithm comparisons for upstream and full network features

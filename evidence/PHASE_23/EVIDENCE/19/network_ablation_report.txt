@@ -1,0 +1,53 @@
+PHASE 19 NETWORK FEATURE ABLATION
+Exploratory re-use of January test dates. Static station features encode identity in three stations; cannot isolate a causal feature effect or claim unseen-station generalization. Upstream schedule fields from Phase 18A; original upstream graph fields omitted because they were not reconstructed there. No model selection or tuning on test. No intervention or passenger outcome claims. Constant network_available excluded.
+
+TEST COMPARISONS
+                   comparison              reference           algorithm  delta_ap  delta_roc_auc
+              station_network               baseline Logistic_Regression  0.000261       0.000129
+              station_network               baseline       Random_Forest  0.000726      -0.003319
+              station_network               baseline             XGBoost -0.000873      -0.001034
+                     upstream               baseline Logistic_Regression  0.013639       0.006423
+                     upstream               baseline       Random_Forest  0.002596      -0.000525
+                     upstream               baseline             XGBoost  0.016874       0.008323
+                         full               baseline Logistic_Regression  0.014066       0.006397
+                         full               baseline       Random_Forest  0.002771       0.000302
+                         full               baseline             XGBoost  0.017964       0.008387
+                         full               upstream Logistic_Regression  0.000427      -0.000026
+                         full               upstream       Random_Forest  0.000175       0.000827
+                         full               upstream             XGBoost  0.001090       0.000064
+                         full        station_network Logistic_Regression  0.013804       0.006267
+                         full        station_network       Random_Forest  0.002045       0.003621
+                         full        station_network             XGBoost  0.018838       0.009421
+                    no_degree                   full Logistic_Regression  0.000522       0.000051
+                    no_degree                   full       Random_Forest  0.001314      -0.000179
+                    no_degree                   full             XGBoost -0.000459       0.000272
+                no_centrality                   full Logistic_Regression -0.001722      -0.000449
+                no_centrality                   full       Random_Forest  0.004257       0.000288
+                no_centrality                   full             XGBoost  0.001611       0.000513
+                 no_frequency                   full Logistic_Regression -0.000067       0.000018
+                 no_frequency                   full       Random_Forest -0.000678       0.000694
+                 no_frequency                   full             XGBoost  0.000599       0.000785
+        no_upstream_available                   full Logistic_Regression -0.004531      -0.000368
+        no_upstream_available                   full       Random_Forest  0.002232       0.001928
+        no_upstream_available                   full             XGBoost  0.001332      -0.000593
+         no_upstream_sequence                   full Logistic_Regression -0.001699      -0.000886
+         no_upstream_sequence                   full       Random_Forest  0.001604       0.005067
+         no_upstream_sequence                   full             XGBoost -0.004468      -0.002190
+           no_upstream_travel                   full Logistic_Regression  0.000138       0.000241
+           no_upstream_travel                   full       Random_Forest  0.004425       0.004536
+           no_upstream_travel                   full             XGBoost -0.000742       0.000530
+station_network_no_station_id baseline_no_station_id Logistic_Regression  0.004075      -0.000613
+station_network_no_station_id baseline_no_station_id       Random_Forest -0.000907      -0.003178
+station_network_no_station_id baseline_no_station_id             XGBoost  0.000185      -0.001308
+           full_no_station_id baseline_no_station_id Logistic_Regression  0.015368       0.004778
+           full_no_station_id baseline_no_station_id       Random_Forest  0.007086       0.003519
+           full_no_station_id baseline_no_station_id             XGBoost  0.020669       0.008002
+       baseline_no_station_id               baseline Logistic_Regression -0.004105       0.000838
+       baseline_no_station_id               baseline       Random_Forest -0.000625      -0.000880
+       baseline_no_station_id               baseline             XGBoost -0.001586       0.000577
+station_network_no_station_id        station_network Logistic_Regression -0.000291       0.000095
+station_network_no_station_id        station_network       Random_Forest -0.002258      -0.000738
+station_network_no_station_id        station_network             XGBoost -0.000527       0.000304
+           full_no_station_id                   full Logistic_Regression -0.002802      -0.000781
+           full_no_station_id                   full       Random_Forest  0.003690       0.002337
+           full_no_station_id                   full             XGBoost  0.001119       0.000193

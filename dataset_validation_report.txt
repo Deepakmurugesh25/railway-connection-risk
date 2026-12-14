@@ -1,0 +1,103 @@
+﻿RAILWAY DATASET VALIDATION
+============================================================
+Dataset files found: 2
+
+Dataset: DATASET 1 PLANNED TRAIN  DATASET
+Filename: data-2025-01 (5).parquet
+Total rows: 2180611
+Total columns: 26
+
+COLUMN NAMES:
+id
+eva
+station_name
+xml_station_name
+snapshot_timestamp
+train_type
+train_number
+train_label_type
+train_owner
+train_filter_flags
+arrival_planned_time
+arrival_planned_path
+arrival_planned_platform
+arrival_planned_status
+arrival_line_number
+arrival_planned_distant_endpoint
+arrival_transition
+arrival_wings
+departure_planned_time
+departure_planned_path
+departure_planned_platform
+departure_planned_status
+departure_line_number
+departure_planned_distant_endpoint
+departure_transition
+departure_wings
+
+FIRST 5 RECORDS:
+                                   id       eva station_name xml_station_name snapshot_timestamp train_type train_number train_label_type train_owner train_filter_flags arrival_planned_time                                                                                                                                                                                                                                                                                                                                                                   arrival_planned_path arrival_planned_platform arrival_planned_status arrival_line_number arrival_planned_distant_endpoint arrival_transition                   arrival_wings departure_planned_time                                                                                                                                                   departure_planned_path departure_planned_platform departure_planned_status departure_line_number departure_planned_distant_endpoint departure_transition departure_wings
+0  -1701587498056121817-2412302210-23  08000001   Aachen Hbf       Aachen Hbf         2024-12-31         RE        10936                p      800338                  N  2024-12-31 00:41:00                                                                                         [Siegen Hbf, Brachbach, Kirchen, Betzdorf(Sieg), Wissen(Sieg), Au(Sieg), Schladern(Sieg), Herchen, Eitorf, Hennef(Sieg), Siegburg/Bonn, Troisdorf, Porz(Rhein), K÷ln Messe/Deutz, K÷ln Hbf, K÷ln-Ehrenfeld, Horrem, Dⁿren, Langerwehe, Eschweiler Hbf, Stolberg(Rheinl)Hbf, Aachen-Rothe Erde]                        9                    NaN                   9                              NaN                NaN                             NaN                    NaT                                                                                                                                                                     None                        NaN                      NaN                   NaN                                NaN                  NaN             NaN
+1  -1095863660843387454-2412302235-27  08000001   Aachen Hbf       Aachen Hbf         2024-12-31         RB        10347                p      800333                  N  2024-12-31 00:27:00  [Duisburg Hbf, Duisburg-Hochfeld Sⁿd, Rheinhausen Ost, Rheinhausen, Krefeld-Hohenbudberg Chempark, Krefeld-Uerdingen, Krefeld-Linn, Krefeld-Oppum, Krefeld Hbf, Forsthaus, Anrath, Viersen, M÷nchengladbach Hbf, Rheydt Hbf, Wickrath, Herrath, Erkelenz, Hⁿckelhoven-Baal, Brachelen, Lindern, Geilenkirchen, ▄bach-Palenberg, Herzogenrath, Kohlscheid, Aachen West, Aachen Schanz]                        6                    NaN                  33                              NaN                NaN  6548269022931127007-2412302331                    NaT                                                                                                                                                                     None                        NaN                      NaN                   NaN                                NaN                  NaN             NaN
+2  -4692824171232849412-2412302240-14  08000001   Aachen Hbf       Aachen Hbf         2024-12-31         RE        26836                p        NXRE                  N  2024-12-31 00:07:00                                                                                                                                                                                    [Dⁿsseldorf Hbf, Dⁿsseldorf-Benrath, Leverkusen Mitte, K÷ln-Mⁿlheim, K÷ln Messe/Deutz, K÷ln Hbf, K÷ln-Ehrenfeld, Horrem, Dⁿren, Langerwehe, Eschweiler Hbf, Stolberg(Rheinl)Hbf, Aachen-Rothe Erde]                        7                    NaN                   1                              NaN                NaN                             NaN                    NaT                                                                                                                                                                     None                        NaN                      NaN                   NaN                                NaN                  NaN             NaN
+3    8790816678984756212-2412302324-6  08000001   Aachen Hbf       Aachen Hbf         2024-12-31        Bus         1805                p          B2                NaN  2024-12-31 00:27:00                                                                                                                                                                                                                                                                                                                     [Heerlen, Landgraaf, Eygelshoven Markt, Herzogenrath, Aachen West]                                             NaN                RE18                              NaN                NaN                             NaN                    NaT                                                                                                                                                                     None                        NaN                      NaN                   NaN                                NaN                  NaN             NaN
+4    6265422110810863435-2412310001-1  08000001   Aachen Hbf       Aachen Hbf         2024-12-31         RB        30045                p      8003A5                  N                  NaT                                                                                                                                                                                                                                                                                                                                                                                   None                      NaN                    NaN                 NaN                              NaN                NaN                             NaN    2024-12-31 00:01:00  [Aachen-Rothe Erde, Eilendorf, Stolberg(Rheinl)Hbf, Stolberg(Rheinl)Gbf, Stolberg(Rheinl)Hbf Gl.27, Stolberg-Schneidmⁿhle, Stolberg-Mⁿhlener Bahnhof, Stolberg-Rathaus]                          2                      NaN                    20                                NaN                  NaN             NaN
+============================================================
+
+Dataset: DATASET 2, CHANGES TRAIN DATASET
+Filename: data-2025-01.parquet
+Total rows: 4031268
+Total columns: 41
+
+COLUMN NAMES:
+id
+eva
+station_name
+xml_station_name
+snapshot_timestamp
+train_type
+train_number
+train_label_type
+train_owner
+train_filter_flags
+arrival_planned_time
+arrival_change_time
+arrival_cancellation_time
+arrival_planned_path
+arrival_change_path
+arrival_planned_platform
+arrival_change_platform
+arrival_planned_status
+arrival_change_status
+arrival_line_number
+arrival_planned_distant_endpoint
+arrival_transition
+arrival_wings
+departure_planned_time
+departure_change_time
+departure_cancellation_time
+departure_planned_path
+departure_change_path
+departure_planned_platform
+departure_change_platform
+departure_planned_status
+departure_change_status
+departure_line_number
+departure_planned_distant_endpoint
+departure_transition
+departure_wings
+replaced_train_type
+replaced_train_number
+replaced_train_label_type
+replaced_train_owner
+replaced_train_filter_flags
+
+FIRST 5 RECORDS:
+                                   id       eva station_name xml_station_name snapshot_timestamp train_type train_number train_label_type train_owner train_filter_flags arrival_planned_time arrival_change_time arrival_cancellation_time arrival_planned_path                                                                                              arrival_change_path arrival_planned_platform arrival_change_platform arrival_planned_status arrival_change_status arrival_line_number arrival_planned_distant_endpoint arrival_transition arrival_wings departure_planned_time departure_change_time departure_cancellation_time departure_planned_path departure_change_path departure_planned_platform departure_change_platform departure_planned_status departure_change_status departure_line_number departure_planned_distant_endpoint departure_transition departure_wings replaced_train_type replaced_train_number replaced_train_label_type replaced_train_owner replaced_train_filter_flags
+0  -7112950632579182168-2412310031-15  08000001   Aachen Hbf       Aachen Hbf         2024-12-31        NaN          NaN              NaN         NaN                NaN                  NaT 2024-12-31 01:35:00                       NaT                 None                                                                                                             None                      NaN                     NaN                    NaN                   NaN                  33                              NaN                NaN           NaN                    NaT                   NaT                         NaT                   None                  None                        NaN                       NaN                      NaN                     NaN                   NaN                                NaN                  NaN             NaN                 NaN                   NaN                       NaN                  NaN                         NaN
+1  -2982859918294871248-2412302335-27  08000001   Aachen Hbf       Aachen Hbf         2024-12-31        NaN          NaN              NaN         NaN                NaN                  NaT 2024-12-31 01:35:00                       NaT                 None                                                                                                             None                      NaN                     NaN                    NaN                   NaN                  33                              NaN                NaN           NaN                    NaT                   NaT                         NaT                   None                  None                        NaN                       NaN                      NaN                     NaN                   NaN                                NaN                  NaN             NaN                 NaN                   NaN                       NaN                  NaN                         NaN
+2   4210113101437969209-2412310002-26  08000001   Aachen Hbf       Aachen Hbf         2024-12-31        NaN          NaN              NaN         NaN                NaN                  NaT 2024-12-31 01:47:00                       NaT                 None                                                                                                             None                      NaN                     NaN                    NaN                   NaN                  19                              NaN                NaN           NaN                    NaT                   NaT                         NaT                   None                  None                        NaN                       NaN                      NaN                     NaN                   NaN                                NaN                  NaN             NaN                 NaN                   NaN                       NaN                  NaN                         NaN
+3  -6433342300037468610-2412310040-14  08000001   Aachen Hbf       Aachen Hbf         2024-12-31        NaN          NaN              NaN         NaN                NaN                  NaT 2024-12-31 02:09:00                       NaT                 None                                                                                                             None                      NaN                     NaN                    NaN                   NaN                   1                              NaN                NaN           NaN                    NaT                   NaT                         NaT                   None                  None                        NaN                       NaN                      NaN                     NaN                   NaN                                NaN                  NaN             NaN                 NaN                   NaN                       NaN                  NaN                         NaN
+4  -4229081932463868399-2412311708-14  08000001   Aachen Hbf       Aachen Hbf         2024-12-31        NaN          NaN              NaN         NaN                NaN                  NaT                 NaT       2024-12-30 15:26:00                 None  [LiΦge-Guillemins, Bressoux, Vise, Eijsden, Maastricht Randwyck, Maastricht, Meerssen, Valkenburg(NL), Heerlen]                      NaN                     NaN                    NaN                     c                  18                              NaN                NaN           NaN                    NaT                   NaT                         NaT                   None                  None                        NaN                       NaN                      NaN                     NaN                   NaN                                NaN                  NaN             NaN                 NaN                   NaN                       NaN                  NaN                         NaN
+============================================================
+DATASET VALIDATION COMPLETED

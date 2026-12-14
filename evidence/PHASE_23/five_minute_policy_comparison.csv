@@ -1,0 +1,5 @@
+family,policy,hold_minutes,slack_threshold,risk_threshold,arrival_delay_minutes,connections,unique_departures,baseline_infeasible,after_infeasible,preserved_connections,reduction_pct,held_departures,total_holding_minutes,mean_hold_per_departure,held_without_preserved_sample_connections,validation_budget,validation_mean_hold,validation_mean_preserved,test_budget_exceeded
+all,all_3,3,,,5,10468,1826,1922,802,1120,58.272632674297604,1826,5478,3.0,807,3.75,3.0,934.75,False
+slack,slack_4_10,4,10.0,,5,10468,1826,1922,592,1330,69.1987513007284,1712,6848,3.750273822562979,545,3.75,3.7014563106796117,1037.5,True
+risk,risk_5_0,5,,0.13558100047679905,5,10468,1826,1922,192,1730,90.01040582726327,1430,7150,3.9156626506024095,162,3.75,3.75,1287.0,True
+hybrid,hybrid_5_0,5,5.0,0.13558100047679905,5,10468,1826,1922,192,1730,90.01040582726327,1346,6730,3.6856516976998903,78,3.75,3.5103155339805827,1241.25,False

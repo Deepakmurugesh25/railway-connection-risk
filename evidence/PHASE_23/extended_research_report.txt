@@ -1,0 +1,54 @@
+EXTENDED FINAL RESEARCH EVIDENCE
+Consolidation of saved evidence; not a new experiment or academic approval.
+
+{
+  "primary_model": "C_upstream_schedule__Random_Forest",
+  "january_test_connections": 10468,
+  "february_original_station_connections": 70898,
+  "february_additional_station_connections": 562207,
+  "primary_ap": {
+    "January": 0.39382053855218013,
+    "February original stations": 0.3976064747565134,
+    "February additional stations": 0.18727459969821453
+  },
+  "primary_roc_auc": {
+    "January": 0.8280987653630034,
+    "February original stations": 0.8254296955504807,
+    "February additional stations": 0.8213186019281221
+  },
+  "hybrid_five_minute_preserved": 1730,
+  "hybrid_holding_minutes": 6730,
+  "risk_holding_minutes": 7150,
+  "hybrid_reduction_pct": 90.01040582726327,
+  "model_retraining_performed_by_phase23": false,
+  "test_threshold_tuning_performed_by_phase23": false,
+  "figures": 39,
+  "checks_passed": 125,
+  "unique_recorded_sources_hashed": 47,
+  "limitations": [
+    "Connection opportunities and timing-based proxy outcomes are not passenger counts or observed passenger waiting times.",
+    "January test dates were reused in exploratory phases 17\u201320; results are descriptive, not independent confirmatory evidence.",
+    "Holding simulations use simplified local delays and costs, without actual passenger demand, capacity, network-wide propagation or dispatcher constraints. No real-world disruption reduction demonstrated.",
+    "Phase 20 budgets constrain validation selection; some test policies exceed them. No test tuning.",
+    "Phase 18 earlier cutoffs have lower coverage; 45-minute results exploratory, 60 minutes unsupported. Identical matched AP is not population equivalence.",
+    "Static station features can duplicate station identity; feature associations are not causal.",
+    "February is one later month. Additional stations were absent from supervised January data but present in the January graph; the geographical evaluation also changes month relative to January.",
+    "Two Hamburg identifiers retained separately. Hamburg dominates pooled results. Report station and macro/exclusion metrics and consider differing positive-label rates.",
+    "Frozen classification threshold transfers poorly to some new stations. Do not select a replacement primary model on the external evaluation data.",
+    "No claim of nationwide generalisability, calibrated probabilities, statistical superiority or actual intervention efficacy.",
+    "Final research questions, scope and academic integrity compliance require supervisor/university confirmation."
+  ]
+}
+
+PRIMARY MODEL
+                        model_name          experiment     algorithm   period  connections  positive_cases  positive_rate  threshold  average_precision  roc_auc  precision   recall       f1  accuracy  brier_score  true_negatives  false_positives  false_negatives  true_positives                      evaluation
+C_upstream_schedule__Random_Forest C_upstream_schedule Random_Forest  January        10468            1064       0.101643   0.189591           0.393821 0.828099   0.351562 0.549812 0.428886  0.851165     0.075452            8325             1079              479             585                         January
+C_upstream_schedule__Random_Forest C_upstream_schedule Random_Forest February        70898            6624       0.093430   0.189591           0.397606 0.825430   0.352582 0.557669 0.432022  0.863000     0.069594           57491             6783             2930            3694                        February
+C_upstream_schedule__Random_Forest C_upstream_schedule Random_Forest      NaN       562207           25220       0.044859   0.189591           0.187275 0.821319   0.068742 0.892347 0.127650  0.452879     0.071694          232107           304880             2715           22505 Additional stations in February
+
+FIVE-MINUTE POLICY COMPARISON (validation budget 3.75)
+family     policy  hold_minutes  slack_threshold  risk_threshold  arrival_delay_minutes  connections  unique_departures  baseline_infeasible  after_infeasible  preserved_connections  reduction_pct  held_departures  total_holding_minutes  mean_hold_per_departure  held_without_preserved_sample_connections  validation_budget  validation_mean_hold  validation_mean_preserved  test_budget_exceeded
+   all      all_3             3              NaN             NaN                      5        10468               1826                 1922               802                   1120      58.272633             1826                   5478                 3.000000                                        807               3.75              3.000000                     934.75                 False
+ slack slack_4_10             4             10.0             NaN                      5        10468               1826                 1922               592                   1330      69.198751             1712                   6848                 3.750274                                        545               3.75              3.701456                    1037.50                  True
+  risk   risk_5_0             5              NaN        0.135581                      5        10468               1826                 1922               192                   1730      90.010406             1430                   7150                 3.915663                                        162               3.75              3.750000                    1287.00                  True
+hybrid hybrid_5_0             5              5.0        0.135581                      5        10468               1826                 1922               192                   1730      90.010406             1346                   6730                 3.685652                                         78               3.75              3.510316                    1241.25                 False

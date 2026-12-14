@@ -1,0 +1,125 @@
+PASS: FINAL_RESEARCH_RESULTS present
+PASS: PHASE_17_MITIGATION present
+PASS: PHASE_18A_HORIZON_AUDIT present
+PASS: PHASE_18B_HORIZON_MODELS present
+PASS: PHASE_18C_VERIFICATION present
+PASS: PHASE_19_NETWORK_FEATURES present
+PASS: PHASE_20_INTERVENTION_OPTIMISATION present
+PASS: PHASE_21B_FEBRUARY_PREPROCESSING present
+PASS: PHASE_21C_TEMPORAL_VALIDATION present
+PASS: PHASE_22A_STATION_CONNECTIONS present
+PASS: PHASE_22B_GEOGRAPHICAL_VALIDATION present
+PASS: Phase 15 primary model and original scenario
+PASS: 17: 189 saved rows
+PASS: 18B: 84 saved rows
+PASS: 18B matched: 12 saved rows
+PASS: 19: 78 saved rows
+PASS: 20: 108 saved rows
+PASS: 21C: 24 saved rows
+PASS: 22B: 12 saved rows
+PASS: 22B station: 72 saved rows
+PASS: Matched horizon checks and near-threshold difference
+PASS: Horizon coverage
+PASS: Phase 17 preservation arithmetic
+PASS: Phase 20 preservation arithmetic
+PASS: Phase 20 holding costs
+PASS: Phase 20 test budget flags
+PASS: Phase 21 confusion counts
+PASS: Phase 21 accuracy arithmetic
+PASS: Phase 22 confusion counts
+PASS: Phase 22 accuracy arithmetic
+PASS: Phase 22 station confusion counts
+PASS: Phase 22 station accuracy arithmetic
+PASS: Same 12 original model names
+PASS: Additional station coverage
+PASS: Geographical model cohort
+PASS: Temporal cohorts
+PASS: Station counts reconcile to pooled results
+PASS: Equal-ID macro AP reconciles
+PASS: Frozen primary threshold and original AP/AUC
+PASS: Phase 20 hybrid comparison
+PASS: 17 recorded source hash: RESULTS\passenger_journey_risk_assessment.parquet
+PASS: 17 recorded source hash: RESULTS\ml_test_predictions.parquet
+PASS: 17 recorded source hash: RESULTS\ml_model_registry.json
+PASS: 17 recorded source hash: RESULTS\journey_delay_scenarios.csv
+PASS: 17 recorded source hash: PROCESSED_DATASETS\final_ml_test.parquet
+PASS: 18A recorded source hash: PROCESSED_DATASETS\final_ml_dataset.parquet
+PASS: 18A recorded source hash: PROCESSED_DATASETS\passenger_connections.parquet
+PASS: 18A recorded source hash: PROCESSED_DATASETS\regional_planned_events.parquet
+PASS: 18B recorded source hash: PHASE_18A_HORIZON_AUDIT\horizon_features.parquet
+PASS: 18B recorded source hash: PHASE_18A_HORIZON_AUDIT\feature_policy.json
+PASS: 18B recorded source hash: PHASE_18A_HORIZON_AUDIT\horizon_feature_coverage.csv
+PASS: 18C recorded source hash: PHASE_18B_HORIZON_MODELS\horizon_test_predictions.parquet
+PASS: 18C recorded source hash: PHASE_18B_HORIZON_MODELS\matched_horizon_comparison.csv
+PASS: 18C recorded source hash: PHASE_18B_HORIZON_MODELS\FIGURES\18B_02_matched_horizon_ap.png
+PASS: 19 recorded source hash: PHASE_18A_HORIZON_AUDIT\horizon_features.parquet
+PASS: 19 recorded source hash: PHASE_18A_HORIZON_AUDIT\feature_policy.json
+PASS: 19 recorded source hash: PHASE_18A_HORIZON_AUDIT\horizon_feature_coverage.csv
+PASS: 19 recorded source hash: PROCESSED_DATASETS\final_ml_dataset.parquet
+PASS: 19 recorded source hash: PROCESSED_DATASETS\passenger_connections.parquet
+PASS: 19 recorded source hash: PROCESSED_DATASETS\regional_planned_events.parquet
+PASS: 20 recorded source hash: PROCESSED_DATASETS\final_ml_validation.parquet
+PASS: 20 recorded source hash: PROCESSED_DATASETS\final_ml_test.parquet
+PASS: 20 recorded source hash: RESULTS\ml_validation_predictions.parquet
+PASS: 20 recorded source hash: RESULTS\ml_test_predictions.parquet
+PASS: 20 recorded source hash: RESULTS\ml_model_registry.json
+PASS: 20 recorded source hash: PHASE_17_MITIGATION\mitigation_scenarios.csv
+PASS: 21B recorded source hash: DATASETS\FEBRUARY_2025\PLAN\data-2025-02.parquet
+PASS: 21B recorded source hash: DATASETS\FEBRUARY_2025\CHANGE\data-2025-02.parquet
+PASS: 21B recorded source hash: 04_data_cleaning_integration.py
+PASS: 21B recorded source hash: 05_train_event_outcomes.py
+PASS: 21B recorded source hash: 07_passenger_connection_construction.py
+PASS: 21C recorded source hash: PROCESSED_DATASETS\station_network_features.parquet
+PASS: 21C recorded source hash: RESULTS\railway_network_edges.csv
+PASS: 21C recorded source hash: RESULTS\ml_model_registry.json
+PASS: 21C recorded source hash: RESULTS\final_ml_feature_configuration.json
+PASS: 21C recorded source hash: RESULTS\ml_test_predictions.parquet
+PASS: 21C recorded source hash: PROCESSED_DATASETS\final_ml_test.parquet
+PASS: 21C recorded source hash: PROCESSED_DATASETS\final_ml_dataset.parquet
+PASS: 21C recorded source hash: PHASE_21B_FEBRUARY_PREPROCESSING\PROCESSED_DATASETS\passenger_connections.parquet
+PASS: 21C recorded source hash: PHASE_21B_FEBRUARY_PREPROCESSING\PROCESSED_DATASETS\regional_planned_events.parquet
+PASS: 21C recorded source hash: PHASE_21B_FEBRUARY_PREPROCESSING\february_preprocessing_summary.json
+PASS: 21C recorded source hash: MODELS\A_baseline__Logistic_Regression.joblib
+PASS: 21C recorded source hash: MODELS\A_baseline__Random_Forest.joblib
+PASS: 21C recorded source hash: MODELS\A_baseline__XGBoost.joblib
+PASS: 21C recorded source hash: MODELS\B_station_network__Logistic_Regression.joblib
+PASS: 21C recorded source hash: MODELS\B_station_network__Random_Forest.joblib
+PASS: 21C recorded source hash: MODELS\B_station_network__XGBoost.joblib
+PASS: 21C recorded source hash: MODELS\C_upstream_schedule__Logistic_Regression.joblib
+PASS: 21C recorded source hash: MODELS\C_upstream_schedule__Random_Forest.joblib
+PASS: 21C recorded source hash: MODELS\C_upstream_schedule__XGBoost.joblib
+PASS: 21C recorded source hash: MODELS\D_network_aware__Logistic_Regression.joblib
+PASS: 21C recorded source hash: MODELS\D_network_aware__Random_Forest.joblib
+PASS: 21C recorded source hash: MODELS\D_network_aware__XGBoost.joblib
+PASS: 22A recorded source hash: PHASE_21B_FEBRUARY_PREPROCESSING\PROCESSED_DATASETS\train_event_outcomes.parquet
+PASS: 22A recorded source hash: PHASE_21B_FEBRUARY_PREPROCESSING\february_preprocessing_summary.json
+PASS: 22A recorded source hash: PROCESSED_DATASETS\final_ml_dataset.parquet
+PASS: 22A recorded source hash: PROCESSED_DATASETS\station_network_features.parquet
+PASS: 22A recorded source hash: PHASE_21C_TEMPORAL_VALIDATION\temporal_validation_summary.json
+PASS: 22A recorded source hash: 07_passenger_connection_construction.py
+PASS: 22B recorded source hash: PHASE_22A_STATION_CONNECTIONS\eligible_station_connections.parquet
+PASS: 22B recorded source hash: PHASE_22A_STATION_CONNECTIONS\station_preprocessing_summary.json
+PASS: 22B recorded source hash: PHASE_21B_FEBRUARY_PREPROCESSING\PROCESSED_DATASETS\regional_planned_events.parquet
+PASS: 22B recorded source hash: PROCESSED_DATASETS\final_ml_dataset.parquet
+PASS: 22B recorded source hash: PROCESSED_DATASETS\final_ml_train.parquet
+PASS: 22B recorded source hash: PROCESSED_DATASETS\station_network_features.parquet
+PASS: 22B recorded source hash: RESULTS\railway_network_edges.csv
+PASS: 22B recorded source hash: RESULTS\ml_model_registry.json
+PASS: 22B recorded source hash: RESULTS\final_ml_feature_configuration.json
+PASS: 22B recorded source hash: PHASE_21C_TEMPORAL_VALIDATION\temporal_validation_summary.json
+PASS: 22B recorded source hash: PHASE_21C_TEMPORAL_VALIDATION\temporal_model_metrics.csv
+PASS: 22B recorded source hash: 21C_temporal_validation.py
+PASS: 22B recorded source hash: MODELS\A_baseline__Logistic_Regression.joblib
+PASS: 22B recorded source hash: MODELS\A_baseline__Random_Forest.joblib
+PASS: 22B recorded source hash: MODELS\A_baseline__XGBoost.joblib
+PASS: 22B recorded source hash: MODELS\B_station_network__Logistic_Regression.joblib
+PASS: 22B recorded source hash: MODELS\B_station_network__Random_Forest.joblib
+PASS: 22B recorded source hash: MODELS\B_station_network__XGBoost.joblib
+PASS: 22B recorded source hash: MODELS\C_upstream_schedule__Logistic_Regression.joblib
+PASS: 22B recorded source hash: MODELS\C_upstream_schedule__Random_Forest.joblib
+PASS: 22B recorded source hash: MODELS\C_upstream_schedule__XGBoost.joblib
+PASS: 22B recorded source hash: MODELS\D_network_aware__Logistic_Regression.joblib
+PASS: 22B recorded source hash: MODELS\D_network_aware__Random_Forest.joblib
+PASS: 22B recorded source hash: MODELS\D_network_aware__XGBoost.joblib
+PASS: 27 revised original figures
+PASS: 39 distinct final figure sources

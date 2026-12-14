@@ -1,0 +1,72 @@
+{
+  "fits": 42,
+  "metrics_rows": 84,
+  "horizons_evaluated": [
+    15,
+    30,
+    45
+  ],
+  "unsupported_horizon": 60,
+  "feature_groups": {
+    "A_baseline": [
+      "scheduled_transfer_minutes",
+      "arrival_hour",
+      "departure_hour",
+      "day_of_week",
+      "is_weekend",
+      "is_peak_hour",
+      "hour_sin",
+      "hour_cos"
+    ],
+    "C_upstream_schedule": [
+      "scheduled_transfer_minutes",
+      "arrival_hour",
+      "departure_hour",
+      "day_of_week",
+      "is_weekend",
+      "is_peak_hour",
+      "hour_sin",
+      "hour_cos",
+      "upstream_available",
+      "upstream_sequence_gap",
+      "upstream_scheduled_travel_minutes"
+    ]
+  },
+  "categorical_features": [
+    "eva",
+    "arrival_train_type",
+    "departure_train_type",
+    "platform_group"
+  ],
+  "fixed_parameters": {
+    "Logistic_Regression": {
+      "C": 1.0
+    },
+    "Random_Forest": {
+      "n_estimators": 150,
+      "max_depth": 8,
+      "min_samples_leaf": 10
+    },
+    "XGBoost": {
+      "n_estimators": 150,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    }
+  },
+  "seed": 42,
+  "threshold_rule": "Maximum validation F1; no test threshold tuning",
+  "cohort_design": "Native horizons and paired 15 vs 30/45, matching all three splits",
+  "source_sha256": {
+    "horizon_features.parquet": "4a8b410bb1b181f4afc5fb6a2bfe7bc13150141fb62e0f21ab8c1ed4bc876d9c",
+    "feature_policy.json": "9e758bc2b069c78d65629f7b69305f98a3ca5161c15a024a23c199cc4319f571",
+    "horizon_feature_coverage.csv": "de9ccc0d0e71210636d94c70ac4a016314216dd44546eb97d50ac9645221cbc9"
+  },
+  "limitations": [
+    "Exploratory extension using previously analysed January test dates; no external validation.",
+    "15-minute models newly fitted with fixed parameters and recomputed Phase 18A features; not replacements for Phase 12 frozen models.",
+    "No live operational validation; schedule snapshot availability is a proxy.",
+    "45-minute cohort small; native cohorts differ in composition and prevalence.",
+    "No current delay updates used as predictors.",
+    "AP differences descriptive, no statistical significance or calibrated probability claims."
+  ]
+}

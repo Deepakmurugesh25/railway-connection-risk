@@ -1,0 +1,51 @@
+{
+  "primary_model": "C_upstream_schedule__Random_Forest",
+  "final_connections": 562207,
+  "positive_proxy_labels": 25220,
+  "station_ids": {
+    "08000049": "Braunschweig Hbf",
+    "08000050": "Bremen Hbf",
+    "08002549": "Hamburg Hbf",
+    "08098549": "Hamburg Hbf",
+    "08003200": "Kassel-Wilhelmshöhe",
+    "08006552": "Wolfsburg Hbf"
+  },
+  "models_evaluated": 12,
+  "predictions": 6746484,
+  "model_retraining_performed": false,
+  "test_threshold_optimisation_performed": false,
+  "source_hashes": {
+    "PHASE_22A_STATION_CONNECTIONS\\eligible_station_connections.parquet": "89360091ddc4826633782af797f15b7582a3e66649cf0720b470f7d886042191",
+    "PHASE_22A_STATION_CONNECTIONS\\station_preprocessing_summary.json": "d82fdcdd0232fa45a3cae42520fe38fa8b971262a83db037834f36be858f6322",
+    "PHASE_21B_FEBRUARY_PREPROCESSING\\PROCESSED_DATASETS\\regional_planned_events.parquet": "aed3d72cf8a644492ca896374c9c835455bdb54a4746bba70a1cb7264c238f65",
+    "PROCESSED_DATASETS\\final_ml_dataset.parquet": "2bfb398f6e1c9f5f45c824ad9c416be981f75e016751b063f3c5e32711699eb4",
+    "PROCESSED_DATASETS\\final_ml_train.parquet": "81a8e1a8357377ec8b18183bb93619fc557f72abdb15b61794f0c8c44f7e47db",
+    "PROCESSED_DATASETS\\station_network_features.parquet": "4cb015d6221072ee930dbe95a84f6c3d217154a5f88f05f5ddf1ee854d4dbeb8",
+    "RESULTS\\railway_network_edges.csv": "43899abb67374128c5f71e7ef15dcd824d471baaeea5bdc2e7b86cc3bd6e2797",
+    "RESULTS\\ml_model_registry.json": "61fc1e09323e2a188c00497415eef4a8f6926deb7a15aa0532b8b3947279d85c",
+    "RESULTS\\final_ml_feature_configuration.json": "1c543ae8685e69370cf4450462843478e4674aaf51022167db94e2704d31bfe3",
+    "PHASE_21C_TEMPORAL_VALIDATION\\temporal_validation_summary.json": "290e82a28cbc07a828eb478747fde03cc17795ab59ef3bb2382ef69cb8309321",
+    "PHASE_21C_TEMPORAL_VALIDATION\\temporal_model_metrics.csv": "4441f9e2d2714a0691147e6b86f67389765ec82d4b6012603fa2a443604aaa4f",
+    "21C_temporal_validation.py": "b556e791f3be61dbab274773b1dcf61069e633186d9065abbe51af7ad8587094",
+    "MODELS\\A_baseline__Logistic_Regression.joblib": "8c91f8554080e4312ae760e6213cbd410a54da6b6f30d6ed93c6c574657dd05b",
+    "MODELS\\A_baseline__Random_Forest.joblib": "c0c255aa6553dfba2d5423a9aa56e40ed9794118b92448b4991d2dab9aefd689",
+    "MODELS\\A_baseline__XGBoost.joblib": "80245687656ec61c06723d0b7f51e6a44150b1427129d185d8cb6b3d1ee1f826",
+    "MODELS\\B_station_network__Logistic_Regression.joblib": "8321d5aabfa2c2ff05e11e2dc50da6ff3f0bf1e8cf0515a0e02024f0983122d6",
+    "MODELS\\B_station_network__Random_Forest.joblib": "9e9cc716fee1c8f9bf16c6b2043eddf527d6e5d17b6a1e63981b5da9681781ee",
+    "MODELS\\B_station_network__XGBoost.joblib": "3d7aef789aff3df9999218a4db1e4b2e26410e996d3ce217299d72a2677f5f53",
+    "MODELS\\C_upstream_schedule__Logistic_Regression.joblib": "f64a7cb214c84dbe4040b8182b0d65b8b82b7e8f7cb72c364bf0bf9e05a040a4",
+    "MODELS\\C_upstream_schedule__Random_Forest.joblib": "007a960730145f82f6fadb25cd87ed6c8b79948f70656f5a3376ec538a36e228",
+    "MODELS\\C_upstream_schedule__XGBoost.joblib": "34a090bbb6c967f375a38f8ecd3175ec74098a0c84832e8f157bd89646c6a7e0",
+    "MODELS\\D_network_aware__Logistic_Regression.joblib": "17010a30c43ee52853b0d27144b955feee3a86dcdfc9a53182b0a6671a1fe0f0",
+    "MODELS\\D_network_aware__Random_Forest.joblib": "efb94e93fb9d175b179219e001e9195368ea13ce7c164059bc9aa55f2a5c34ac",
+    "MODELS\\D_network_aware__XGBoost.joblib": "4d5a3e534885a79bb27be38ff9edf723bdd42a5d9d5ddcbab5be015d7fa1b93c"
+  },
+  "limitations": [
+    "Additional EVA IDs absent from supervised January sample but present in historical graph.",
+    "Two Hamburg IDs retained separately; not six distinct physical stations.",
+    "Hamburg dominance and different label prevalence affect pooled metrics; macro and exclusion checks are descriptive.",
+    "Unseen categories are handled by frozen pipelines; no refitting.",
+    "Historical timing-based proxies, not observed passenger trips.",
+    "One later month and selected stations only; no nationwide or real-world intervention claim."
+  ]
+}

@@ -1,0 +1,17 @@
+TRAIN EVENT OUTCOME ANALYSIS
+============================================================
+
+TRAIN OUTCOME COVERAGE
+ total_events  reported_arrivals  reported_departures  valid_arrival_delay_values  valid_departure_delay_values  arrival_cancellation_flags  departure_cancellation_flags
+      1413426            1091902              1092760                     1065692                       1066769                       50446                         50048
+
+REPORTED DELAY STATISTICS
+ mean_arrival_delay  median_arrival_delay  mean_departure_delay  median_departure_delay  minimum_arrival_delay  maximum_arrival_delay
+               2.86                   1.0                  2.45                     1.0                 -780.0                  418.0
+
+SNAPSHOT TIMING DIAGNOSTICS
+ first_snapshot_before_arrival  first_snapshot_before_departure  arrival_update_older_than_latest_snapshot  departure_update_older_than_latest_snapshot
+                        581190                           541850                                          1                                            2
+
+TRAIN EVENT OUTCOMES SAVED
+TRAIN EVENT OUTCOME ANALYSIS COMPLETED

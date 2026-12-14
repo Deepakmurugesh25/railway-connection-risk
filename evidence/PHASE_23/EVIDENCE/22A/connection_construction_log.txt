@@ -1,0 +1,34 @@
+PASSENGER CONNECTION CONSTRUCTION
+============================================================
+
+CONNECTION DATASET SUMMARY
+ total_candidate_connections  labelled_connections  missed_connections  feasible_connections  unlabelled_connections  missed_connection_percentage
+                     2238667               2055927               40751               2015176                  182740                          1.98
+
+CONNECTION OUTCOME QUALITY
+        outcome_quality  connections
+ eligible_outcome_proxy      2055927
+  cancellation_evidence       131412
+        missing_outcome        29417
+       timing_uncertain        20852
+outside_delay_threshold         1059
+
+STATION LEVEL CONNECTION ANALYSIS
+       station_name  candidate_connections  labelled_connections  missed_connections  missed_percentage
+        Hamburg Hbf                1994003               1827854             30893.0               1.69
+         Bremen Hbf                 130913                119360              5276.0               4.42
+   Braunschweig Hbf                  72537                 69535              3033.0               4.36
+Kassel-Wilhelmshöhe                  37154                 35234              1311.0               3.72
+      Wolfsburg Hbf                   4060                  3944               238.0               6.03
+
+ARRIVAL DELAY AND CONNECTION RISK
+            delay_group  connections  missed_connections  missed_percentage
+       01 Early arrival       325677                 2.0               0.00
+             02 On time       819626               174.0               0.02
+03 Small delay: 1-5 min       760407             18302.0               2.41
+     04 Delay: 6-10 min        94836              8440.0               8.90
+    05 Delay: 11-30 min        49306             10376.0              21.04
+  06 Delay: over 30 min         6075              3457.0              56.91
+
+PASSENGER CONNECTION DATASET SAVED
+PASSENGER CONNECTION CONSTRUCTION COMPLETED

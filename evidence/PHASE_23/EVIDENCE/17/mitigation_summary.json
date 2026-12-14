@@ -1,0 +1,30 @@
+{
+  "primary_model": "C_upstream_schedule__Random_Forest",
+  "frozen_threshold": 0.18959134120963123,
+  "test_connections": 10468,
+  "unique_local_departures": 1826,
+  "high_risk_connections": 1664,
+  "policies": 7,
+  "scenario_policy_rows": 189,
+  "checks_passed": 25,
+  "source_sha256": {
+    "RESULTS\\passenger_journey_risk_assessment.parquet": "662fb7092d33f7fbcc6ef1a0887c3e5bd05217bd83b98be4f28448ff64bbb313",
+    "RESULTS\\ml_test_predictions.parquet": "3bf73ab6925b6d9b81dfdf9fbe904f319e73d46dce48fc02b50663cec77847f7",
+    "RESULTS\\ml_model_registry.json": "61fc1e09323e2a188c00497415eef4a8f6926deb7a15aa0532b8b3947279d85c",
+    "RESULTS\\journey_delay_scenarios.csv": "460cd8a3fa5a5e1189b920682b75069b64c7ccacd64d58835606accbc877e65a",
+    "PROCESSED_DATASETS\\final_ml_test.parquet": "24d2fe42a2975df20710f4446917ffd3c1ac8eba55b8f5400a5f324088566487"
+  },
+  "limitations": [
+    "Offline local counterfactual experiment. Every incoming candidate is assigned the same scenario delay; all outgoing departures begin on schedule.",
+    "No hold: zero; All: fixed 2/5-minute hold for every sampled departure; Slack: fixed 2/5-minute hold if at least one sampled connection has scheduled slack <=5 minutes; ML: fixed 2/5-minute hold if at least one sampled connection exceeds or equals the frozen validation-selected classification threshold.",
+    "Trigger uses original planned transfer times or frozen risk scores, never the realised label or simulated required hold. Decisions and threshold were not tuned to these simulation outcomes.",
+    "One local hold per (station identifier, departure event identifier); the same hold applies to all sampled incoming candidates at that departure. Multiple stations on a train route are NOT linked operationally.",
+    "Benefit is a count of preserved candidate transfer opportunities, NOT actual passengers. Cost is sum of local holding minutes across sampled departure events, NOT passenger delay or a network-wide operating cost.",
+    "Held without preserved sample connections does not mean objectively unnecessary in practice: unsampled passengers and other effects are unknown.",
+    "Sensitivity uses the same selected test sample at minimum transfer assumptions 3, 5, 7 minutes; slack-trigger classification remains fixed at original 5-minute assumption.",
+    "No network delay propagation, dispatch feasibility, safety/headway, rolling stock, demand, capacity, downstream delay costs, or full rerouting model. No real-world effectiveness claim.",
+    "The existing test set was already analysed in phases 13\u201316; this is a retrospective exploratory policy analysis, not fresh independent validation. No statistical significance or causal field claim.",
+    "Later alternatives were analysed in Phase 14; their validity after multiple holds is not established, so this phase does not reuse departure gaps as mitigation savings.",
+    "Supervisor approval of expanded scope and any required AI/code disclosure remain necessary."
+  ]
+}

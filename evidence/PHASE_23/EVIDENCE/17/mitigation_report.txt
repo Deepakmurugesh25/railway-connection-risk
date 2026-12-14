@@ -1,0 +1,50 @@
+PHASE 17 — LOCAL HOLDING SIMULATION
+
+    policy  baseline_infeasible  after_infeasible  preserved_connections  reduction_pct  held_departures  total_holding_minutes
+S0_no_hold                 1922              1922                      0           0.00                0                      0
+  S1_all_2                 1922              1018                    904          47.03             1826                   3652
+  S2_all_5                 1922                 0                   1922         100.00             1826                   9130
+S3_slack_2                 1922              1018                    904          47.03             1539                   3078
+S4_slack_5                 1922                 0                   1922         100.00             1539                   7695
+ S5_risk_2                 1922              1433                    489          25.44             1117                   2234
+ S6_risk_5                 1922               452                   1470          76.48             1117                   5585
+
+ASSUMPTIONS AND LIMITATIONS
+- Offline local counterfactual experiment. Every incoming candidate is assigned the same scenario delay; all outgoing departures begin on schedule.
+- No hold: zero; All: fixed 2/5-minute hold for every sampled departure; Slack: fixed 2/5-minute hold if at least one sampled connection has scheduled slack <=5 minutes; ML: fixed 2/5-minute hold if at least one sampled connection exceeds or equals the frozen validation-selected classification threshold.
+- Trigger uses original planned transfer times or frozen risk scores, never the realised label or simulated required hold. Decisions and threshold were not tuned to these simulation outcomes.
+- One local hold per (station identifier, departure event identifier); the same hold applies to all sampled incoming candidates at that departure. Multiple stations on a train route are NOT linked operationally.
+- Benefit is a count of preserved candidate transfer opportunities, NOT actual passengers. Cost is sum of local holding minutes across sampled departure events, NOT passenger delay or a network-wide operating cost.
+- Held without preserved sample connections does not mean objectively unnecessary in practice: unsampled passengers and other effects are unknown.
+- Sensitivity uses the same selected test sample at minimum transfer assumptions 3, 5, 7 minutes; slack-trigger classification remains fixed at original 5-minute assumption.
+- No network delay propagation, dispatch feasibility, safety/headway, rolling stock, demand, capacity, downstream delay costs, or full rerouting model. No real-world effectiveness claim.
+- The existing test set was already analysed in phases 13–16; this is a retrospective exploratory policy analysis, not fresh independent validation. No statistical significance or causal field claim.
+- Later alternatives were analysed in Phase 14; their validity after multiple holds is not established, so this phase does not reuse departure gaps as mitigation savings.
+- Supervisor approval of expanded scope and any required AI/code disclosure remain necessary.
+
+CHECKS
+Synthetic shared-departure test
+Synthetic partial recovery test
+Synthetic no-benefit cost test
+Frozen validation-selected threshold available
+Identical expected test sample size
+risk connection keys complete and unique
+predictions connection keys complete and unique
+test connection keys complete and unique
+All test and frozen prediction keys reconcile
+Risk scores unchanged
+Historical proxy labels unchanged (not used by policies)
+High-risk trigger reproduces frozen classification
+arrival_planned_time complete
+departure_planned_time complete
+prediction_time complete
+prediction_time_test complete
+Existing prediction timestamps precede departure
+Scheduled transfer intervals within Phase 14 range
+Each local departure assigned to one station
+Each local departure has consistent scheduled timestamp
+Original scenario grid available
+All nine original Phase 14 baseline counts exactly reproduced
+Five-minute baseline: 1,922 infeasible opportunities
+All predefined scenarios and station summaries evaluated
+All five source files remain byte-for-byte unchanged

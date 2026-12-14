@@ -1,0 +1,58 @@
+PHASE 24B: HISTORICAL REPORTED-TIMING REPLAY
+
+                policy family  hold_minutes  slack_threshold  risk_threshold  validation_budget  connections  unique_departures  baseline_infeasible  after_infeasible  preserved_connections  reduction_pct  held_departures  total_holding_minutes  mean_hold_per_departure  held_without_preserved_sample_connections  departures_blocked_by_cutoff  preserved_per_100_holding_minutes  budget_exceeded
+recorded_no_extra_hold   none             0              NaN             NaN                NaN        70898              10768                 6624              6624                      0       0.000000                0                    0.0                 0.000000                                          0                             0                                NaN            False
+                 all_1    all             1              NaN             NaN               1.25        70898              10768                 6624              5459                   1165      17.587560            10768                10768.0                 1.000000                                       9666                             0                          10.819094            False
+                 all_2    all             2              NaN             NaN               2.50        70898              10768                 6624              4548                   2076      31.340580            10768                21536.0                 2.000000                                       8883                             0                           9.639673            False
+                 all_3    all             3              NaN             NaN               3.75        70898              10768                 6624              3889                   2735      41.289251            10768                32304.0                 3.000000                                       8336                             0                           8.466444            False
+             slack_4_0  slack             4              0.0             NaN               1.25        70898              10768                 6624              5215                   1409      21.271135             2632                10528.0                 0.977712                                       1442                             0                          13.383359            False
+             slack_5_2  slack             5              2.0             NaN               2.50        70898              10768                 6624              4065                   2559      38.632246             4871                24355.0                 2.261794                                       2743                             0                          10.507083            False
+            slack_4_10  slack             4             10.0             NaN               3.75        70898              10768                 6624              3415                   3209      48.445048             9882                39528.0                 3.670877                                       7092                             0                           8.118296            False
+              risk_2_1   risk             2              NaN        0.189591               1.25        70898              10768                 6624              4826                   1798      27.143720             6936                13872.0                 1.288262                                       5319                             0                          12.961361             True
+              risk_5_2   risk             5              NaN        0.227507               2.50        70898              10768                 6624              3663                   2961      44.701087             5941                29705.0                 2.758637                                       3461                             0                           9.968019             True
+              risk_5_0   risk             5              NaN        0.135581               3.75        70898              10768                 6624              3154                   3470      52.385266             8563                42815.0                 3.976133                                       5622                             0                           8.104636             True
+            hybrid_4_3 hybrid             4              5.0        0.332501               1.25        70898              10768                 6624              4981                   1643      24.803744             3099                12396.0                 1.151189                                       1732                             0                          13.254276            False
+            hybrid_5_2 hybrid             5              5.0        0.227507               2.50        70898              10768                 6624              3668                   2956      44.625604             5892                29460.0                 2.735884                                       3417                             0                          10.033944             True
+            hybrid_5_0 hybrid             5              5.0        0.135581               3.75        70898              10768                 6624              3208                   3416      51.570048             8154                40770.0                 3.786218                                       5265                             0                           8.378710             True
+
+LIMITATIONS
+- Retrospective historical reported timing replay, not a prospective or causal field evaluation. Reported final timings are proxies, not independently observed actual arrival/departure times.
+- Original February pilot-station evaluation cohort only (70,898 labelled opportunities); not a fresh holdout for model assessment because February was already analysed in Phase 21. Additional stations are not evaluated in this phase.
+- All 12 Phase 20 policies and parameters were selected using January validation under synthetic scenarios and are frozen before this replay. No February policy selection, fitting or threshold tuning.
+- Policy decisions use the maximum frozen risk score and/or minimum scheduled transfer slack across sampled candidates for each local departure. Scores are issued at least five minutes before scheduled departure. A reported departure at or before that decision time is excluded from holding. This gate assumes departure status could be observed operationally at decision time.
+- The candidate cohort is selected retrospectively using label availability and quality. Complete deployment-time candidate coverage and real-time data availability have not been established. The replay is conditional on the selected cohort.
+- The recorded baseline includes any historical delays or interventions already present. Additional fixed minutes are added to the reported departure, with incoming timings unchanged. No operational feasibility, dispatch authority, platform conflicts, network propagation or passenger counts are modelled.
+- Benefit is a count of timing-based connection opportunities, not passengers or causal savings. Cost is additional local holding minutes, counted once per station/departure identifier. A train may appear at several stations; network-wide effects are not modelled.
+- Budget is the January validation target, not a guaranteed February constraint. Violations are reported without changing policies. No claim of real-world passenger disruption reduction is supported.
+
+CHECKS
+PASS: Frozen Phase 20 policy CSV matches audited export byte-for-byte
+PASS: Original 12 policy-budget combinations
+PASS: Policy parameters valid
+PASS: Complete unique keys in source
+PASS: Complete unique keys in source
+PASS: Expected February primary prediction cohort
+PASS: Exact February labels and keys reconciled
+PASS: Original outcome-quality filter retained
+PASS: Frozen prediction scores and classifier threshold consistent
+PASS: arrival_planned_time complete
+PASS: departure_planned_time complete
+PASS: arrival_plan_snapshot complete
+PASS: departure_plan_snapshot complete
+PASS: final_reported_arrival complete
+PASS: final_reported_departure complete
+PASS: prediction_time complete
+PASS: Original 15-minute prediction cutoff and plan availability
+PASS: February prediction window retained
+PASS: Recomputed scheduled transfer times match source
+PASS: Recomputed reported transfer times match source
+PASS: Original 5–60 minute scheduled transfer window
+PASS: Historical reported timing baseline reproduces all 6,624 proxy failures
+PASS: One station_name per local departure
+PASS: One departure_planned_time per local departure
+PASS: One final_reported_departure per local departure
+PASS: All sampled scores issued by scheduled decision cutoff
+PASS: Contiguous unique departure groups
+PASS: All frozen policies and recorded baseline evaluated
+PASS: No-extra-hold baseline unchanged
+PASS: All three source files remain byte-for-byte unchanged
