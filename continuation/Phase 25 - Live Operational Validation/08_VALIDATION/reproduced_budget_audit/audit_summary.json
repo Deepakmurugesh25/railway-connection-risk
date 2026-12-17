@@ -1,0 +1,67 @@
+{
+  "analysis": "Post-hoc descriptive stress test of previously exported historical replay tables; not a new field trial, prospective prediction test or independently reproduced row-level replay.",
+  "source_sha256": {
+    "historical_policy_metrics.csv": "8f51135d718420b7aa125b9851f68ba5cd2fef6b86a2dba93f3dc76bab5474f9",
+    "historical_station_metrics.csv": "4dfedc0b8f16c943863138e17b5a062e4fd872256f07c4b5885bf740646c06bc"
+  },
+  "pooled_rows_checked": 13,
+  "station_rows_checked": 39,
+  "intervention_policies": 12,
+  "pooled_budget_passes": 7,
+  "all_station_budget_passes": 4,
+  "descriptive_comparison": [
+    {
+      "budget": 1.25,
+      "rule": "passes_pooled_budget",
+      "policy": "hybrid_4_3",
+      "preserved": 1643,
+      "reduction_pct": 24.803744,
+      "mean_hold": 1.151189
+    },
+    {
+      "budget": 1.25,
+      "rule": "passes_every_station_budget",
+      "policy": "slack_4_0",
+      "preserved": 1409,
+      "reduction_pct": 21.271135,
+      "mean_hold": 0.977712
+    },
+    {
+      "budget": 2.5,
+      "rule": "passes_pooled_budget",
+      "policy": "slack_5_2",
+      "preserved": 2559,
+      "reduction_pct": 38.632246,
+      "mean_hold": 2.261794
+    },
+    {
+      "budget": 2.5,
+      "rule": "passes_every_station_budget",
+      "policy": "all_2",
+      "preserved": 2076,
+      "reduction_pct": 31.34058,
+      "mean_hold": 2.0
+    },
+    {
+      "budget": 3.75,
+      "rule": "passes_pooled_budget",
+      "policy": "slack_4_10",
+      "preserved": 3209,
+      "reduction_pct": 48.445048,
+      "mean_hold": 3.670877
+    },
+    {
+      "budget": 3.75,
+      "rule": "passes_every_station_budget",
+      "policy": "all_3",
+      "preserved": 2735,
+      "reduction_pct": 41.289251,
+      "mean_hold": 3.0
+    }
+  ],
+  "notes": [
+    "Station rule applies each existing January policy target separately to each station, not an operator-approved capacity limit.",
+    "Comparisons are descriptive and retrospectively identified on February, not new policy selection or independent test.",
+    "All rows reconcile; existing recorded timing-based counterfactuals are unchanged. No new ML fit or causal/field evidence."
+  ]
+}

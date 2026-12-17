@@ -1,0 +1,441 @@
+{
+    "random_seed": 42,
+    "target": "missed_connection",
+    "prediction_horizon_minutes": 15,
+    "selection_metric": "average_precision",
+    "threshold_metric": "f1",
+    "best_validation_model": "C_upstream_schedule__Random_Forest",
+    "training_connections": 27663,
+    "validation_connections": 9022,
+    "test_data_loaded": false,
+    "probability_calibration_performed": false,
+    "software_versions": {
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "scikit_learn": "1.10.0",
+        "xgboost": "3.4.1"
+    },
+    "models": {
+        "A_baseline__Logistic_Regression": {
+            "experiment": "A_baseline",
+            "algorithm": "Logistic_Regression",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 12,
+            "parameters": {
+                "C": 0.1
+            },
+            "threshold": 0.25213294411590303,
+            "validation_average_precision": 0.41594219657691356,
+            "model_file": "MODELS/A_baseline__Logistic_Regression.joblib"
+        },
+        "A_baseline__Random_Forest": {
+            "experiment": "A_baseline",
+            "algorithm": "Random_Forest",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 12,
+            "parameters": {
+                "n_estimators": 150,
+                "max_depth": 8,
+                "min_samples_leaf": 10
+            },
+            "threshold": 0.1916606904672049,
+            "validation_average_precision": 0.4246317752414447,
+            "model_file": "MODELS/A_baseline__Random_Forest.joblib"
+        },
+        "A_baseline__XGBoost": {
+            "experiment": "A_baseline",
+            "algorithm": "XGBoost",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 12,
+            "parameters": {
+                "n_estimators": 150,
+                "max_depth": 3,
+                "learning_rate": 0.05
+            },
+            "threshold": 0.20449228584766388,
+            "validation_average_precision": 0.41310439761444984,
+            "model_file": "MODELS/A_baseline__XGBoost.joblib"
+        },
+        "B_station_network__Logistic_Regression": {
+            "experiment": "B_station_network",
+            "algorithm": "Logistic_Regression",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos",
+                "in_degree",
+                "out_degree",
+                "in_degree_centrality",
+                "out_degree_centrality",
+                "betweenness_centrality",
+                "pagerank",
+                "incoming_service_frequency",
+                "outgoing_service_frequency",
+                "historical_station_events"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 21,
+            "parameters": {
+                "C": 1.0
+            },
+            "threshold": 0.25557507662713236,
+            "validation_average_precision": 0.416106514328634,
+            "model_file": "MODELS/B_station_network__Logistic_Regression.joblib"
+        },
+        "B_station_network__Random_Forest": {
+            "experiment": "B_station_network",
+            "algorithm": "Random_Forest",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos",
+                "in_degree",
+                "out_degree",
+                "in_degree_centrality",
+                "out_degree_centrality",
+                "betweenness_centrality",
+                "pagerank",
+                "incoming_service_frequency",
+                "outgoing_service_frequency",
+                "historical_station_events"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 21,
+            "parameters": {
+                "n_estimators": 150,
+                "max_depth": 8,
+                "min_samples_leaf": 10
+            },
+            "threshold": 0.19288306074311826,
+            "validation_average_precision": 0.4264820276706126,
+            "model_file": "MODELS/B_station_network__Random_Forest.joblib"
+        },
+        "B_station_network__XGBoost": {
+            "experiment": "B_station_network",
+            "algorithm": "XGBoost",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos",
+                "in_degree",
+                "out_degree",
+                "in_degree_centrality",
+                "out_degree_centrality",
+                "betweenness_centrality",
+                "pagerank",
+                "incoming_service_frequency",
+                "outgoing_service_frequency",
+                "historical_station_events"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 21,
+            "parameters": {
+                "n_estimators": 150,
+                "max_depth": 3,
+                "learning_rate": 0.05
+            },
+            "threshold": 0.22285541892051697,
+            "validation_average_precision": 0.4158352551174339,
+            "model_file": "MODELS/B_station_network__XGBoost.joblib"
+        },
+        "C_upstream_schedule__Logistic_Regression": {
+            "experiment": "C_upstream_schedule",
+            "algorithm": "Logistic_Regression",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos",
+                "upstream_available",
+                "upstream_sequence_gap",
+                "upstream_scheduled_travel_minutes"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 15,
+            "parameters": {
+                "C": 10.0
+            },
+            "threshold": 0.24300711683623066,
+            "validation_average_precision": 0.4217985642683472,
+            "model_file": "MODELS/C_upstream_schedule__Logistic_Regression.joblib"
+        },
+        "C_upstream_schedule__Random_Forest": {
+            "experiment": "C_upstream_schedule",
+            "algorithm": "Random_Forest",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos",
+                "upstream_available",
+                "upstream_sequence_gap",
+                "upstream_scheduled_travel_minutes"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 15,
+            "parameters": {
+                "n_estimators": 150,
+                "max_depth": 8,
+                "min_samples_leaf": 10
+            },
+            "threshold": 0.18959134120963123,
+            "validation_average_precision": 0.4275450560938079,
+            "model_file": "MODELS/C_upstream_schedule__Random_Forest.joblib"
+        },
+        "C_upstream_schedule__XGBoost": {
+            "experiment": "C_upstream_schedule",
+            "algorithm": "XGBoost",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos",
+                "upstream_available",
+                "upstream_sequence_gap",
+                "upstream_scheduled_travel_minutes"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 15,
+            "parameters": {
+                "n_estimators": 150,
+                "max_depth": 3,
+                "learning_rate": 0.05
+            },
+            "threshold": 0.22415415942668915,
+            "validation_average_precision": 0.4157827170056021,
+            "model_file": "MODELS/C_upstream_schedule__XGBoost.joblib"
+        },
+        "D_network_aware__Logistic_Regression": {
+            "experiment": "D_network_aware",
+            "algorithm": "Logistic_Regression",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos",
+                "in_degree",
+                "out_degree",
+                "in_degree_centrality",
+                "out_degree_centrality",
+                "betweenness_centrality",
+                "pagerank",
+                "incoming_service_frequency",
+                "outgoing_service_frequency",
+                "historical_station_events",
+                "upstream_available",
+                "upstream_sequence_gap",
+                "upstream_scheduled_travel_minutes",
+                "upstream_betweenness",
+                "upstream_pagerank",
+                "upstream_edge_frequency"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 27,
+            "parameters": {
+                "C": 1.0
+            },
+            "threshold": 0.2478760397968599,
+            "validation_average_precision": 0.4272836333299873,
+            "model_file": "MODELS/D_network_aware__Logistic_Regression.joblib"
+        },
+        "D_network_aware__Random_Forest": {
+            "experiment": "D_network_aware",
+            "algorithm": "Random_Forest",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos",
+                "in_degree",
+                "out_degree",
+                "in_degree_centrality",
+                "out_degree_centrality",
+                "betweenness_centrality",
+                "pagerank",
+                "incoming_service_frequency",
+                "outgoing_service_frequency",
+                "historical_station_events",
+                "upstream_available",
+                "upstream_sequence_gap",
+                "upstream_scheduled_travel_minutes",
+                "upstream_betweenness",
+                "upstream_pagerank",
+                "upstream_edge_frequency"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 27,
+            "parameters": {
+                "n_estimators": 150,
+                "max_depth": 8,
+                "min_samples_leaf": 10
+            },
+            "threshold": 0.1839030876859859,
+            "validation_average_precision": 0.4218655659949634,
+            "model_file": "MODELS/D_network_aware__Random_Forest.joblib"
+        },
+        "D_network_aware__XGBoost": {
+            "experiment": "D_network_aware",
+            "algorithm": "XGBoost",
+            "numeric_features": [
+                "scheduled_transfer_minutes",
+                "arrival_hour",
+                "departure_hour",
+                "day_of_week",
+                "is_weekend",
+                "is_peak_hour",
+                "hour_sin",
+                "hour_cos",
+                "in_degree",
+                "out_degree",
+                "in_degree_centrality",
+                "out_degree_centrality",
+                "betweenness_centrality",
+                "pagerank",
+                "incoming_service_frequency",
+                "outgoing_service_frequency",
+                "historical_station_events",
+                "upstream_available",
+                "upstream_sequence_gap",
+                "upstream_scheduled_travel_minutes",
+                "upstream_betweenness",
+                "upstream_pagerank",
+                "upstream_edge_frequency"
+            ],
+            "categorical_features": [
+                "eva",
+                "arrival_train_type",
+                "departure_train_type",
+                "platform_group"
+            ],
+            "predictor_count": 27,
+            "parameters": {
+                "n_estimators": 150,
+                "max_depth": 3,
+                "learning_rate": 0.05
+            },
+            "threshold": 0.22279959917068481,
+            "validation_average_precision": 0.4134858172694891,
+            "model_file": "MODELS/D_network_aware__XGBoost.joblib"
+        }
+    }
+}

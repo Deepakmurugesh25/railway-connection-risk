@@ -1,0 +1,23 @@
+{
+  "processed_rows": {
+    "regional_planned_events.parquet": 1413426,
+    "integrated_railway_events.parquet": 2481314,
+    "train_event_outcomes.parquet": 1413426,
+    "passenger_connections.parquet": 284985
+  },
+  "eligible_proxy_connections": 262546,
+  "positive_proxy_connections": 12459,
+  "both_schedules_available_at_15_minutes": 76568,
+  "preliminary_eligible_and_available": 70898,
+  "preliminary_positive_proxy_labels": 6624,
+  "source_hashes": {
+    "DATASETS\\FEBRUARY_2025\\PLAN\\data-2025-02.parquet": "ae7f4c9de919f5296b1d782ebe8e2e025729891bd257e103a7f5a3c74412aecb",
+    "DATASETS\\FEBRUARY_2025\\CHANGE\\data-2025-02.parquet": "1243ab2fb699a79528b818463f2b71289b03716381dc93fe3768298fdc349a49",
+    "04_data_cleaning_integration.py": "082865d38af9b0c9bae1f617eab1b2d7e5dced48f7f107e463f1e0e27004a48e",
+    "05_train_event_outcomes.py": "04ad1ed9a89107cb5bb1c8bd8bcb5886570dd65cae998949bb3b2342efeb3096",
+    "07_passenger_connection_construction.py": "fc7ec34944f8341c2954f8506a35933b583fd0a4d21c6ff8ef74f79c954b5dd3"
+  },
+  "duckdb_version": "2.0.1",
+  "model_retraining_performed": false,
+  "limitations": "Preliminary availability only; January-frozen graph, feature reconstruction and model evaluation not performed. Historical proxy labels are not observed passenger trips."
+}

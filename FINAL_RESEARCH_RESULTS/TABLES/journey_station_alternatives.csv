@@ -1,0 +1,4 @@
+station_name,connections,route_identified,alternatives_identified,median_departure_gap_minutes,coverage_percentage
+Göttingen,155,155,122,60.0,78.70967741935483
+Hannover Hbf,9517,9517,8598,60.0,90.34359567090469
+Hildesheim Hbf,796,796,747,60.0,93.84422110552764

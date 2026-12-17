@@ -1,0 +1,38 @@
+{
+  "live_snapshot": "continuation\\Phase 25 - Live Operational Validation\\02_RAW_DATA\\gtfsde_realtime_free_20261217T152248Z.pb",
+  "static_timetable": "continuation\\Phase 25 - Live Operational Validation\\02_RAW_DATA\\gtfsde_regional_latest_20261217.zip",
+  "static_stop_id_count_by_pilot": {
+    "hannover hbf": 17,
+    "hildesheim hbf": 10,
+    "göttingen": 6
+  },
+  "static_trip_count": 86926,
+  "static_stop_time_count": 1343981,
+  "per_station_live_to_static_trip_alignment": {
+    "Hannover Hbf": {
+      "realtime_stop_update_records": 172,
+      "unique_realtime_trip_ids": 157,
+      "trip_ids_joining_static_timetable": 97,
+      "trip_id_match_fraction": 0.6178343949044586,
+      "matched_scheduled_stop_time_records": 112,
+      "sample_static_route_short_names": []
+    },
+    "Hildesheim Hbf": {
+      "realtime_stop_update_records": 31,
+      "unique_realtime_trip_ids": 30,
+      "trip_ids_joining_static_timetable": 27,
+      "trip_id_match_fraction": 0.9,
+      "matched_scheduled_stop_time_records": 28,
+      "sample_static_route_short_names": []
+    },
+    "Göttingen": {
+      "realtime_stop_update_records": 43,
+      "unique_realtime_trip_ids": 43,
+      "trip_ids_joining_static_timetable": 42,
+      "trip_id_match_fraction": 0.9767441860465116,
+      "matched_scheduled_stop_time_records": 42,
+      "sample_static_route_short_names": []
+    }
+  },
+  "interpretation": "Identifier-alignment audit only; no model inputs, predictions, validation metrics, or passenger effects were produced."
+}

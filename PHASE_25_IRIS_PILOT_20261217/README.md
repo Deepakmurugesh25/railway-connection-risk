@@ -1,0 +1,37 @@
+# Live railway transfer pilot | 17 December 2026
+
+[Final results and evidence](FINDINGS.md) cover the primary and exploratory predictions. Only the final report snapshot is included here. Times in this note are German local time (CET).
+
+## What was done
+
+A single batch of forecasts ran in shadow mode. No warnings were sent and no train movement was requested. At 18:30:07 the research code closed a batch of 84 prospective transfer opportunities after recording 27 alerts. The 16 incoming stops and 25 departure stops occur at Hannover Hbf, Hildesheim Hbf and Göttingen. One train can appear in many pairs, and the number of people travelling is unknown.
+
+- The public [DB IRIS timetable service](https://iris.noncd.db.de/iris-tts/timetable/) provided 26 schedule snapshots, including 17 pieces of upstream timetable context. The source URLs, request and receipt times, HTTP dates and SHA-256 digests are recorded alongside [the original XML files](original_xml/). This route did not require a key. The earlier OpenBoards login failure remains unresolved.
+- The [study protocol](protocol.json) was frozen locally before scoring. The [locked records](predictions_lock.json) cover that protocol, the [15 predictors and source hashes](inputs.csv), [all forecasts](predictions.csv) and [candidate exclusions](exclusions.json). The original registry, fitted model and scoring code were checked against the earlier project manifest. No training was performed.
+- Actual lead to scheduled arrival at file closure ranged from 18.88 to 75.88 minutes. The prediction_time column denotes the latest allowed time, 15 minutes before arrival. The actual logging time is prediction_logged_utc. The last required input had arrived 81.98–162.64 seconds before file closure, including time spent collecting and batching. Local checksums detect changes against the recorded reference values. They are not independent third-party evidence of the original time.
+- [Independent reconstruction](live_features_audit.json) matched all 1,260 predictor values and 84 alert decisions from the plans. The maximum absolute score difference was approximately 1.11 × 10⁻¹⁶. The [historical mapping audit](mapping_audit.json) separately checks archived feature reconstruction. Both checks concern reproducibility. Predictive performance requires later observations.
+
+## Who was included
+
+The scheduled incoming window was 18:49 inclusive to 19:49 exclusive. The code used the existing regional category names literally and required two different trips at the same station with a planned transfer of 5–60 minutes. Some IRIS train types, including SBH and CAN, fall outside the historical category set. No mapping was guessed. Unknown platforms or unmatched expected upstream events led to abstention. No additional candidate was rejected after the initial filters in this batch. The sample does not cover every train or every feasible journey at these stations.
+
+The upstream method uses the nearest previous different station in the original network, its event sequence, the same trip identifier and the scheduled end of the upstream stop. Of 84 pairs, 65 had an available upstream stop. For a complete path without a preceding monitored station the code uses the original availability indicator and the fitted pipeline's missing-value treatment. The [mapping verification](verify_live_features.py) does not read later outcomes.
+
+All 84 pairs use schedules already received at forecast time. The 22-pair sensitivity subset also satisfies the historical plan-hour convention at the 15-minute cutoff. This subset has 12 Hannover pairs and 10 Hildesheim pairs. It cannot provide evidence for Göttingen. The schedule-only model does not incorporate contemporary delay updates as features.
+
+## How to read the outcome
+
+1. After closing predictions, a baseline set of full changes was captured at 18:30. Automatic collection was scheduled every ten minutes from 18:41 through 21:21 with a three-minute final receipt allowance. Each scheduled round has an entry in [collection_log](collection_log/). A station can be missing if a request failed. The file [latest.json](latest.json) names the most recent report directory. The final evaluation is retained under [reports](reports/).
+2. The matching key is station EVA, full stop identifier and arrival or departure role. For each leg the latest non-empty reported time is considered. Request start, server date and receipt must all reach the later of scheduled and reported time. Earlier reports cannot be relabelled simply because the clock moves forward.
+3. Cancellation evidence at any observed point on a relevant leg disqualifies the pair. Conflicting identities, malformed or missing times and signed delays outside −10 to +180 minutes are excluded. The short fixed follow-up gives the last planned departure only about 38 minutes. Late reports may be missed. Changes that disappeared before the first capture cannot be detected.
+4. Subtract the reported incoming time from the reported departure. A gap strictly below five minutes is positive. Exactly five minutes is negative. The [IRIS schema mirror](https://github.com/highsource/iris-tts-rest/blob/master/iris-tts-rest-swagger-v1.yaml) describes the changed time field ct as an estimate or actual time. Even a later report is a timing proxy. No claim is made that an individual missed a connection.
+5. The main outputs are coverage, reasons for missing outcomes, confusion counts, precision, recall and F1. Average precision and ROC AUC require both classes. Shorter scheduled transfers form the comparison ranking. A dash means not estimable. The additional leave-one-stop-out ranges describe sensitivity to shared trains. They have no confidence level. The single evening, small number of trains, shared stops, incomplete coverage and short observation window preclude population-wide operational conclusions.
+
+## Evidence files and integrity
+
+- Each analysis folder contains all_pairs.csv, evaluation.csv, sources.csv, departure_clusters.csv and summary.json. The all-pairs file retains provisional changed times for auditing. Use only rows marked eligible for evaluation. The smaller evaluation file contains exactly those rows.
+- [watch.py](watch.py) only downloads the scheduled public changes on this date. [report.py](report.py) reads local files and writes the HTML and machine-readable reports. The collector does not transmit model data. Both programs stop automatically. No service is installed. No keys are required.
+- [evaluate.py](evaluate.py) reconstructs the table without contacting the source or altering the locked predictions. [test_evaluation.py](test_evaluation.py) checks six boundary and linkage behaviours using only isolated in-memory test inputs. [supplement.py](supplement.py) computes additional sensitivity information after a report is saved. [evidence_pdf.py](evidence_pdf.py) typesets the selected report using ReportLab. New snapshots are kept separately.
+- The predictions are a locally documented exploratory pilot. This is not a public preregistration or an approved field trial. The retrospective dissertation and its unsigned declaration remain separate. Document the AI-assisted data preparation, code and reporting in accordance with the assessment requirements.
+- [Phase 26 readiness](../PHASE_26_FIELD_READINESS/README.md) records the missing passenger evidence and a proposed design for comparison. No current percentage of passenger disruption reduction can be inferred from this pilot or from the historical hold simulation.
+

@@ -1,0 +1,13 @@
+policy,family,budget,preserved,reduction_pct,mean_hold,passes_pooled_budget,passes_every_station_budget,stations_exceeding
+all_1,all,1.25,1165,17.58756,1.0,True,True,
+all_2,all,2.5,2076,31.34058,2.0,True,True,
+all_3,all,3.75,2735,41.289251,3.0,True,True,
+slack_4_0,slack,1.25,1409,21.271135,0.977712,True,True,
+slack_5_2,slack,2.5,2559,38.632246,2.261794,True,False,Hannover Hbf
+slack_4_10,slack,3.75,3209,48.445048,3.670877,True,False,Hannover Hbf
+risk_2_1,risk,1.25,1798,27.14372,1.288262,False,False,Hannover Hbf
+risk_5_2,risk,2.5,2961,44.701087,2.758637,False,False,Hannover Hbf
+risk_5_0,risk,3.75,3470,52.385266,3.976133,False,False,Hannover Hbf
+hybrid_4_3,hybrid,1.25,1643,24.803744,1.151189,True,False,Hannover Hbf
+hybrid_5_2,hybrid,2.5,2956,44.625604,2.735884,False,False,Hannover Hbf
+hybrid_5_0,hybrid,3.75,3416,51.570048,3.786218,False,False,Hannover Hbf

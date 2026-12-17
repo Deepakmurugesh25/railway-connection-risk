@@ -1,0 +1,2 @@
+test_connections,route_identified,alternative_identified,missed_proxy_connections,missed_with_alternative,missed_without_alternative,mean_departure_gap_minutes,median_departure_gap_minutes
+10468,10468,9467,1064,953,111,63.99580272822665,60.0

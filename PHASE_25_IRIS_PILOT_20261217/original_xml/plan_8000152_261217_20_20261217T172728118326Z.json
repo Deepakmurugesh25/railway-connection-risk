@@ -1,0 +1,13 @@
+{
+  "eva": "08000152",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/plan/8000152/261217/20",
+  "start": "2026-12-17T17:27:27.946180+00:00",
+  "received": "2026-12-17T17:27:28.118326+00:00",
+  "server_date": "2026-12-17T17:27:29+00:00",
+  "sha256": "972812d8226dde95fcb0394c398ef34266fcb4e906fc7fb96a5c0dcb94a2d0d0",
+  "bytes": 14890,
+  "station": "Hannover Hbf",
+  "stops": 42,
+  "kind": "plan",
+  "hour": "261217/20"
+}

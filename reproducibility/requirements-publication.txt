@@ -1,0 +1,7 @@
+# Optional utilities for local manuscript rendering
+python-docx
+reportlab
+pypdf
+pypdfium2
+matplotlib
+Pillow

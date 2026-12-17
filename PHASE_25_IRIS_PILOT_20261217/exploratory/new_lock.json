@@ -1,0 +1,11 @@
+{
+  "closed_utc": "2026-12-17T18:53:41.310316+00:00",
+  "sha256": {
+    "design.json": "0de36142014c67296ee56f423b2922a69783e3f580605202367e8d13ac19d0fc",
+    "new_inputs.csv": "eb8b264413b199dedcb2701334ba6ddd1d30f1e104cf82cbe5e3ded28469574c",
+    "new_predictions.csv": "98fd44e974114d9757d62a53f1d0c7645d3a167c43317d9ed351f4ceedea0966",
+    "screened_out.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "benchmark_sources.json": "c75e056d6aef77ec4b5e476e00fa0425a2d3dc0b7cd34903e2b659a5cec62535",
+    "forecast.py": "d4dc8e7ad92af4678518d03cb4a4c717267c73a3ffa3b39ff44dbf4544251ece"
+  }
+}

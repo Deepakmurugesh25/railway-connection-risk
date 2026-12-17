@@ -1,0 +1,369 @@
+{
+  "model_fits": 39,
+  "configurations": 13,
+  "metric_rows": 78,
+  "comparison_rows": 96,
+  "source_sha256": {
+    "PHASE_18A_HORIZON_AUDIT\\horizon_features.parquet": "4a8b410bb1b181f4afc5fb6a2bfe7bc13150141fb62e0f21ab8c1ed4bc876d9c",
+    "PHASE_18A_HORIZON_AUDIT\\feature_policy.json": "9e758bc2b069c78d65629f7b69305f98a3ca5161c15a024a23c199cc4319f571",
+    "PHASE_18A_HORIZON_AUDIT\\horizon_feature_coverage.csv": "de9ccc0d0e71210636d94c70ac4a016314216dd44546eb97d50ac9645221cbc9",
+    "PROCESSED_DATASETS\\final_ml_dataset.parquet": "2bfb398f6e1c9f5f45c824ad9c416be981f75e016751b063f3c5e32711699eb4",
+    "PROCESSED_DATASETS\\passenger_connections.parquet": "7a07a87a902ca6a8a612c4c0d56fd3eef1107308b28749cc1b15776496f31a18",
+    "PROCESSED_DATASETS\\regional_planned_events.parquet": "0930feb2acadbb6d6e02a551c1851c6a3564086941cca56e282d4d5562bd619d"
+  },
+  "configurations_detail": {
+    "baseline": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "categorical": [
+        "eva",
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "station_network": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos",
+        "in_degree",
+        "out_degree",
+        "in_degree_centrality",
+        "out_degree_centrality",
+        "betweenness_centrality",
+        "pagerank",
+        "incoming_service_frequency",
+        "outgoing_service_frequency",
+        "historical_station_events"
+      ],
+      "categorical": [
+        "eva",
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "upstream": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos",
+        "upstream_available",
+        "upstream_sequence_gap",
+        "upstream_scheduled_travel_minutes"
+      ],
+      "categorical": [
+        "eva",
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "full": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos",
+        "in_degree",
+        "out_degree",
+        "in_degree_centrality",
+        "out_degree_centrality",
+        "betweenness_centrality",
+        "pagerank",
+        "incoming_service_frequency",
+        "outgoing_service_frequency",
+        "historical_station_events",
+        "upstream_available",
+        "upstream_sequence_gap",
+        "upstream_scheduled_travel_minutes"
+      ],
+      "categorical": [
+        "eva",
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "no_degree": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos",
+        "betweenness_centrality",
+        "pagerank",
+        "incoming_service_frequency",
+        "outgoing_service_frequency",
+        "historical_station_events",
+        "upstream_available",
+        "upstream_sequence_gap",
+        "upstream_scheduled_travel_minutes"
+      ],
+      "categorical": [
+        "eva",
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "no_centrality": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos",
+        "in_degree",
+        "out_degree",
+        "in_degree_centrality",
+        "out_degree_centrality",
+        "incoming_service_frequency",
+        "outgoing_service_frequency",
+        "historical_station_events",
+        "upstream_available",
+        "upstream_sequence_gap",
+        "upstream_scheduled_travel_minutes"
+      ],
+      "categorical": [
+        "eva",
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "no_frequency": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos",
+        "in_degree",
+        "out_degree",
+        "in_degree_centrality",
+        "out_degree_centrality",
+        "betweenness_centrality",
+        "pagerank",
+        "upstream_available",
+        "upstream_sequence_gap",
+        "upstream_scheduled_travel_minutes"
+      ],
+      "categorical": [
+        "eva",
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "no_upstream_available": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos",
+        "in_degree",
+        "out_degree",
+        "in_degree_centrality",
+        "out_degree_centrality",
+        "betweenness_centrality",
+        "pagerank",
+        "incoming_service_frequency",
+        "outgoing_service_frequency",
+        "historical_station_events",
+        "upstream_sequence_gap",
+        "upstream_scheduled_travel_minutes"
+      ],
+      "categorical": [
+        "eva",
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "no_upstream_sequence": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos",
+        "in_degree",
+        "out_degree",
+        "in_degree_centrality",
+        "out_degree_centrality",
+        "betweenness_centrality",
+        "pagerank",
+        "incoming_service_frequency",
+        "outgoing_service_frequency",
+        "historical_station_events",
+        "upstream_available",
+        "upstream_scheduled_travel_minutes"
+      ],
+      "categorical": [
+        "eva",
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "no_upstream_travel": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos",
+        "in_degree",
+        "out_degree",
+        "in_degree_centrality",
+        "out_degree_centrality",
+        "betweenness_centrality",
+        "pagerank",
+        "incoming_service_frequency",
+        "outgoing_service_frequency",
+        "historical_station_events",
+        "upstream_available",
+        "upstream_sequence_gap"
+      ],
+      "categorical": [
+        "eva",
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "baseline_no_station_id": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "categorical": [
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "station_network_no_station_id": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos",
+        "in_degree",
+        "out_degree",
+        "in_degree_centrality",
+        "out_degree_centrality",
+        "betweenness_centrality",
+        "pagerank",
+        "incoming_service_frequency",
+        "outgoing_service_frequency",
+        "historical_station_events"
+      ],
+      "categorical": [
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    },
+    "full_no_station_id": {
+      "numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos",
+        "in_degree",
+        "out_degree",
+        "in_degree_centrality",
+        "out_degree_centrality",
+        "betweenness_centrality",
+        "pagerank",
+        "incoming_service_frequency",
+        "outgoing_service_frequency",
+        "historical_station_events",
+        "upstream_available",
+        "upstream_sequence_gap",
+        "upstream_scheduled_travel_minutes"
+      ],
+      "categorical": [
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+      ]
+    }
+  },
+  "parameters": {
+    "Logistic_Regression": {
+      "C": 1.0
+    },
+    "Random_Forest": {
+      "n_estimators": 150,
+      "max_depth": 8,
+      "min_samples_leaf": 10
+    },
+    "XGBoost": {
+      "n_estimators": 150,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    }
+  },
+  "threshold_selection": "validation maximum F1 only",
+  "scope": "Exploratory re-use of January test dates. Static station features encode identity in three stations; cannot isolate a causal feature effect or claim unseen-station generalization. Upstream schedule fields from Phase 18A; original upstream graph fields omitted because they were not reconstructed there. No model selection or tuning on test. No intervention or passenger outcome claims. Constant network_available excluded."
+}

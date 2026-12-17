@@ -1,0 +1,383 @@
+{
+  "scope": "Archived selected connections at the three pilot EVAs. No live predictions or outcomes.",
+  "model": "C_upstream_schedule__Random_Forest",
+  "duckdb": "2.0.1",
+  "sha256": {
+    "RESULTS/ml_model_registry.json": "61fc1e09323e2a188c00497415eef4a8f6926deb7a15aa0532b8b3947279d85c",
+    "PROCESSED_DATASETS/regional_planned_events.parquet": "0930feb2acadbb6d6e02a551c1851c6a3564086941cca56e282d4d5562bd619d",
+    "PROCESSED_DATASETS/final_ml_dataset.parquet": "2bfb398f6e1c9f5f45c824ad9c416be981f75e016751b063f3c5e32711699eb4",
+    "PHASE_21B_FEBRUARY_PREPROCESSING/PROCESSED_DATASETS/regional_planned_events.parquet": "aed3d72cf8a644492ca896374c9c835455bdb54a4746bba70a1cb7264c238f65",
+    "PHASE_21C_TEMPORAL_VALIDATION/february_features.parquet": "806ce5eb571ada74ff20d9556b15fcc8dabc5da25d9db81a7c96398d20f9961f"
+  },
+  "interpretation": [
+    "Incoming and outgoing event IDs and EVA fix the archived cohort. The EVA check confirms a matching plan key.",
+    "The nearest different January archive station in the planned arrival path proposes an upstream ID. The matching plan supplies the departure time, or arrival if departure is absent.",
+    "Archive comparison treats unconfirmed upstream context as unavailable. Live scoring must abstain on incomplete, ambiguous or unverified paths. A complete path with no monitored station supports unavailable context.",
+    "The February export omits upstream EVA. Only January permits a direct check of that extra identifier.",
+    "The archive uses timezone-naive plan snapshots at the scheduled stop hour. This check cannot establish prospective receipt time or daylight-saving handling.",
+    "Counts are connection-weighted. Nulls and the platform category Unknown are separate. Sine and cosine use absolute tolerance 1e-12. Other features require equality including missingness."
+  ],
+  "dictionary": {
+    "evas": 131,
+    "xml_names": 130
+  },
+  "January": {
+    "archive": {
+      "regional_events": 1543350,
+      "stations": 131,
+      "snapshot_at_event_hour": 1543350,
+      "pilot_arrivals": 20142,
+      "pilot_arrivals_with_complete_path_length": 20142
+    },
+    "archived_predictors": {
+      "connections": 47153,
+      "null_counts": {
+        "scheduled_transfer_minutes": 0,
+        "arrival_hour": 0,
+        "departure_hour": 0,
+        "day_of_week": 0,
+        "is_weekend": 0,
+        "is_peak_hour": 0,
+        "hour_sin": 0,
+        "hour_cos": 0,
+        "upstream_available": 0,
+        "upstream_sequence_gap": 30151,
+        "upstream_scheduled_travel_minutes": 30151,
+        "eva": 0,
+        "arrival_train_type": 0,
+        "departure_train_type": 0,
+        "platform_group": 0
+      },
+      "counts": {
+        "eva": {
+          "08000128": 573,
+          "08000152": 42527,
+          "08000169": 4053
+        },
+        "arrival_train_type": {
+          "ENO": 205,
+          "ME": 10416,
+          "NWB": 58,
+          "RB": 3394,
+          "RE": 2277,
+          "S": 28940,
+          "WFB": 1233,
+          "erx": 630
+        },
+        "departure_train_type": {
+          "ENO": 2022,
+          "ME": 5092,
+          "NWB": 71,
+          "RB": 5818,
+          "RE": 923,
+          "S": 24205,
+          "WFB": 4324,
+          "erx": 4698
+        },
+        "platform_group": {
+          "Different": 38301,
+          "Same": 8846,
+          "Unknown": 6
+        },
+        "upstream_available": {
+          "0": 30151,
+          "1": 17002
+        },
+        "upstream_sequence_gap": {
+          "2": 108,
+          "4": 196,
+          "6": 292,
+          "7": 2276,
+          "8": 5463,
+          "9": 3158,
+          "10": 135,
+          "11": 4856,
+          "12": 274,
+          "13": 175,
+          "14": 60,
+          "17": 9,
+          "missing": 30151
+        },
+        "is_peak_hour": {
+          "0": 31936,
+          "1": 15217
+        },
+        "is_weekend": {
+          "0": 37840,
+          "1": 9313
+        }
+      },
+      "minutes_excluding_nulls": {
+        "scheduled_transfer_minutes": {
+          "minimum": 5.0,
+          "median": 17.0,
+          "maximum": 45.0
+        },
+        "upstream_scheduled_travel_minutes": {
+          "minimum": 24.0,
+          "median": 66.0,
+          "maximum": 144.0
+        }
+      },
+      "training_only": {
+        "connections": 27663,
+        "null_counts": {
+          "scheduled_transfer_minutes": 0,
+          "arrival_hour": 0,
+          "departure_hour": 0,
+          "day_of_week": 0,
+          "is_weekend": 0,
+          "is_peak_hour": 0,
+          "hour_sin": 0,
+          "hour_cos": 0,
+          "upstream_available": 0,
+          "upstream_sequence_gap": 17395,
+          "upstream_scheduled_travel_minutes": 17395,
+          "eva": 0,
+          "arrival_train_type": 0,
+          "departure_train_type": 0,
+          "platform_group": 0
+        },
+        "counts": {
+          "eva": {
+            "08000128": 317,
+            "08000152": 24830,
+            "08000169": 2516
+          },
+          "arrival_train_type": {
+            "ENO": 119,
+            "ME": 6055,
+            "NWB": 32,
+            "RB": 1992,
+            "RE": 1318,
+            "S": 16968,
+            "WFB": 812,
+            "erx": 367
+          },
+          "departure_train_type": {
+            "ENO": 1493,
+            "ME": 2979,
+            "NWB": 39,
+            "RB": 3325,
+            "RE": 523,
+            "S": 13942,
+            "WFB": 2509,
+            "erx": 2853
+          },
+          "platform_group": {
+            "Different": 22712,
+            "Same": 4951
+          },
+          "upstream_available": {
+            "0": 17395,
+            "1": 10268
+          },
+          "upstream_sequence_gap": {
+            "2": 60,
+            "4": 110,
+            "6": 286,
+            "7": 1313,
+            "8": 3184,
+            "9": 2104,
+            "10": 81,
+            "11": 2830,
+            "12": 156,
+            "13": 104,
+            "14": 33,
+            "17": 7,
+            "missing": 17395
+          },
+          "is_peak_hour": {
+            "0": 18714,
+            "1": 8949
+          },
+          "is_weekend": {
+            "0": 21259,
+            "1": 6404
+          }
+        },
+        "minutes_excluding_nulls": {
+          "scheduled_transfer_minutes": {
+            "minimum": 5.0,
+            "median": 17.0,
+            "maximum": 45.0
+          },
+          "upstream_scheduled_travel_minutes": {
+            "minimum": 24.0,
+            "median": 66.0,
+            "maximum": 144.0
+          }
+        }
+      }
+    },
+    "upstream_status_by_connection": {
+      "confirmed": 17002,
+      "none_in_archive": 30151
+    },
+    "checks": {
+      "rows_checked": 47153,
+      "distinct_keys": 47153,
+      "valid_schedule_and_cutoff": 47153,
+      "path_name_hits": 17002,
+      "confirmed_gap_and_minutes_exact": 17002,
+      "resolved_without_abstention": 47153,
+      "upstream_eva_disagreements": 0
+    },
+    "archived_value_mismatches": {
+      "scheduled_transfer_minutes": 0,
+      "arrival_hour": 0,
+      "departure_hour": 0,
+      "day_of_week": 0,
+      "is_weekend": 0,
+      "is_peak_hour": 0,
+      "hour_sin": 0,
+      "hour_cos": 0,
+      "upstream_available": 0,
+      "upstream_sequence_gap": 0,
+      "upstream_scheduled_travel_minutes": 0,
+      "eva": 0,
+      "arrival_train_type": 0,
+      "departure_train_type": 0,
+      "platform_group": 0
+    },
+    "archived_features_reproduced": true
+  },
+  "February": {
+    "archive": {
+      "regional_events": 1413426,
+      "stations": 131,
+      "snapshot_at_event_hour": 1413426,
+      "pilot_arrivals": 19145,
+      "pilot_arrivals_with_complete_path_length": 19145
+    },
+    "archived_predictors": {
+      "connections": 70898,
+      "null_counts": {
+        "scheduled_transfer_minutes": 0,
+        "arrival_hour": 0,
+        "departure_hour": 0,
+        "day_of_week": 0,
+        "is_weekend": 0,
+        "is_peak_hour": 0,
+        "hour_sin": 0,
+        "hour_cos": 0,
+        "upstream_available": 0,
+        "upstream_sequence_gap": 43969,
+        "upstream_scheduled_travel_minutes": 43969,
+        "eva": 0,
+        "arrival_train_type": 0,
+        "departure_train_type": 0,
+        "platform_group": 0
+      },
+      "counts": {
+        "eva": {
+          "08000128": 606,
+          "08000152": 65821,
+          "08000169": 4471
+        },
+        "arrival_train_type": {
+          "ENO": 386,
+          "ME": 13982,
+          "NWB": 54,
+          "RB": 4022,
+          "RE": 3212,
+          "S": 45575,
+          "WFB": 2917,
+          "erx": 750
+        },
+        "departure_train_type": {
+          "ENO": 6081,
+          "ME": 7282,
+          "NWB": 63,
+          "RB": 7440,
+          "RE": 1471,
+          "S": 36539,
+          "WFB": 5759,
+          "erx": 6263
+        },
+        "platform_group": {
+          "Different": 59839,
+          "Same": 10999,
+          "Unknown": 60
+        },
+        "upstream_available": {
+          "0": 43969,
+          "1": 26929
+        },
+        "upstream_sequence_gap": {
+          "1": 44,
+          "2": 118,
+          "4": 246,
+          "6": 1841,
+          "7": 3102,
+          "8": 7343,
+          "9": 6697,
+          "10": 291,
+          "11": 6616,
+          "12": 314,
+          "13": 241,
+          "14": 62,
+          "17": 14,
+          "missing": 43969
+        },
+        "is_peak_hour": {
+          "0": 47133,
+          "1": 23765
+        },
+        "is_weekend": {
+          "0": 53091,
+          "1": 17807
+        }
+      },
+      "minutes_excluding_nulls": {
+        "scheduled_transfer_minutes": {
+          "minimum": 5.0,
+          "median": 18.0,
+          "maximum": 55.0
+        },
+        "upstream_scheduled_travel_minutes": {
+          "minimum": 24.0,
+          "median": 66.0,
+          "maximum": 144.0
+        }
+      }
+    },
+    "upstream_status_by_connection": {
+      "confirmed": 26929,
+      "missing_upstream_plan": 3,
+      "none_in_archive": 43966
+    },
+    "checks": {
+      "rows_checked": 70898,
+      "distinct_keys": 70898,
+      "valid_schedule_and_cutoff": 70898,
+      "path_name_hits": 26932,
+      "confirmed_gap_and_minutes_exact": 26929,
+      "resolved_without_abstention": 70895,
+      "missing_context_followup": {
+        "unique_arrivals": 1,
+        "prior_month_plan_found": 1,
+        "first_prior_departure": "2025-01-31 23:11:00",
+        "first_pilot_arrival": "2025-02-01 00:26:00"
+      }
+    },
+    "archived_value_mismatches": {
+      "scheduled_transfer_minutes": 0,
+      "arrival_hour": 0,
+      "departure_hour": 0,
+      "day_of_week": 0,
+      "is_weekend": 0,
+      "is_peak_hour": 0,
+      "hour_sin": 0,
+      "hour_cos": 0,
+      "upstream_available": 0,
+      "upstream_sequence_gap": 0,
+      "upstream_scheduled_travel_minutes": 0,
+      "eva": 0,
+      "arrival_train_type": 0,
+      "departure_train_type": 0,
+      "platform_group": 0
+    },
+    "archived_features_reproduced": true
+  }
+}

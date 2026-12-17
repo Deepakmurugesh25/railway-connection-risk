@@ -1,0 +1,107 @@
+{
+  "source_url": "https://download.gtfs.de/germany/rv_free/latest.zip",
+  "source_page": "https://www.gtfs.de/en/feeds/de_rv/",
+  "license_reference": "https://www.gtfs.de/en/feeds/",
+  "retrieved_at_utc": "2026-12-17T15:26:03.977901+00:00",
+  "http_status": 200,
+  "content_type": "application/zip",
+  "last_modified": "Mon, 14 Dec 2026 11:49:26 GMT",
+  "byte_count": 9333519,
+  "sha256": "5569d76da16c48475228505f7a58023e9607ee59d7dc07dd4db1ff357a5e7338",
+  "local_static_file": "continuation\\Phase 25 - Live Operational Validation\\02_RAW_DATA\\gtfsde_regional_latest_20261217.zip",
+  "stops_table": "stops.txt",
+  "static_stop_rows": 24502,
+  "realtime_snapshot": "continuation\\Phase 25 - Live Operational Validation\\02_RAW_DATA\\gtfsde_realtime_free_20261217T152248Z.pb",
+  "realtime_entities": 120583,
+  "realtime_trip_updates": 120273,
+  "unique_realtime_stop_ids": 192731,
+  "pilot_station_coverage": {
+    "Hannover Hbf": {
+      "static_matching_stop_ids": [
+        "2s2d",
+        "57ez",
+        "58fa",
+        "5n42",
+        "8q6t",
+        "a89b",
+        "a9ki",
+        "aho5",
+        "ainf",
+        "aj2o",
+        "anel",
+        "dovf",
+        "dq1v",
+        "dqox",
+        "dsyy",
+        "j78",
+        "ug4"
+      ],
+      "static_stop_and_child_count": 17,
+      "live_stop_id_count_in_snapshot": 16,
+      "live_stop_ids_in_snapshot": [
+        "2s2d",
+        "57ez",
+        "58fa",
+        "8q6t",
+        "a89b",
+        "a9ki",
+        "aho5",
+        "ainf",
+        "aj2o",
+        "anel",
+        "dovf",
+        "dq1v",
+        "dqox",
+        "dsyy",
+        "j78",
+        "ug4"
+      ]
+    },
+    "Hildesheim Hbf": {
+      "static_matching_stop_ids": [
+        "12o2",
+        "1a1f",
+        "1lvu",
+        "5x7p",
+        "7lxw",
+        "9i0k",
+        "be6q",
+        "bmeo",
+        "eicj",
+        "enaj"
+      ],
+      "static_stop_and_child_count": 10,
+      "live_stop_id_count_in_snapshot": 8,
+      "live_stop_ids_in_snapshot": [
+        "12o2",
+        "5x7p",
+        "7lxw",
+        "9i0k",
+        "be6q",
+        "bmeo",
+        "eicj",
+        "enaj"
+      ]
+    },
+    "Göttingen": {
+      "static_matching_stop_ids": [
+        "4hm6",
+        "4ogt",
+        "4td5",
+        "5ctx",
+        "7ijp",
+        "96j6"
+      ],
+      "static_stop_and_child_count": 6,
+      "live_stop_id_count_in_snapshot": 5,
+      "live_stop_ids_in_snapshot": [
+        "4hm6",
+        "4td5",
+        "5ctx",
+        "7ijp",
+        "96j6"
+      ]
+    }
+  },
+  "interpretation": "Coverage audit only. It does not derive all 15 frozen predictors, score the model, or evaluate passenger impact."
+}

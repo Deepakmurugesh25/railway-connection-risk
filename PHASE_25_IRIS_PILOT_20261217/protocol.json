@@ -1,0 +1,91 @@
+{
+  "created_utc": "2026-12-17T17:30:03.776544+00:00",
+  "scope": "One exploratory shadow batch on public DB IRIS. No dispatch. No passenger outcome or field effectiveness claim.",
+  "window_berlin_half_open": [
+    "2026-12-17T18:49:00+01:00",
+    "2026-12-17T19:49:00+01:00"
+  ],
+  "planned_sites": {
+    "08000152": "Hannover Hbf",
+    "08000169": "Hildesheim Hbf",
+    "08000128": "Göttingen"
+  },
+  "region_types": [
+    "ENO",
+    "ME",
+    "NWB",
+    "RB",
+    "RE",
+    "S",
+    "WFB",
+    "erx"
+  ],
+  "scheduled_gap_minutes_inclusive": [
+    5,
+    60
+  ],
+  "design": "All matching regional stop pairs with distinct train IDs, same EVA. One batch logged at least 15 min before scheduled incoming arrival. Timetable-only inputs. Exclude unknown planned platforms, incomplete paths, ambiguous mappings and unmatched expected stops. No SBH to S conversion. Use historical XML name set, exact previous trip ID, sequence and stop end. No upstream match on a complete path means unavailable as in training.",
+  "availability": "Primary uses actual complete schedule receipts. Also flag compatibility with the archived plan-hour release convention for sensitivity. No outcome-based changes to eligibility, scores or threshold.",
+  "timing_outcome": "Independent latest non-null arrival and departure ct in captured fchg after logging, matched by EVA, full stop ID and role. Require request start, receipt and server date at/after both the respective planned and reported time. Exclude any cancellation, contradictory identity, missing data or delay outside [-10,180] minutes. Positive if departure minus arrival <300 seconds. A reported-time proxy may still be a forecast. Never substitute scheduled or unreported times.",
+  "followup": "Store a baseline fchg after predictions and later complete changes at around ten-minute intervals until 21:21 Berlin plus a final poll (3 min collection grace). Include every recorded update and distinguish latest available interim results from complete follow-up. Late and missing reports stay missing.",
+  "measures": "Coverage and reasons for exclusions, lead times, confusion counts, precision, recall and F1 where defined. AP and ROC AUC only with both labels. Report station and departure clusters, historical schedule-compatible subset, and a simple shortest scheduled transfer ranking. One-hour pilot, no superiority/significance or rollout claims.",
+  "followup_end_berlin": "2026-12-17T21:21:00+01:00",
+  "features": [
+    "scheduled_transfer_minutes",
+    "arrival_hour",
+    "departure_hour",
+    "day_of_week",
+    "is_weekend",
+    "is_peak_hour",
+    "hour_sin",
+    "hour_cos",
+    "upstream_available",
+    "upstream_sequence_gap",
+    "upstream_scheduled_travel_minutes",
+    "eva",
+    "arrival_train_type",
+    "departure_train_type",
+    "platform_group"
+  ],
+  "threshold": 0.18959134120963123,
+  "hashes": {
+    "model_registry": "61fc1e09323e2a188c00497415eef4a8f6926deb7a15aa0532b8b3947279d85c",
+    "frozen_model": "007a960730145f82f6fadb25cd87ed6c8b79948f70656f5a3376ec538a36e228",
+    "frozen_model_scorer": "70228a8299abed0d27704fd73b03a613f82cdf9ae9d18d2d480a4648d1b75374"
+  },
+  "plan_hashes": {
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000049/261217/18": "8787c32ac3a4f0342fb5b406a793537a85bc8bb6c9216197056213edfe5ccd20",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000049/261217/19": "7467de131203ea5f7a0be9f24da37d877419a08c5905504f139a9096b8a76afd",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000128/261217/18": "36471eb38272f9c42c731c9c06df7105e509107eb4b9eb66c3138ba49814aff4",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000128/261217/19": "2d035dfc9d62a8e354d3eb2c231a22bedb9193ac625a0647a3f35b109affde58",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000128/261217/20": "dadbf18e4a3489ef65d9fac7ce2f1217351fc2b9941c6cd3b6bde9bd12b09d23",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000152/261217/17": "dc371eea899c693d380b9d6ad8bb46d275b7b6a8a86e2e3451eeede2125ca5d3",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000152/261217/18": "46115442c55cf8ba845cb72145bd1139cff89e0810e2217526169e8c5be4548e",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000152/261217/19": "65939749b0799f44eb800df347680e7837ee300853c6c365fcbaf268429c5ed8",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000152/261217/20": "972812d8226dde95fcb0394c398ef34266fcb4e906fc7fb96a5c0dcb94a2d0d0",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000162/261217/17": "d85582fe4a7725e44a5733feea989bf61b522685d36aec0d324f06927662fe23",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000162/261217/18": "9230615b91a1bede02cd8a9e3bef666d32893849bd9bd9daf043ac628c37f373",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000162/261217/19": "5e47a82dc3741d6d8d345224c30ea41493efc83ce77c7dd1a6a1a27c47839ecd",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000168/261217/16": "44b225c3590c7ac60476df3630c61be6a7732bc35b198ef25f6a9962a5d97a8f",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000168/261217/17": "b0a5828cbf51b68739e3e1eef86adf1483f61cf72fc4db8ce82a33a33af4379e",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000168/261217/18": "58a0120dfa64dcf5c6b63ea7fcae6fc2328be83700529d6a8e3cd67468cb15ea",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000168/261217/19": "747b0208301462756844263e12ce4bd82454a7366102daf1e183e37e8dbf1b9f",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000169/261217/18": "3aa938eb777405aef821513cf1b24ce6ab4f7234a561496f8d735c0238ba69cb",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000169/261217/19": "ee44ac411e6c9c2e0823436b24cb1457d527df9497023a5c237d913da7c43ee7",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000169/261217/20": "2a43146b3c04795a315f0e77784fbe8f690e9dc70f281ba065f655df1a6e6dfb",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000294/261217/16": "1adb22b2f9013561d6dd8ca6cbbb2fe883ed1ae2081d8db3e49888ef2941d91b",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000294/261217/17": "31167766c2bf26eccaff1ad8fd30bfb717ad182a9ca7fc7c6b2f392831006c9a",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000294/261217/18": "8935c80b37f80a298171826fec2ff81c2f99f007a7683a8435d39e976926c717",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8006552/261217/18": "b0796a74f17bbe4ec29c191761ad3b78fac04e3a0e2106cc09b1654d4a9d3b41",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8006552/261217/19": "93a98f1dff41335b5ccb9412ac780d949bf84f5abdf0467ae07126c45407f7a7",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8010101/261217/17": "f34183cba7a134362fff72fc12e7905fcb263dfb86d0b955212f6377c94f13a5",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8010101/261217/18": "2fd8b97ae0c75417c8c4a74bc6166a760e81de0ce3eaae90bbddac93794393f1"
+  },
+  "source": "https://iris.noncd.db.de/iris-tts/timetable/",
+  "author": "DB IRIS Timetables",
+  "adapter_sha256": {
+    "capture.py": "f7ca6599c732c68f5734c2984c2c67c3fe8fa49fde29ccb895e1c2934dbabc68",
+    "context.py": "fe650f2cd6c20e858b4c21fd096036000250a1e3005facbe11fb9804cf9630d3",
+    "lock_predictions.py": "0f144cd8a96bc0a07b242c8b31df256e4bd4fd424817f75e0136b94c1691907c"
+  }
+}

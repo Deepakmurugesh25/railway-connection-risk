@@ -1,0 +1,13 @@
+{
+  "eva": "08000168",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/plan/8000168/261217/16",
+  "start": "2026-12-17T17:28:34.315090+00:00",
+  "received": "2026-12-17T17:28:34.429690+00:00",
+  "server_date": "2026-12-17T17:28:35+00:00",
+  "sha256": "44b225c3590c7ac60476df3630c61be6a7732bc35b198ef25f6a9962a5d97a8f",
+  "bytes": 3277,
+  "station": "Uelzen",
+  "stops": 10,
+  "kind": "plan",
+  "hour": "261217/16"
+}

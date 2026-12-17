@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Use the repository revision and data attribution when citing this private study."
+title: "Small Delays, Large Consequences: Railway connection risk in German regional rail"
+authors:
+  - name: "Railway connection risk research project"
+type: software
+version: "2026.12.18"

@@ -1,0 +1,13 @@
+model_name,observed_average_precision,lower_95_percentile,upper_95_percentile,valid_replicates,day_blocks,interpretation
+A_baseline__Logistic_Regression,0.35528822978429014,0.31783744117678703,0.40893860757368833,500,5,Exploratory; only five test-day blocks
+A_baseline__Random_Forest,0.3888340806536399,0.3572242432498249,0.4349183664007692,500,5,Exploratory; only five test-day blocks
+A_baseline__XGBoost,0.37494103361847597,0.34341225201282044,0.4210768050564244,500,5,Exploratory; only five test-day blocks
+B_station_network__Logistic_Regression,0.3563989130271996,0.3190447354250907,0.40862340364210253,500,5,Exploratory; only five test-day blocks
+B_station_network__Random_Forest,0.3869648941929257,0.3581425188028932,0.43019361229989833,500,5,Exploratory; only five test-day blocks
+B_station_network__XGBoost,0.3793323337351172,0.34719946279086783,0.4222152382957627,500,5,Exploratory; only five test-day blocks
+C_upstream_schedule__Logistic_Regression,0.3698679746256026,0.33055689411544353,0.4215356279040569,500,5,Exploratory; only five test-day blocks
+C_upstream_schedule__Random_Forest,0.39382053855218013,0.35404916047930224,0.4485844743306505,500,5,Exploratory; only five test-day blocks
+C_upstream_schedule__XGBoost,0.39282154850240353,0.35795854253509607,0.43899236077802306,500,5,Exploratory; only five test-day blocks
+D_network_aware__Logistic_Regression,0.3650960535824914,0.32029162411931317,0.4214770767330553,500,5,Exploratory; only five test-day blocks
+D_network_aware__Random_Forest,0.3829798815498374,0.34273102585367327,0.43573432981516796,500,5,Exploratory; only five test-day blocks
+D_network_aware__XGBoost,0.3908706469840156,0.35747376847415313,0.4384081059875502,500,5,Exploratory; only five test-day blocks

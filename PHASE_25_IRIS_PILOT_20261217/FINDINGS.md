@@ -1,0 +1,21 @@
+# Completed prospective pilot | Research notes for review
+
+**The pilot took place on 17 December 2026 in Germany.** The final results came from public DB IRIS reports through the 21:21 check. The prediction batches and reports were saved locally, with no passenger contact or operational intervention.
+
+## Interpretation for the dissertation
+
+The original manuscript describes a retrospective study. Keep the December pilot distinct from January model testing, February validation and the simulated policies. If including the additional work, qualify the abstract's statement about prospective evaluation, the limitations and the future-work section. The remaining research question concerns reliable operation over many dates and actual passenger outcomes under a tested intervention.
+
+1. The transfer-risk prototype ran during live service. The original Random Forest and all 15 schedule predictors were used without refitting. The unit is a possible transfer. A later reported gap below five minutes defines a positive timing proxy. A report can contain an estimate. No passenger behaviour or verified physical train movement was measured.
+2. In the first, pre-specified batch, reports permitted evaluation of 82 of 84 pairs (97.6%). A cancelled departure at Göttingen excluded two. Of 54 intended station updates, 53 were received. One Hannover request timed out at 20:01. The later records covered every Hannover pair.
+3. At the fixed threshold, the model missed all three short transfers and generated 27 false alerts. The remaining 52 were correctly unflagged. All three positives were at Göttingen and involved two incoming trains. Average precision was 0.049 and ROC AUC 0.519. Ranking shorter scheduled transfers first gave 0.175 and 0.897 respectively. Both rankings were evaluated on the same 82 pairs. The 22-pair schedule-release sensitivity subset contained no positives and no Göttingen pairs.
+4. The secondary test was designed after early results from the first test were known. The new predictions were still logged before the relevant trains were due. Of 31 new opportunities at Hannover and Hildesheim, 28 could be evaluated. One cancelled arrival excluded three. The model identified the single short transfer and produced 10 false alerts. At Hannover, incoming service 83480 and outgoing service 82833 had a scheduled gap of 12 minutes. DB later reported 20:23 and 20:24 respectively. This illustrates early warning potential without establishing reliable detection.
+5. The separate live-change rule had enough data for only 22 of the 31 pairs at prediction time. On those 22 it gave zero alerts and missed the one short transfer. The Random Forest on those same 22 detected it and generated eight false alerts. Five station events are shared with the primary batch. Do not combine the batches to estimate performance. One positive example is insufficient to establish superiority.
+6. No evidence of actual passenger disruption reduction was obtained. No passenger intervention, comparison service or boarding outcomes were available. The effect remains unknown. The next valid study requires comparable observations with and without a real intervention and verified transfer outcomes. A train delay feed cannot provide the counterfactual for passengers.
+
+## Evidence trace
+
+The [primary report](reports/20261217T202109961361Z/summary.json), [second analysis](exploratory/result.json), [independent reconstruction](reports/20261217T202109961361Z/independent_check.json), [original Phase 25 evaluator output](reports/20261217T202109961361Z/kit_verification.json), [second evaluation check](exploratory/kit_verification.json) and [shared-train sensitivity checks](reports/20261217T202109961361Z/supplement.json) document performance. The source schema and processing rules are in [README.md](README.md). Local evidence includes raw XML. The review branch includes the XML and frozen model. See the [reproduction guide](../reproducibility/README.md) for the larger data supplement and adapted files.
+
+This AI-assisted record is provided for review. The university's authorship and disclosure requirements still apply. The original dissertation was left unchanged. This work does not establish operational readiness or satisfy an ethics or originality declaration.
+

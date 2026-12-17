@@ -1,0 +1,13 @@
+{
+  "eva": "08006552",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/plan/8006552/261217/18",
+  "start": "2026-12-17T17:28:42.675613+00:00",
+  "received": "2026-12-17T17:28:42.805199+00:00",
+  "server_date": "2026-12-17T17:28:43+00:00",
+  "sha256": "b0796a74f17bbe4ec29c191761ad3b78fac04e3a0e2106cc09b1654d4a9d3b41",
+  "bytes": 2586,
+  "station": "Wolfsburg Hbf",
+  "stops": 10,
+  "kind": "plan",
+  "hour": "261217/18"
+}

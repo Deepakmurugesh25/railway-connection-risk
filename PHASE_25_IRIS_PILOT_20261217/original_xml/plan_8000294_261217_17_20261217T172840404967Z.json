@@ -1,0 +1,13 @@
+{
+  "eva": "08000294",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/plan/8000294/261217/17",
+  "start": "2026-12-17T17:28:40.229440+00:00",
+  "received": "2026-12-17T17:28:40.404967+00:00",
+  "server_date": "2026-12-17T17:28:41+00:00",
+  "sha256": "31167766c2bf26eccaff1ad8fd30bfb717ad182a9ca7fc7c6b2f392831006c9a",
+  "bytes": 8677,
+  "station": "Osnabrück Hbf",
+  "stops": 23,
+  "kind": "plan",
+  "hour": "261217/17"
+}

@@ -1,0 +1,10 @@
+minimum_transfer_minutes,candidate_connections,labelled_connections,unlabelled_connections,missed_connections,feasible_connections,missed_percentage,small_delay_connections,small_delay_missed,small_delay_missed_percentage,station_name
+3,18116,16941,1175,1234,15707,7.2841,9461,647,6.8386,Göttingen
+3,234692,211345,23347,11470,199875,5.4271,93864,1852,1.9731,Hannover Hbf
+3,24598,23214,1384,535,22679,2.3046,13620,61,0.4479,Hildesheim Hbf
+5,16629,15553,1076,886,14667,5.6967,8588,436,5.0769,Göttingen
+5,229090,206261,22829,12249,194012,5.9386,91582,2001,2.1849,Hannover Hbf
+5,24451,23077,1374,799,22278,3.4623,13545,222,1.639,Hildesheim Hbf
+10,15215,14212,1003,727,13485,5.1154,7832,95,1.213,Göttingen
+10,212181,191148,21033,14685,176463,7.6825,84931,3465,4.0798,Hannover Hbf
+10,21908,20638,1270,899,19739,4.356,12018,221,1.8389,Hildesheim Hbf

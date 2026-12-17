@@ -1,0 +1,58 @@
+{
+    "prediction_horizon_minutes": 15,
+    "baseline_numeric": [
+        "scheduled_transfer_minutes",
+        "arrival_hour",
+        "departure_hour",
+        "day_of_week",
+        "is_weekend",
+        "is_peak_hour",
+        "hour_sin",
+        "hour_cos"
+    ],
+    "baseline_categorical": [
+        "eva",
+        "arrival_train_type",
+        "departure_train_type",
+        "platform_group"
+    ],
+    "network_numeric": [
+        "in_degree",
+        "out_degree",
+        "in_degree_centrality",
+        "out_degree_centrality",
+        "betweenness_centrality",
+        "pagerank",
+        "incoming_service_frequency",
+        "outgoing_service_frequency",
+        "historical_station_events",
+        "network_available",
+        "upstream_available",
+        "downstream_available",
+        "upstream_sequence_gap",
+        "downstream_sequence_gap",
+        "upstream_scheduled_travel_minutes",
+        "downstream_scheduled_travel_minutes",
+        "upstream_betweenness",
+        "downstream_betweenness",
+        "upstream_pagerank",
+        "downstream_pagerank",
+        "upstream_edge_frequency",
+        "downstream_edge_frequency"
+    ],
+    "target": "missed_connection",
+    "metadata": [
+        "station_name",
+        "arrival_event_id",
+        "departure_event_id",
+        "arrival_trip_id",
+        "departure_trip_id",
+        "arrival_planned_time",
+        "departure_planned_time",
+        "prediction_time",
+        "scheduled_transfer_buffer",
+        "upstream_eva",
+        "downstream_eva",
+        "split"
+    ]
+}

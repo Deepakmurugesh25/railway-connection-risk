@@ -1,0 +1,78 @@
+{
+  "scope": "Reconstruction of the locked IRIS pilot features and predictions from saved plans only.",
+  "checks_passed": true,
+  "model": "C_upstream_schedule__Random_Forest",
+  "threshold": 0.18959134120963123,
+  "sklearn": "1.10.0",
+  "sha256": {
+    "prediction_lock": "7034957675675f60156a21980a02d8dd27c964ee040b204469f134769dfddea8",
+    "station_dictionary_source": "0930feb2acadbb6d6e02a551c1851c6a3564086941cca56e282d4d5562bd619d",
+    "model": "007a960730145f82f6fadb25cd87ed6c8b79948f70656f5a3376ec538a36e228",
+    "registry": "61fc1e09323e2a188c00497415eef4a8f6926deb7a15aa0532b8b3947279d85c"
+  },
+  "locked_plan_count": 26,
+  "plan_metadata_sha256_at_verification": {
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000049/261217/18": "59e7ab6e955d324dd422b877aba05ff8c2c2329043c8b33b440fe261aa45a37f",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000049/261217/19": "6555ad6837ae04d6396f764a4646544a9b1753e5022e7f4af52db19fd5a901c6",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000128/261217/18": "de72cee1a0c847e346d4df1b9edcd44ab4f02eb975dfe60c7db119a6994d4e85",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000128/261217/19": "8445b25f06c7796dcdd7889d2e0a2bdb39fd59f667197fec681f3cba41c91e17",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000128/261217/20": "6ec8a739d482d22282604c139a9af79a3ddb85c77a7a4920f28c9b7c7d413e26",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000152/261217/17": "4a75e83304f05e2de97c585281b5296c13af6179457e7905dc88d9d31a484ffc",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000152/261217/18": "da833af8826a26197bb7f8c2fbf16e83048748432ffbdeced09256cbb5f80adc",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000152/261217/19": "0e53a3fcf59db62d00b5ffea5d1834893daaba838abc9f5791432bc5c95db32a",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000152/261217/20": "d0a9378a4fc75238b0fb8c9d50f9fd28a8d420e2a723c5521b09a2a749b45079",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000162/261217/17": "fffdfda0685e067b2b2e0e58f82a9ac47b164a287cc67b9390a6691acd2e3690",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000162/261217/18": "a6729ea4718e0030ff803be52cf281110767b10a71a39e2fc8deda0300421e52",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000162/261217/19": "3281a7437c8941951b42fa710ede4933ec8ea0ae4563c043b0087ce399eb6461",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000168/261217/16": "d11153dbbc4f9ad10e251badf5ab7bb41652b080dc28b005afe828a7114be7fe",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000168/261217/17": "da32d5c93d717c29ed75a2434c4d883e3b69604e085840853cb10f9a787950e9",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000168/261217/18": "dd75733789efc227d14132c9d0eecf9af6c34c4799cef37daf93ef5ccf9de08e",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000168/261217/19": "fc501a4dfa2f8f18ef17e340c9cf5600410acfaeb0d6d24301fb0b1889dac281",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000169/261217/18": "a62c8d3ca9f9df90fa4c22bd776d11069d1e373fa0623f199df60ea0d0bdb5de",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000169/261217/19": "51c5efdbc32c36be891cbb506670e2a602b901420b4c5f3b984aaf8659516940",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000169/261217/20": "624e7c6b03c101c2c3b28cccc6ff3a2b8151189f0a9b0c29d97944ef12982948",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000294/261217/16": "6f442ef937714a8a5afad9e6d325991f08fd881782776ac4126aa3f51fd8cdec",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000294/261217/17": "2692b97e9ed98c5d08296f924cb37f924e8baa0505b528188d8ad84022ff97c7",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8000294/261217/18": "cc8e1bf1947420589f2a35259c90a156c7b5027d78dc2c5be93880d1097e7a42",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8006552/261217/18": "ec05d5c9da76b82deb3ffe842789a9c13fa63cee72d32991c6cf9bdcb66d4185",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8006552/261217/19": "f10e29188fa0b11dc2f7c0879bab1a3879fea07a661b7405370ba95de8d1b01a",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8010101/261217/17": "d8da8aeb1a95c679b8c4152c8675e8c6672e637dd5726fff52bd2fa6402e50ee",
+    "https://iris.noncd.db.de/iris-tts/timetable/plan/8010101/261217/18": "69f96414141b3347efb49d668c9b93ddfa2ff1f0a9ac93699509b68878d9364e"
+  },
+  "matched_candidate_keys": 84,
+  "matched_feature_hashes": 84,
+  "matched_feature_values": 1260,
+  "station_counts": {
+    "Göttingen": 15,
+    "Hannover Hbf": 45,
+    "Hildesheim Hbf": 24
+  },
+  "upstream_available": 65,
+  "archive_hour_compatible": 22,
+  "scheduled_arrival_lead_minutes_at_log_min_max": [
+    18.883536366666664,
+    75.88353636666668
+  ],
+  "scheduled_arrival_lead_minutes_at_lock_min_max": [
+    18.880183383333335,
+    75.88018338333333
+  ],
+  "last_input_receipt_to_log_seconds_min_max": [
+    81.776603,
+    162.434121
+  ],
+  "last_input_receipt_to_lock_seconds_min_max": [
+    81.977782,
+    162.6353
+  ],
+  "cutoff_violations": 0,
+  "positive_flags": 27,
+  "flag_disagreements": 0,
+  "max_absolute_score_difference": 1.1102230246251565e-16,
+  "score_tolerance": 1e-12,
+  "caveats": [
+    "The raw timetable XML hashes are in the locked protocol. Metadata hashes are recorded here at verification. A local clock and file hashes cannot independently certify capture time.",
+    "The prediction_time column denotes the 15-minute cutoff. Lead time uses the actual prediction log or the later lock time. Receipt-to-lock time includes batching.",
+    "This verifies reproducibility within the captured plans. No outcomes, predictive performance or passenger effects were assessed."
+  ]
+}

@@ -2,52 +2,45 @@
 
 **Network-aware machine learning for missed connection risk in German regional rail**
 
-Research evidence repository for supervisor review. The study constructs timing-based connection opportunities from the public Deutsche Bahn dataset (January and February 2025). It compares timetable and network features, temporal and geographical generalisation, and local train-holding counterfactuals. It does **not** measure actual passenger journeys or demonstrate field effectiveness.
+This private research branch covers Hannover Hbf, Hildesheim Hbf and Göttingen. Its unit of analysis is a possible transfer between two trains. A reported transfer gap below five minutes defines a timing failure. The data cannot tell us whether an individual passenger intended to transfer or actually boarded.
 
-## Key results
+## Start here
 
-| Evaluation cohort | Connections | AP | ROC-AUC | Precision | Recall | F1 |
+- [Reproduction guide and test scope](reproducibility/README.md)
+- [Every local source file mapped to a Git path](reproducibility/source_map.csv)
+- [Dataset inventory](data/metadata/datasets.csv) and [Parquet column types](data/metadata/parquet_schema.csv)
+- [Historical results](evidence/PHASE_23/primary_model_comparison.csv) and [historical policy simulation](evidence/PHASE_24B/historical_policy_metrics.csv)
+- [Prospective pilot](PHASE_25_IRIS_PILOT_20261217/FINDINGS.md), [policy results](LIVE_PILOT_POLICY_REPLAY_20261218/policy_results.csv) and [passenger evidence assessment](PHASE_26_FIELD_READINESS/README.md)
+
+From the repository root, run `python -B reproducibility/verify.py` with Python 3.13 for the read-only, standard-library review. No database account, credentials or network access are required. The model is loaded only with the explicit trusted-model option below.
+
+## What was measured
+
+| Cohort | Evaluated pairs | Average precision | ROC AUC | Precision | Recall |
+|---|---:|---:|---:|---:|---:|
+| January 2025 test | 10,468 | 0.3938 | 0.8281 | 35.16% | 54.98% |
+| February, original stations | 70,898 | 0.3976 | 0.8254 | 35.26% | 55.77% |
+| February, additional stations | 562,207 | 0.1873 | 0.8213 | 6.87% | 89.23% |
+
+The Random Forest uses the frozen 15-predictor schedule configuration and the original threshold of 0.18959134120963123. The two February cohorts test different questions. Lower precision at additional stations limits the case for transfer to new locations.
+
+![Results across station groups](evidence/PHASE_23/FIGURES/22_02_geographical_comparison.png)
+
+## Live shadow pilot on 17 December 2026
+
+| Batch | Locked | Eligible | True positives | False positives | True negatives | False negatives |
 |---|---:|---:|---:|---:|---:|---:|
-| January original test | 10,468 | 0.3938 | 0.8281 | 35.16% | 54.98% | 0.4289 |
-| February original stations | 70,898 | 0.3976 | 0.8254 | 35.26% | 55.77% | 0.4320 |
-| February additional stations | 562,207 | 0.1873 | 0.8213 | 6.87% | 89.23% | 0.1276 |
+| Primary | 84 | 82 | 0 | 27 | 52 | 3 |
+| Later exploratory | 31 | 28 | 1 | 10 | 17 | 0 |
 
-Frozen primary model: `C_upstream_schedule__Random_Forest`. AP denotes average precision. The external station sample has lower precision at the unchanged threshold; the primary model is not retrospectively reselected.
+All three primary timing failures went undetected. The exploratory run began after interim results and shared five events with the primary batch. Analyse it separately. The observations cover one evening and reported times may include forecasts. No alerts were sent to passengers or dispatchers.
 
-![Geographical comparison](evidence/PHASE_23/FIGURES/22_02_geographical_comparison.png)
+## Interpreting the policy experiments
 
-The historical February replay uses 70,898 opportunities (a subset already included in the temporal cohort), with 6,624 timing-based failures. The risk-aware policy potentially preserves 3,470 (52.39%) but exceeds its pooled validation holding target. The timetable-aware policy potentially preserves 3,209 (48.45%) within its pooled target, but exceeds it at Hannover separately. These are counterfactual local connection benefits, not passenger savings.
+The February replay reuses the 70,898 original-station pairs. Of 6,624 timing failures, a risk-aware policy could preserve 3,470 under local holding assumptions. It exceeded its pooled validation budget. A timetable-aware policy preserved 3,209 within its pooled budget but exceeded the Hannover budget. In the primary live sample, none of the tested policies could close the observed shortfalls within the five-minute cap. These counts describe simulations. No field intervention, control service or passenger outcomes were observed. Actual passenger disruption reduction remains unmeasured.
 
-![Historical replay](evidence/PHASE_24B/24_01_historical_policy_tradeoff.png)
+![Holding costs and preserved opportunities](evidence/PHASE_24B/24_01_historical_policy_tradeoff.png)
 
-## Repository map
+## Attribution and use
 
-- Numbered Python scripts: original research workflow; preserved names/bytes for path and hash dependencies.
-- `evidence/PHASE_23`: consolidated tables, 39 figures, reports, manifests and limitations.
-- `evidence/PHASE_24B`: historical replay tables, report and two figures.
-- `dataset_manifest.json`: source URLs inferred from dataset structure, local filenames and recorded checksums.
-- `requirements.txt`: versions recorded in the original Windows environment.
-- `verify_evidence.py`: read-only checks of exported evidence; no modelling.
-- `download_data.py`: optional data retrieval with SHA256 validation.
-
-## Quick review (no datasets or package installs required)
-
-```powershell
-python verify_evidence.py
-```
-
-Review the [final findings](evidence/PHASE_23/extended_research_report.txt), [limitations](evidence/PHASE_23/research_limitations.txt), and [historical replay report](evidence/PHASE_24B/historical_replay_report.txt).
-
-## Reproduction notes
-
-Use a fresh Windows working directory and Python 3.13 as recorded in `evidence/PHASE_23/EVIDENCE/15/environment.json`. Keep scripts at the root. Install `requirements.txt` if the exact versions are available; do not silently substitute versions. Original February download files are not included. `python download_data.py --month 2025-01` downloads the January pair and rejects different bytes. Run January phases 01–20 with only the January inputs present (the original scripts discover Parquet files recursively). Then run `python download_data.py --month 2025-02` before Phase 21B. The download helper has not been network-tested in this environment.
-
-Run 01–10, then 11, 11A, 11B, 12–16 in numerical order, followed by 17, 18A–C, 19, 20, 21B–C, 22A–B, 23 and 24B. Phase 21A and 24A were interactive audits, not standalone scripts; their outcomes are documented in the evidence. Some later scripts enforce hashes of the original run and will intentionally stop if recreated outputs differ. Preserve the original local datasets, predictions, and model files for exact replay. The full pipeline has **not** been rerun from this packaged checkout. This export supports reproducibility review, not a guarantee of byte-identical end-to-end reruns.
-
-## Data and academic integrity
-
-Data source: [piebro/deutsche-bahn-data](https://huggingface.co/datasets/piebro/deutsche-bahn-data), reported CC BY 4.0. Original datasets and fitted model binaries are excluded; download only from the source and verify checksums. No code licence is assigned in this package; the researcher must confirm distribution rights. Keep the repository private until university/supervisor approval and review for sensitive material. AI assistance in code, analysis, editing and documentation must be disclosed as required by the university; the GISMA handbook restricts AI use in final assignments unless expressly permitted. This README is a review aid, not a signed originality declaration.
-
-## Limitations
-
-Timing proxies are not observed passenger trips. Earlier horizons have restricted coverage; additional stations are not a nationwide test. January exploratory comparisons reuse test data. Reported final timings may contain existing dispatcher interventions. Local holding costs do not model capacity or propagated delays. Field validation is outstanding. See the full limitations files.
+Read [data attribution and licence scope](DATA_SOURCES.md) before reuse. This branch is a research record. A full retraining run, a multicentre operational rollout and a causal passenger study are outside the verified checks. University rules on ethics, AI assistance, disclosure and authorship still apply. The private manuscript, credentials, approval correspondence and signed documents are excluded.

@@ -1,0 +1,7 @@
+budget,rule,policy,preserved,reduction_pct,mean_hold
+1.25,passes_pooled_budget,hybrid_4_3,1643,24.803744,1.151189
+1.25,passes_every_station_budget,slack_4_0,1409,21.271135,0.977712
+2.5,passes_pooled_budget,slack_5_2,2559,38.632246,2.261794
+2.5,passes_every_station_budget,all_2,2076,31.34058,2.0
+3.75,passes_pooled_budget,slack_4_10,3209,48.445048,3.670877
+3.75,passes_every_station_budget,all_3,2735,41.289251,3.0

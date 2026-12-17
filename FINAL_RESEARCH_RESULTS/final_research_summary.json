@@ -1,0 +1,21 @@
+{
+  "primary_model": "C_upstream_schedule__Random_Forest",
+  "unique_train_events": 1543350,
+  "candidate_connections": 270170,
+  "eligible_proxy_connections": 244891,
+  "ml_connections": 47153,
+  "test_connections": 10468,
+  "test_positive_proxy_labels": 1064,
+  "models_evaluated": 12,
+  "primary_test_ap": 0.39382053855218013,
+  "primary_test_roc_auc": 0.8280987653630034,
+  "primary_test_f1": 0.42888563049853373,
+  "primary_test_accuracy": 0.8511654566297286,
+  "five_minute_scenario_missed": 1922,
+  "five_minute_scenario_alternatives": 1762,
+  "five_minute_conditional_median_departure_gap": 60.0,
+  "png_figures_inventoried": 27,
+  "checks_passed": 170,
+  "model_retraining_performed": false,
+  "test_threshold_optimisation_performed": false
+}

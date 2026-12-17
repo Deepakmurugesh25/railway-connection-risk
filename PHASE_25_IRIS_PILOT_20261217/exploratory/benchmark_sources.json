@@ -1,0 +1,41 @@
+{
+  "08000128": {
+    "eva": "08000128",
+    "url": "https://iris.noncd.db.de/iris-tts/timetable/fchg/8000128",
+    "start": "2026-12-17T18:51:03.091836+00:00",
+    "received": "2026-12-17T18:51:04.437907+00:00",
+    "server_date": "2026-12-17T18:51:04+00:00",
+    "sha256": "f8fb83b002866644763a9ce9b5569447ac7df69d0f38155979d66e97e052ac2e",
+    "bytes": 130317,
+    "station": "Göttingen",
+    "stops": 230,
+    "kind": "fchg",
+    "hour": null
+  },
+  "08000152": {
+    "eva": "08000152",
+    "url": "https://iris.noncd.db.de/iris-tts/timetable/fchg/8000152",
+    "start": "2026-12-17T18:51:00.020235+00:00",
+    "received": "2026-12-17T18:51:00.760647+00:00",
+    "server_date": "2026-12-17T18:51:01+00:00",
+    "sha256": "5126b28a11a160d35e23909c5b0531a5932cc07522314c2e7d05e2d42df45e3e",
+    "bytes": 289071,
+    "station": "Hannover Hbf",
+    "stops": 614,
+    "kind": "fchg",
+    "hour": null
+  },
+  "08000169": {
+    "eva": "08000169",
+    "url": "https://iris.noncd.db.de/iris-tts/timetable/fchg/8000169",
+    "start": "2026-12-17T18:51:01.823477+00:00",
+    "received": "2026-12-17T18:51:02.033971+00:00",
+    "server_date": "2026-12-17T18:51:03+00:00",
+    "sha256": "93d228341660ae0ae2cc240c763ba382a2313152e2b45191c06cf6f530c87910",
+    "bytes": 38803,
+    "station": "Hildesheim Hbf",
+    "stops": 142,
+    "kind": "fchg",
+    "hour": null
+  }
+}

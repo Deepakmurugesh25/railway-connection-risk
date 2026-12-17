@@ -1,0 +1,4 @@
+split,connections,feasible_connections,missed_connections,missed_percentage,first_prediction,last_prediction
+train,27663,24567,3096,11.1918,2025-01-08 00:02:00,2025-01-21 17:11:00
+validation,9022,7919,1103,12.2257,2025-01-22 00:02:00,2025-01-26 17:27:00
+test,10468,9404,1064,10.1643,2025-01-27 00:02:00,2025-01-31 23:38:00

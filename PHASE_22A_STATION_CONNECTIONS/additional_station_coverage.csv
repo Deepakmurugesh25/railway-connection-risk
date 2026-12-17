@@ -1,0 +1,7 @@
+eva,station_name,candidates,eligible_labels,preliminary,overlapping_trip_rows_removed,final_connections,positive_proxy_labels
+08000049,Braunschweig Hbf,72537,69535,14205,0,14205,1361
+08000050,Bremen Hbf,130913,119360,29630,0,29630,2788
+08002549,Hamburg Hbf,60802,54559,19634,0,19634,2409
+08003200,Kassel-Wilhelmshöhe,37154,35234,5306,0,5306,468
+08006552,Wolfsburg Hbf,4060,3944,722,0,722,164
+08098549,Hamburg Hbf,1933201,1773295,492710,0,492710,18030

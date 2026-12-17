@@ -1,0 +1,13 @@
+{
+  "eva": "08000169",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/fchg/8000169",
+  "start": "2026-12-17T19:11:01.854768+00:00",
+  "received": "2026-12-17T19:11:02.042215+00:00",
+  "server_date": "2026-12-17T19:11:03+00:00",
+  "sha256": "eabfa6e9ed49e0cd6045d25a739bffb444958b78dda16eb9738fc6bc72a602eb",
+  "bytes": 39124,
+  "station": "Hildesheim Hbf",
+  "stops": 142,
+  "kind": "fchg",
+  "hour": null
+}

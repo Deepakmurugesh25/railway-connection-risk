@@ -1,0 +1,31 @@
+{
+    "primary_model": "C_upstream_schedule__Random_Forest",
+    "test_connections": 10468,
+    "positive_test_connections": 1064,
+    "test_positive_rate": 0.10164310278945357,
+    "models_evaluated": 12,
+    "primary_test_average_precision": 0.39382053855218013,
+    "primary_test_roc_auc": 0.8280987653630034,
+    "primary_test_f1": 0.42888563049853373,
+    "primary_test_accuracy": 0.8511654566297286,
+    "no_skill_average_precision": 0.10164310278945357,
+    "model_retraining_performed": false,
+    "test_threshold_optimisation_performed": false,
+    "probability_calibration_performed": false,
+    "bootstrap_replicates": 500,
+    "bootstrap_day_blocks": 5,
+    "feature_importance_partition": "validation",
+    "research_limitations": [
+        "Outcomes represent timing-based connection proxies",
+        "Eligible connection selection bias",
+        "Only three pilot stations evaluated",
+        "Only five chronological test dates",
+        "Day-block bootstrap intervals are exploratory",
+        "Dependence may extend across day boundaries",
+        "Earlier dataset-wide exploratory analysis included test dates",
+        "Risk scores are not explicitly calibrated",
+        "Correlated predictors may affect permutation importance",
+        "Snapshot provenance requires verification",
+        "No external or unseen-station validation"
+    ]
+}

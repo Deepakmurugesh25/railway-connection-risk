@@ -1,0 +1,37 @@
+policy,station,connections,baseline_infeasible,preserved,reduction_pct,budget,mean_hold,margin_to_budget,passes_station_budget
+all_1,Hannover Hbf,65821,6160,1056,17.142857,1.25,1.0,0.25,True
+all_1,Hildesheim Hbf,4471,397,94,23.677582,1.25,1.0,0.25,True
+all_1,Göttingen,606,67,15,22.38806,1.25,1.0,0.25,True
+all_2,Hannover Hbf,65821,6160,1864,30.25974,2.5,2.0,0.5,True
+all_2,Hildesheim Hbf,4471,397,182,45.843829,2.5,2.0,0.5,True
+all_2,Göttingen,606,67,30,44.776119,2.5,2.0,0.5,True
+all_3,Hannover Hbf,65821,6160,2472,40.12987,3.75,3.0,0.75,True
+all_3,Hildesheim Hbf,4471,397,227,57.178841,3.75,3.0,0.75,True
+all_3,Göttingen,606,67,36,53.731343,3.75,3.0,0.75,True
+slack_4_0,Hannover Hbf,65821,6160,1367,22.191558,1.25,1.215874,0.034126,True
+slack_4_0,Hildesheim Hbf,4471,397,31,7.808564,1.25,0.115385,1.134615,True
+slack_4_0,Göttingen,606,67,11,16.41791,1.25,0.360248,0.889752,True
+slack_5_2,Hannover Hbf,65821,6160,2429,39.431818,2.5,2.730696,-0.230696,False
+slack_5_2,Hildesheim Hbf,4471,397,96,24.18136,2.5,0.557692,1.942308,True
+slack_5_2,Göttingen,606,67,34,50.746269,2.5,1.086957,1.413043,True
+slack_4_10,Hannover Hbf,65821,6160,2911,47.256494,3.75,3.911069,-0.161069,False
+slack_4_10,Hildesheim Hbf,4471,397,258,64.987406,3.75,2.855769,0.894231,True
+slack_4_10,Göttingen,606,67,40,59.701493,3.75,2.695652,1.054348,True
+risk_2_1,Hannover Hbf,65821,6160,1703,27.646104,1.25,1.560602,-0.310602,False
+risk_2_1,Hildesheim Hbf,4471,397,68,17.128463,1.25,0.310577,0.939423,True
+risk_2_1,Göttingen,606,67,27,40.298507,1.25,0.52795,0.72205,True
+risk_5_2,Hannover Hbf,65821,6160,2828,45.909091,2.5,3.365408,-0.865408,False
+risk_5_2,Hildesheim Hbf,4471,397,98,24.685139,2.5,0.569712,1.930288,True
+risk_5_2,Göttingen,606,67,35,52.238806,2.5,1.13354,1.36646,True
+risk_5_0,Hannover Hbf,65821,6160,3239,52.581169,3.75,4.558331,-0.808331,False
+risk_5_0,Hildesheim Hbf,4471,397,192,48.36272,3.75,2.002404,1.747596,True
+risk_5_0,Göttingen,606,67,39,58.208955,3.75,1.599379,2.150621,True
+hybrid_4_3,Hannover Hbf,65821,6160,1538,24.967532,1.25,1.355008,-0.105008,False
+hybrid_4_3,Hildesheim Hbf,4471,397,72,18.13602,1.25,0.375,0.875,True
+hybrid_4_3,Göttingen,606,67,33,49.253731,1.25,0.869565,0.380435,True
+hybrid_5_2,Hannover Hbf,65821,6160,2823,45.827922,2.5,3.33672,-0.83672,False
+hybrid_5_2,Hildesheim Hbf,4471,397,98,24.685139,2.5,0.567308,1.932692,True
+hybrid_5_2,Göttingen,606,67,35,52.238806,2.5,1.13354,1.36646,True
+hybrid_5_0,Hannover Hbf,65821,6160,3189,51.769481,3.75,4.32644,-0.57644,False
+hybrid_5_0,Hildesheim Hbf,4471,397,192,48.36272,3.75,1.995192,1.754808,True
+hybrid_5_0,Göttingen,606,67,35,52.238806,3.75,1.319876,2.430124,True

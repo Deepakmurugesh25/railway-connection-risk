@@ -1,0 +1,13 @@
+{
+  "eva": "08000049",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/plan/8000049/261217/18",
+  "start": "2026-12-17T17:28:25.846076+00:00",
+  "received": "2026-12-17T17:28:26.023075+00:00",
+  "server_date": "2026-12-17T17:28:27+00:00",
+  "sha256": "8787c32ac3a4f0342fb5b406a793537a85bc8bb6c9216197056213edfe5ccd20",
+  "bytes": 8197,
+  "station": "Braunschweig Hbf",
+  "stops": 26,
+  "kind": "plan",
+  "hour": "261217/18"
+}

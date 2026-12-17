@@ -9,3 +9,5 @@ networkx==3.7
 matplotlib==3.11.2
 joblib==1.6.0
 Pillow
+# ZoneInfo data for Windows-based IRIS evaluation
+tzdata==2026.6

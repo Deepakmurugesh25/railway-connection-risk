@@ -1,0 +1,13 @@
+{
+  "eva": "08000128",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/plan/8000128/261217/18",
+  "start": "2026-12-17T17:27:23.219051+00:00",
+  "received": "2026-12-17T17:27:23.368354+00:00",
+  "server_date": "2026-12-17T17:27:24+00:00",
+  "sha256": "36471eb38272f9c42c731c9c06df7105e509107eb4b9eb66c3138ba49814aff4",
+  "bytes": 6828,
+  "station": "Göttingen",
+  "stops": 21,
+  "kind": "plan",
+  "hour": "261217/18"
+}

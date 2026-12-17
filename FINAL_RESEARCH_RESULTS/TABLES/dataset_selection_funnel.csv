@@ -1,0 +1,8 @@
+stage,records
+Unique train event outcome records,1543350
+Candidate connections,270170
+Eligible timing-based proxy outcomes,244891
+ML-selected connections,47153
+Training connections,27663
+Validation connections,9022
+Test connections,10468

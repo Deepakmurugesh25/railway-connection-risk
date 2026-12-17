@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-17T18:53:38.733841+00:00",
+  "role": "Additional exploratory forecast check after inspecting interim outcomes from a different cohort. No pooling. Services and stations can overlap.",
+  "times_berlin": "Scheduled arrival [20:12,21:00), departure before 21:00, same calendar day. Latest common decision deadline 19:57. Station changes captured 19:51:00 to 19:51:59. Stop follow-up at original 21:21 check plus three minute grace.",
+  "cohort": "All available new pairs across the same three sites with the original category, path, platform, duration, train identity and cutoff rules. Later-than-20:59 planned departures are out of scope. Never change primary scores.",
+  "model": "Frozen original Random Forest with the original 15 features and registry threshold. No current delay input.",
+  "benchmark": "Separate change-time rule. Flag if and only if both reported times are present at 19:51 and departure minus arrival is under five minutes. Abstain on missing, conflicting, cancelled or invalid timestamps. No scheduled fallback.",
+  "outcome": "Use the original primary post-event rule and all captured cancellation evidence since the beginning of collection. Require post-secondary-forecast receipts for either eligible role. Compare counts on observed rows and paired coverage. No claims of independent validation, screening superiority or passenger benefit.",
+  "code": "d4dc8e7ad92af4678518d03cb4a4c717267c73a3ffa3b39ff44dbf4544251ece",
+  "primary_protocol": "3858656356b8bef6657a63975b9b98550fb03cd9a7908db204b1573699aa2910",
+  "threshold": 0.18959134120963123
+}

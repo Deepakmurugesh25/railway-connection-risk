@@ -1,0 +1,6 @@
+transfer_group,connections,missed_connections,missed_percentage
+5-10 min,26840,7758,28.9
+>10-20 min,42848,3633,8.48
+>20-30 min,49182,1525,3.1
+>30-45 min,64907,762,1.17
+>45-60 min,61114,256,0.42

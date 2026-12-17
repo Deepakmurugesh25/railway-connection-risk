@@ -1,0 +1,66 @@
+batch,policy,family,hold_minutes,slack_threshold,risk_threshold,validation_budget,eva,station_name,connections,unique_departures,baseline_infeasible,after_infeasible,preserved_connections,reduction_pct,held_departures,total_holding_minutes,mean_hold_per_departure,held_without_preserved_sample_connections,departures_blocked_by_cutoff,preserved_per_100_holding_minutes,budget_exceeded
+primary,recorded_no_extra_hold,none,0,,,,08000152,Hannover Hbf,45,9,0,0,0,,0,0.0,0.0,0,0,,False
+primary,recorded_no_extra_hold,none,0,,,,08000128,Göttingen,13,6,3,3,0,0.0,0,0.0,0.0,0,0,,False
+primary,recorded_no_extra_hold,none,0,,,,08000169,Hildesheim Hbf,24,9,0,0,0,,0,0.0,0.0,0,0,,False
+primary,all_1,all,1,,,1.25,08000152,Hannover Hbf,45,9,0,0,0,,9,9.0,1.0,9,0,0.0,False
+primary,all_1,all,1,,,1.25,08000128,Göttingen,13,6,3,3,0,0.0,6,6.0,1.0,6,0,0.0,False
+primary,all_1,all,1,,,1.25,08000169,Hildesheim Hbf,24,9,0,0,0,,9,9.0,1.0,9,0,0.0,False
+primary,all_2,all,2,,,2.5,08000152,Hannover Hbf,45,9,0,0,0,,9,18.0,2.0,9,0,0.0,False
+primary,all_2,all,2,,,2.5,08000128,Göttingen,13,6,3,3,0,0.0,6,12.0,2.0,6,0,0.0,False
+primary,all_2,all,2,,,2.5,08000169,Hildesheim Hbf,24,9,0,0,0,,9,18.0,2.0,9,0,0.0,False
+primary,all_3,all,3,,,3.75,08000152,Hannover Hbf,45,9,0,0,0,,9,27.0,3.0,9,0,0.0,False
+primary,all_3,all,3,,,3.75,08000128,Göttingen,13,6,3,3,0,0.0,6,18.0,3.0,6,0,0.0,False
+primary,all_3,all,3,,,3.75,08000169,Hildesheim Hbf,24,9,0,0,0,,9,27.0,3.0,9,0,0.0,False
+primary,slack_4_0,slack,4,0.0,,1.25,08000152,Hannover Hbf,45,9,0,0,0,,0,0.0,0.0,0,0,,False
+primary,slack_4_0,slack,4,0.0,,1.25,08000128,Göttingen,13,6,3,3,0,0.0,0,0.0,0.0,0,0,,False
+primary,slack_4_0,slack,4,0.0,,1.25,08000169,Hildesheim Hbf,24,9,0,0,0,,0,0.0,0.0,0,0,,False
+primary,slack_5_2,slack,5,2.0,,2.5,08000152,Hannover Hbf,45,9,0,0,0,,0,0.0,0.0,0,0,,False
+primary,slack_5_2,slack,5,2.0,,2.5,08000128,Göttingen,13,6,3,3,0,0.0,0,0.0,0.0,0,0,,False
+primary,slack_5_2,slack,5,2.0,,2.5,08000169,Hildesheim Hbf,24,9,0,0,0,,1,5.0,0.5555555555555556,1,0,0.0,False
+primary,slack_4_10,slack,4,10.0,,3.75,08000152,Hannover Hbf,45,9,0,0,0,,2,8.0,0.8888888888888888,2,0,0.0,False
+primary,slack_4_10,slack,4,10.0,,3.75,08000128,Göttingen,13,6,3,3,0,0.0,3,12.0,2.0,3,0,0.0,False
+primary,slack_4_10,slack,4,10.0,,3.75,08000169,Hildesheim Hbf,24,9,0,0,0,,3,12.0,1.3333333333333333,3,0,0.0,False
+primary,risk_2_1,risk,2,,0.18959134120963123,1.25,08000152,Hannover Hbf,45,9,0,0,0,,8,16.0,1.7777777777777777,8,0,0.0,True
+primary,risk_2_1,risk,2,,0.18959134120963123,1.25,08000128,Göttingen,13,6,3,3,0,0.0,0,0.0,0.0,0,0,,False
+primary,risk_2_1,risk,2,,0.18959134120963123,1.25,08000169,Hildesheim Hbf,24,9,0,0,0,,8,16.0,1.7777777777777777,8,0,0.0,True
+primary,risk_5_2,risk,5,,0.22750680604488427,2.5,08000152,Hannover Hbf,45,9,0,0,0,,8,40.0,4.444444444444445,8,0,0.0,True
+primary,risk_5_2,risk,5,,0.22750680604488427,2.5,08000128,Göttingen,13,6,3,3,0,0.0,0,0.0,0.0,0,0,,False
+primary,risk_5_2,risk,5,,0.22750680604488427,2.5,08000169,Hildesheim Hbf,24,9,0,0,0,,6,30.0,3.3333333333333335,6,0,0.0,True
+primary,risk_5_0,risk,5,,0.13558100047679905,3.75,08000152,Hannover Hbf,45,9,0,0,0,,9,45.0,5.0,9,0,0.0,True
+primary,risk_5_0,risk,5,,0.13558100047679905,3.75,08000128,Göttingen,13,6,3,3,0,0.0,5,25.0,4.166666666666667,5,0,0.0,True
+primary,risk_5_0,risk,5,,0.13558100047679905,3.75,08000169,Hildesheim Hbf,24,9,0,0,0,,9,45.0,5.0,9,0,0.0,True
+primary,hybrid_4_3,hybrid,4,5.0,0.3325010516540532,1.25,08000152,Hannover Hbf,45,9,0,0,0,,0,0.0,0.0,0,0,,False
+primary,hybrid_4_3,hybrid,4,5.0,0.3325010516540532,1.25,08000128,Göttingen,13,6,3,3,0,0.0,0,0.0,0.0,0,0,,False
+primary,hybrid_4_3,hybrid,4,5.0,0.3325010516540532,1.25,08000169,Hildesheim Hbf,24,9,0,0,0,,1,4.0,0.4444444444444444,1,0,0.0,False
+primary,hybrid_5_2,hybrid,5,5.0,0.22750680604488427,2.5,08000152,Hannover Hbf,45,9,0,0,0,,1,5.0,0.5555555555555556,1,0,0.0,False
+primary,hybrid_5_2,hybrid,5,5.0,0.22750680604488427,2.5,08000128,Göttingen,13,6,3,3,0,0.0,0,0.0,0.0,0,0,,False
+primary,hybrid_5_2,hybrid,5,5.0,0.22750680604488427,2.5,08000169,Hildesheim Hbf,24,9,0,0,0,,2,10.0,1.1111111111111112,2,0,0.0,False
+primary,hybrid_5_0,hybrid,5,5.0,0.13558100047679905,3.75,08000152,Hannover Hbf,45,9,0,0,0,,1,5.0,0.5555555555555556,1,0,0.0,False
+primary,hybrid_5_0,hybrid,5,5.0,0.13558100047679905,3.75,08000128,Göttingen,13,6,3,3,0,0.0,0,0.0,0.0,0,0,,False
+primary,hybrid_5_0,hybrid,5,5.0,0.13558100047679905,3.75,08000169,Hildesheim Hbf,24,9,0,0,0,,2,10.0,1.1111111111111112,2,0,0.0,False
+exploratory,recorded_no_extra_hold,none,0,,,,08000152,Hannover Hbf,21,6,1,1,0,0.0,0,0.0,0.0,0,0,,False
+exploratory,recorded_no_extra_hold,none,0,,,,08000169,Hildesheim Hbf,7,4,0,0,0,,0,0.0,0.0,0,0,,False
+exploratory,all_1,all,1,,,1.25,08000152,Hannover Hbf,21,6,1,1,0,0.0,6,6.0,1.0,6,0,0.0,False
+exploratory,all_1,all,1,,,1.25,08000169,Hildesheim Hbf,7,4,0,0,0,,4,4.0,1.0,4,0,0.0,False
+exploratory,all_2,all,2,,,2.5,08000152,Hannover Hbf,21,6,1,1,0,0.0,6,12.0,2.0,6,0,0.0,False
+exploratory,all_2,all,2,,,2.5,08000169,Hildesheim Hbf,7,4,0,0,0,,4,8.0,2.0,4,0,0.0,False
+exploratory,all_3,all,3,,,3.75,08000152,Hannover Hbf,21,6,1,1,0,0.0,6,18.0,3.0,6,0,0.0,False
+exploratory,all_3,all,3,,,3.75,08000169,Hildesheim Hbf,7,4,0,0,0,,4,12.0,3.0,4,0,0.0,False
+exploratory,slack_4_0,slack,4,0.0,,1.25,08000152,Hannover Hbf,21,6,1,1,0,0.0,0,0.0,0.0,0,0,,False
+exploratory,slack_4_0,slack,4,0.0,,1.25,08000169,Hildesheim Hbf,7,4,0,0,0,,0,0.0,0.0,0,0,,False
+exploratory,slack_5_2,slack,5,2.0,,2.5,08000152,Hannover Hbf,21,6,1,1,0,0.0,0,0.0,0.0,0,0,,False
+exploratory,slack_5_2,slack,5,2.0,,2.5,08000169,Hildesheim Hbf,7,4,0,0,0,,1,5.0,1.25,1,0,0.0,False
+exploratory,slack_4_10,slack,4,10.0,,3.75,08000152,Hannover Hbf,21,6,1,0,1,100.0,1,4.0,0.6666666666666666,0,0,25.0,False
+exploratory,slack_4_10,slack,4,10.0,,3.75,08000169,Hildesheim Hbf,7,4,0,0,0,,3,12.0,3.0,3,0,0.0,False
+exploratory,risk_2_1,risk,2,,0.18959134120963123,1.25,08000152,Hannover Hbf,21,6,1,1,0,0.0,6,12.0,2.0,6,0,0.0,True
+exploratory,risk_2_1,risk,2,,0.18959134120963123,1.25,08000169,Hildesheim Hbf,7,4,0,0,0,,4,8.0,2.0,4,0,0.0,True
+exploratory,risk_5_2,risk,5,,0.22750680604488427,2.5,08000152,Hannover Hbf,21,6,1,0,1,100.0,6,30.0,5.0,5,0,3.3333333333333335,True
+exploratory,risk_5_2,risk,5,,0.22750680604488427,2.5,08000169,Hildesheim Hbf,7,4,0,0,0,,3,15.0,3.75,3,0,0.0,True
+exploratory,risk_5_0,risk,5,,0.13558100047679905,3.75,08000152,Hannover Hbf,21,6,1,0,1,100.0,6,30.0,5.0,5,0,3.3333333333333335,True
+exploratory,risk_5_0,risk,5,,0.13558100047679905,3.75,08000169,Hildesheim Hbf,7,4,0,0,0,,4,20.0,5.0,4,0,0.0,True
+exploratory,hybrid_4_3,hybrid,4,5.0,0.3325010516540532,1.25,08000152,Hannover Hbf,21,6,1,1,0,0.0,0,0.0,0.0,0,0,,False
+exploratory,hybrid_4_3,hybrid,4,5.0,0.3325010516540532,1.25,08000169,Hildesheim Hbf,7,4,0,0,0,,1,4.0,1.0,1,0,0.0,False
+exploratory,hybrid_5_2,hybrid,5,5.0,0.22750680604488427,2.5,08000152,Hannover Hbf,21,6,1,1,0,0.0,0,0.0,0.0,0,0,,False
+exploratory,hybrid_5_2,hybrid,5,5.0,0.22750680604488427,2.5,08000169,Hildesheim Hbf,7,4,0,0,0,,2,10.0,2.5,2,0,0.0,False
+exploratory,hybrid_5_0,hybrid,5,5.0,0.13558100047679905,3.75,08000152,Hannover Hbf,21,6,1,1,0,0.0,0,0.0,0.0,0,0,,False
+exploratory,hybrid_5_0,hybrid,5,5.0,0.13558100047679905,3.75,08000169,Hildesheim Hbf,7,4,0,0,0,,3,15.0,3.75,3,0,0.0,False

@@ -1,0 +1,58 @@
+{
+  "baseline_numeric": [
+    "scheduled_transfer_minutes",
+    "arrival_hour",
+    "departure_hour",
+    "day_of_week",
+    "is_weekend",
+    "is_peak_hour",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "baseline_categorical": [
+    "eva",
+    "arrival_train_type",
+    "departure_train_type",
+    "platform_group"
+  ],
+  "historical_station_network": [
+    "in_degree",
+    "out_degree",
+    "in_degree_centrality",
+    "out_degree_centrality",
+    "betweenness_centrality",
+    "pagerank",
+    "incoming_service_frequency",
+    "outgoing_service_frequency",
+    "historical_station_events",
+    "network_available"
+  ],
+  "recomputed_upstream_schedule": [
+    "upstream_available",
+    "upstream_sequence_gap",
+    "upstream_scheduled_travel_minutes"
+  ],
+  "target": "missed_connection",
+  "metadata_not_predictors": [
+    "prediction_time",
+    "horizon_minutes",
+    "arrival_plan_snapshot",
+    "departure_plan_snapshot",
+    "upstream_snapshot",
+    "upstream_eva",
+    "split",
+    "station_name",
+    "arrival_event_id",
+    "departure_event_id",
+    "arrival_trip_id",
+    "departure_trip_id",
+    "arrival_planned_time",
+    "departure_planned_time"
+  ],
+  "source_sha256": {
+    "final_ml_dataset.parquet": "2bfb398f6e1c9f5f45c824ad9c416be981f75e016751b063f3c5e32711699eb4",
+    "passenger_connections.parquet": "7a07a87a902ca6a8a612c4c0d56fd3eef1107308b28749cc1b15776496f31a18",
+    "regional_planned_events.parquet": "0930feb2acadbb6d6e02a551c1851c6a3564086941cca56e282d4d5562bd619d"
+  },
+  "scope": "Original ML cohort only; earlier cutoff subsets; train/validation/test dates retained. Historical station network from Jan 1\u20137 per Phase 10. Only recorded schedule snapshot availability, not verified live availability. No new models trained. Tied contradictory upstream travel times excluded. Original cohort and earlier EDA were previously examined; not external validation."
+}

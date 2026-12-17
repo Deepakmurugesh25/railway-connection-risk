@@ -22,3 +22,22 @@ __pycache__/
 *.pem
 *.key
 .vscode/
+
+# Never auto-stage API responses, logs, contact files or field records
+**/openboards_evidence/
+**/runs/
+**/02_RAW_DATA/
+**/01_APPROVALS/
+**/05_MODELS/
+*.log
+*.pb
+*.bin
+*.pfx
+*.p12
+*credentials*
+*secret*
+assignments.csv
+outcomes.csv
+passenger_outcomes.csv
+/tmp/
+/output/

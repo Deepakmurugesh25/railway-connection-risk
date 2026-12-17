@@ -1,0 +1,37 @@
+{
+  "station_ids": {
+    "08000049": "Braunschweig Hbf",
+    "08000050": "Bremen Hbf",
+    "08002549": "Hamburg Hbf",
+    "08098549": "Hamburg Hbf",
+    "08003200": "Kassel-Wilhelmshöhe",
+    "08006552": "Wolfsburg Hbf"
+  },
+  "station_event_counts": {
+    "08000049": 11894,
+    "08000050": 14153,
+    "08002549": 11995,
+    "08003200": 6020,
+    "08006552": 3194,
+    "08098549": 34202
+  },
+  "candidate_connections": 2238667,
+  "eligible_proxy_connections": 2055927,
+  "final_connections": 562207,
+  "positive_proxy_labels": 25220,
+  "model_retraining_performed": false,
+  "source_hashes": {
+    "PHASE_21B_FEBRUARY_PREPROCESSING\\PROCESSED_DATASETS\\train_event_outcomes.parquet": "2c3482c41bbd9785feda8caf3cae1db24309972c15dfd58a9ebacffe3501f933",
+    "PHASE_21B_FEBRUARY_PREPROCESSING\\february_preprocessing_summary.json": "0cb7382f6fc27b37771547a9a33330877d041cc9a8885de0b1879aff1bea9c61",
+    "PROCESSED_DATASETS\\final_ml_dataset.parquet": "2bfb398f6e1c9f5f45c824ad9c416be981f75e016751b063f3c5e32711699eb4",
+    "PROCESSED_DATASETS\\station_network_features.parquet": "4cb015d6221072ee930dbe95a84f6c3d217154a5f88f05f5ddf1ee854d4dbeb8",
+    "PHASE_21C_TEMPORAL_VALIDATION\\temporal_validation_summary.json": "290e82a28cbc07a828eb478747fde03cc17795ab59ef3bb2382ef69cb8309321",
+    "07_passenger_connection_construction.py": "fc7ec34944f8341c2954f8506a35933b583fd0a4d21c6ff8ef74f79c954b5dd3"
+  },
+  "limitations": [
+    "EVA identifiers retained separately, including two Hamburg Hbf identifiers; not six distinct physical stations.",
+    "Stations absent from supervised January sample but included in historical graph.",
+    "Outcomes are timing-based connection proxies, not observed passenger trips.",
+    "Additional stations are selected for availability; model evaluation not yet performed."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "eva": "08000152",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/fchg/8000152",
+  "start": "2026-12-17T18:51:00.020235+00:00",
+  "received": "2026-12-17T18:51:00.760647+00:00",
+  "server_date": "2026-12-17T18:51:01+00:00",
+  "sha256": "5126b28a11a160d35e23909c5b0531a5932cc07522314c2e7d05e2d42df45e3e",
+  "bytes": 289071,
+  "station": "Hannover Hbf",
+  "stops": 614,
+  "kind": "fchg",
+  "hour": null
+}

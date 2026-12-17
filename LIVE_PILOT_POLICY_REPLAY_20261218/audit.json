@@ -1,0 +1,20 @@
+{
+  "executed_utc": "2026-12-17T20:39:35.072443+00:00",
+  "scope": "Exploratory post-hoc simulation of reported transfer times. No dispatch and no measured passenger effects.",
+  "policy_evaluations": 26,
+  "station_evaluations": 65,
+  "passenger_effect": null,
+  "order": "Separate cohorts. Each batch contains one no-extra-hold reference and twelve frozen policies.",
+  "sha256": {
+    "PHASE_20_INTERVENTION_OPTIMISATION\\validation_selected_policies.csv": "e56caab3dc0b82bda19d78d0433fcd777c46b6e4e7a8b8c209e5ba0e1278bb1d",
+    "24B_historical_disruption_replay.py": "2cc85007655c2bbcaeb36d2a8fb8e5ed521f363d534163683c20ee49c6bb52a7",
+    "PHASE_25_IRIS_PILOT_20261217\\predictions.csv": "ae2bd6360d353c3b3b13d47154432bc7baf11a157705c214ece0455d1ae637a8",
+    "PHASE_25_IRIS_PILOT_20261217\\exploratory\\new_predictions.csv": "98fd44e974114d9757d62a53f1d0c7645d3a167c43317d9ed351f4ceedea0966",
+    "PHASE_25_IRIS_PILOT_20261217\\reports\\20261217T202109961361Z\\all_pairs.csv": "929e5f4117924be4da30193360290b6ff5c3dbf544f8f322d6c72a035e510bb1",
+    "PHASE_25_IRIS_PILOT_20261217\\exploratory\\followup.csv": "62a03aa754d65f9a88ed5ed16bd8e7c503b26b9785643fc943a1679da81984ef",
+    "LIVE_PILOT_POLICY_REPLAY_20261218\\replay.py": "ba23117a5e81f9fc92eb5aaf5c6da249f525758375b36f136a70028f29c42717",
+    "LIVE_PILOT_POLICY_REPLAY_20261218\\policy_results.csv": "0af9480227549725a66f565db5f849221d64d3f6c9faf9cdf2b7e15715d301d1",
+    "LIVE_PILOT_POLICY_REPLAY_20261218\\station_results.csv": "21731b8a7f6b020ed34c5bdc8b91531742f5453bd9c7035956b86c9cd57373fb",
+    "LIVE_PILOT_POLICY_REPLAY_20261218\\short_transfers.csv": "304d5ae52c9731f0f5f75e5d8443d4c69b61944e2290fade636b1db0ab453670"
+  }
+}

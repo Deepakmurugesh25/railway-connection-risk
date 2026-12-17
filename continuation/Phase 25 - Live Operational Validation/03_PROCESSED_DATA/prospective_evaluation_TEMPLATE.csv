@@ -1,0 +1,1 @@
+eva,arrival_event_id,departure_event_id,scheduled_arrival_utc,cutoff_utc,latest_feature_received_utc,prediction_logged_utc,outcome_observed_utc,model_sha256,risk_score,actual_proxy_label

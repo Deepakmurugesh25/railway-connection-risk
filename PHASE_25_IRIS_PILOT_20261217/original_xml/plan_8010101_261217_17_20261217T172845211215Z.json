@@ -1,0 +1,13 @@
+{
+  "eva": "08010101",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/plan/8010101/261217/17",
+  "start": "2026-12-17T17:28:45.038191+00:00",
+  "received": "2026-12-17T17:28:45.211215+00:00",
+  "server_date": "2026-12-17T17:28:46+00:00",
+  "sha256": "f34183cba7a134362fff72fc12e7905fcb263dfb86d0b955212f6377c94f13a5",
+  "bytes": 12823,
+  "station": "Erfurt Hbf",
+  "stops": 37,
+  "kind": "plan",
+  "hour": "261217/17"
+}

@@ -1,0 +1,13 @@
+{
+  "eva": "08000128",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/fchg/8000128",
+  "start": "2026-12-17T19:01:23.493083+00:00",
+  "received": "2026-12-17T19:01:23.821487+00:00",
+  "server_date": "2026-12-17T19:01:24+00:00",
+  "sha256": "c4ff4be3e74ad2fe5ad97bea54b8eb4eb18773ed9949a957462aa4f16860f403",
+  "bytes": 131142,
+  "station": "Göttingen",
+  "stops": 230,
+  "kind": "fchg",
+  "hour": null
+}

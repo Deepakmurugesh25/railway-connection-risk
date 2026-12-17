@@ -1,0 +1,13 @@
+{
+  "eva": "08000162",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/plan/8000162/261217/17",
+  "start": "2026-12-17T17:28:30.758902+00:00",
+  "received": "2026-12-17T17:28:30.890054+00:00",
+  "server_date": "2026-12-17T17:28:31+00:00",
+  "sha256": "d85582fe4a7725e44a5733feea989bf61b522685d36aec0d324f06927662fe23",
+  "bytes": 5543,
+  "station": "Herford",
+  "stops": 14,
+  "kind": "plan",
+  "hour": "261217/17"
+}

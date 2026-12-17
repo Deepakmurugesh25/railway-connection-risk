@@ -1,0 +1,5 @@
+experiment,numeric_features,categorical_features,total_features
+A_baseline,8,4,12
+B_station_network,18,4,22
+C_upstream_schedule,11,4,15
+D_network_aware,24,4,28

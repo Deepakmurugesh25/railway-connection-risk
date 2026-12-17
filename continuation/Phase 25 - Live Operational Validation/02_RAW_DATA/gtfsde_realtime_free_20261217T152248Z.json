@@ -1,0 +1,18 @@
+{
+  "source_url": "https://realtime.gtfs.de/realtime-free.pb",
+  "source_name": "GTFS.DE free GTFS-Realtime stream",
+  "license_reference": "https://www.gtfs.de/en/realtime/",
+  "retrieved_at_utc": "2026-12-17T15:22:48.177216+00:00",
+  "http_status": 200,
+  "content_type": "application/x-protobuf",
+  "byte_count": 23073666,
+  "sha256": "b26912642f1c04fef7462237ab0b2cb131c6c6bef41d0c074da28d0ce89b57cc",
+  "response_headers": {
+    "ETag": "\"1601382-662d5f54d4076\"",
+    "Last-Modified": "Thu, 17 Dec 2026 15:22:23 GMT"
+  },
+  "local_snapshot": "continuation\\Phase 25 - Live Operational Validation\\02_RAW_DATA\\gtfsde_realtime_free_20261217T152248Z.pb",
+  "interpretation": "One public feed snapshot; not prospective validation and not passenger-impact evidence.",
+  "protobuf_parse": "unavailable_or_failed",
+  "error": "ModuleNotFoundError: No module named 'google'"
+}

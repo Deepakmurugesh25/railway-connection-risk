@@ -1,0 +1,9 @@
+{
+  "closed_utc": "2026-12-17T17:30:07.188997+00:00",
+  "sha256": {
+    "protocol.json": "3858656356b8bef6657a63975b9b98550fb03cd9a7908db204b1573699aa2910",
+    "inputs.csv": "ffa59daffe7f79ab515a335ef9ab5df3c173275c88b9359560b0ef527d31b133",
+    "exclusions.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "predictions.csv": "ae2bd6360d353c3b3b13d47154432bc7baf11a157705c214ece0455d1ae637a8"
+  }
+}

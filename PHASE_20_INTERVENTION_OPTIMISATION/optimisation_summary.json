@@ -1,0 +1,28 @@
+{
+  "primary_model": "C_upstream_schedule__Random_Forest",
+  "original_classifier_threshold": 0.18959134120963123,
+  "validation_connections": 9022,
+  "test_connections": 10468,
+  "validation_policy_candidates": 79,
+  "selected_policies": 12,
+  "test_scenario_rows": 108,
+  "checks_passed": 34,
+  "source_sha256": {
+    "PROCESSED_DATASETS\\final_ml_validation.parquet": "6751fe280a82cd966733f6a43f589ff716bf0f8ca40fba9ca65b59d4904d51f6",
+    "PROCESSED_DATASETS\\final_ml_test.parquet": "24d2fe42a2975df20710f4446917ffd3c1ac8eba55b8f5400a5f324088566487",
+    "RESULTS\\ml_validation_predictions.parquet": "5461f2b3af029f8035917740afcec0715927b842942f658e7c3762db0e5f60f8",
+    "RESULTS\\ml_test_predictions.parquet": "3bf73ab6925b6d9b81dfdf9fbe904f319e73d46dce48fc02b50663cec77847f7",
+    "RESULTS\\ml_model_registry.json": "61fc1e09323e2a188c00497415eef4a8f6926deb7a15aa0532b8b3947279d85c",
+    "PHASE_17_MITIGATION\\mitigation_scenarios.csv": "9bfa287443c9b1ae8fcf1ca85cea90f52e19bd6bfdb182ddc146ecaf740401de"
+  },
+  "limitations": [
+    "Exploratory offline local holding experiment; prior test sample already analysed in earlier phases.",
+    "Policies selected on validation by mean preserved candidate opportunities across 3, 5, 10 and 15 minute equal-weight scenario delays; no test-based policy selection or model tuning.",
+    "Holding budgets are mean minutes per sampled local departure, inclusive of zero holds. They constrain validation selection; test excess is reported, not corrected.",
+    "Candidate policy grid: fixed holds 1\u20135 minutes, slack thresholds 0/2/5/10 minutes, risk thresholds from validation departure-level score quantiles and original frozen classifier threshold, hybrid uses slack <=5 AND risk cutoff. Zero hold always allowed.",
+    "Risk scores and timetable features are frozen. A single fixed hold per local departure uses the maximum risk or minimum scheduled slack of sampled incoming candidates. No realised labels or realised delay are used by the policy.",
+    "Simulated incoming delays are common to all candidates; outgoing trains initially on time. Minimum transfer 5 minutes. Benefit counts candidate opportunities, not passengers; cost is local departure holding minutes, not actual passenger or network cost.",
+    "No operational constraints, passenger demand, downstream propagation, real rerouting or field validation. No real-world disruption reduction claim. Test comparisons are descriptive and not independent external validation.",
+    "Supervisory approval and required AI/code disclosure remain necessary."
+  ]
+}

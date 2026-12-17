@@ -1,0 +1,15 @@
+{
+  "n": 82,
+  "positive": 3,
+  "average_precision": 0.04927673874926944,
+  "roc_auc": 0.5189873417721519,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "tn": 52,
+  "fp": 27,
+  "fn": 3,
+  "tp": 0,
+  "min_scheduled_lead_minutes": 18.883536366666664,
+  "scope": "prospective timing-proxy evaluation only; input provenance requires separate audit"
+}

@@ -1,0 +1,13 @@
+model_name,max_score_difference,label_differences
+A_baseline__Logistic_Regression,0.0,0
+A_baseline__Random_Forest,2.220446049250313e-16,1
+A_baseline__XGBoost,0.0,0
+B_station_network__Logistic_Regression,0.0,0
+B_station_network__Random_Forest,1.1102230246251565e-16,0
+B_station_network__XGBoost,0.0,0
+C_upstream_schedule__Logistic_Regression,0.0,0
+C_upstream_schedule__Random_Forest,2.220446049250313e-16,0
+C_upstream_schedule__XGBoost,0.0,0
+D_network_aware__Logistic_Regression,0.0,0
+D_network_aware__Random_Forest,1.6653345369377348e-16,0
+D_network_aware__XGBoost,0.0,0

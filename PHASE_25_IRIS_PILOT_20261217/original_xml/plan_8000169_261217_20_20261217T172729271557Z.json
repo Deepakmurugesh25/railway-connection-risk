@@ -1,0 +1,13 @@
+{
+  "eva": "08000169",
+  "url": "https://iris.noncd.db.de/iris-tts/timetable/plan/8000169/261217/20",
+  "start": "2026-12-17T17:27:29.173036+00:00",
+  "received": "2026-12-17T17:27:29.271557+00:00",
+  "server_date": "2026-12-17T17:27:30+00:00",
+  "sha256": "2a43146b3c04795a315f0e77784fbe8f690e9dc70f281ba065f655df1a6e6dfb",
+  "bytes": 3103,
+  "station": "Hildesheim Hbf",
+  "stops": 11,
+  "kind": "plan",
+  "hour": "261217/20"
+}
