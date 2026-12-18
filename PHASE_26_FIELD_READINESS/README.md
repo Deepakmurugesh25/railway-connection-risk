@@ -4,6 +4,14 @@
 
 The [historical replay](../evidence/PHASE_24B/historical_replay_report.txt) counts possible transfers under hypothetical holds. It cannot establish who intended to transfer, boarded or arrived late. [DB connection assessments](https://developer-docs.deutschebahn.com/doku/ris-connections-10686902) report predicted feasibility and dispatch status. [Bundestag reply 21/2573, question 5](https://dserver.bundestag.de/btd/21/025/2102573.pdf#page=5) gives annual passenger-weighted long-distance figures for Hannover and reports a regional passenger data gap. Neither links this intervention to passenger outcomes.
 
+## Public evidence and outcome status
+
+The Lower Saxony government reported in parliamentary printed paper 18/10669 that it had no counts of failed scheduled transfers for the requested 2020–2021 period. The 2025 federal response also reported that regional passenger missed-connection information was unavailable to DB InfraGO. The nine Hannover long-distance rates are retained in the [context table](../data/auxiliary/Hannover_long_distance_context_2016_2024.csv). They cannot identify an effect of the regional framework.
+
+The historical replay estimates a potential benefit of 3,209 restored timing opportunities out of 6,624 (48.45%) under its pooled budget. In the prospective primary batch, all three timing failures remained unrecoverable under the five-minute hold cap. There were zero verified regional passenger outcomes or assigned operational intervention groups in the study. A passenger effect estimate and its sign are therefore unknown.
+
+Source: [Lower Saxony parliament, document 18/10669](https://www.landtag-niedersachsen.de/drucksachen/drucksachen_18_12500/10501-11000/18-10669.pdf#page=10) and [Federal parliament, document 21/2573, question 5](https://dserver.bundestag.de/btd/21/025/2102573.pdf#page=5).
+
 ## Proposed design for review
 
 Before any pilot, obtain the applicable GISMA ethics clearance, supervisor review and operator permission. Freeze eligibility, consent and data handling, safe actions, overrides, power, follow-up, cancellation rules and observation dates. This proposal has no operational authority.
