@@ -1,0 +1,10 @@
+station,year,scope,passenger_weighted_connection_success_pct,source,source_url,role
+Hannover Hbf,2016,DB Fernverkehr to DB Fernverkehr,88,"Bundestag 21/2573, question 5, p. 5",https://dserver.bundestag.de/btd/21/025/2102573.pdf#page=5,Descriptive context only. No regional intervention or control arm.
+Hannover Hbf,2017,DB Fernverkehr to DB Fernverkehr,88,"Bundestag 21/2573, question 5, p. 5",https://dserver.bundestag.de/btd/21/025/2102573.pdf#page=5,Descriptive context only. No regional intervention or control arm.
+Hannover Hbf,2018,DB Fernverkehr to DB Fernverkehr,85,"Bundestag 21/2573, question 5, p. 5",https://dserver.bundestag.de/btd/21/025/2102573.pdf#page=5,Descriptive context only. No regional intervention or control arm.
+Hannover Hbf,2019,DB Fernverkehr to DB Fernverkehr,88,"Bundestag 21/2573, question 5, p. 5",https://dserver.bundestag.de/btd/21/025/2102573.pdf#page=5,Descriptive context only. No regional intervention or control arm.
+Hannover Hbf,2020,DB Fernverkehr to DB Fernverkehr,89,"Bundestag 21/2573, question 5, p. 5",https://dserver.bundestag.de/btd/21/025/2102573.pdf#page=5,Descriptive context only. No regional intervention or control arm.
+Hannover Hbf,2021,DB Fernverkehr to DB Fernverkehr,86,"Bundestag 21/2573, question 5, p. 5",https://dserver.bundestag.de/btd/21/025/2102573.pdf#page=5,Descriptive context only. No regional intervention or control arm.
+Hannover Hbf,2022,DB Fernverkehr to DB Fernverkehr,83,"Bundestag 21/2573, question 5, p. 5",https://dserver.bundestag.de/btd/21/025/2102573.pdf#page=5,Descriptive context only. No regional intervention or control arm.
+Hannover Hbf,2023,DB Fernverkehr to DB Fernverkehr,83,"Bundestag 21/2573, question 5, p. 5",https://dserver.bundestag.de/btd/21/025/2102573.pdf#page=5,Descriptive context only. No regional intervention or control arm.
+Hannover Hbf,2024,DB Fernverkehr to DB Fernverkehr,81,"Bundestag 21/2573, question 5, p. 5",https://dserver.bundestag.de/btd/21/025/2102573.pdf#page=5,Descriptive context only. No regional intervention or control arm.

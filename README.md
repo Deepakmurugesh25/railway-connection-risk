@@ -1,8 +1,13 @@
-# Small Delays, Large Consequences
+# Small Delays, Large Consequences: A Network-Aware Machine Learning Framework for Predicting Missed Passenger Connections and Assessing Downstream Journey Risk in German Regional Rail
 
-**Network-aware machine learning for missed connection risk in German regional rail**
+This local edition brings the complete research record into the local main branch. The private online repository and the original [study revision](https://github.com/Deepakmurugesh25/railway-connection-risk/tree/2fb9b821780fa443860abc457b853b3617f309c5) remain unchanged. The regional study centres on Hannover Hbf, Hildesheim Hbf and Göttingen. Its outcome is a reported gap below five minutes for a potential transfer. Individual boarding was unobserved.
 
-This private research branch covers Hannover Hbf, Hildesheim Hbf and Göttingen. Its unit of analysis is a possible transfer between two trains. A reported transfer gap below five minutes defines a timing failure. The data cannot tell us whether an individual passenger intended to transfer or actually boarded.
+## What this edition adds
+
+- The [secondary evidence folder](data/auxiliary/README.md) contains two contact-free GTFS.DE extracts and a nine-year Hannover long-distance series. The extracts reproduce the original identifier tests. The annual percentages are contextual only.
+- [The fitted registry](RESULTS/ml_model_registry.json) and [candidate configurations](RESULTS/final_ml_feature_configuration.json) explain Table 4.2. The four configurations proposed 12, 22, 15 and 28 inputs. Removing the constant network_available column where present left 12, 21, 15 and 27. The selected Random Forest retained all 15 inputs.
+- The supplied local working directory also includes the eleven verified large files in their study paths. They are outside Git history. A new clone requires the [original private data release](https://github.com/Deepakmurugesh25/railway-connection-risk/releases/tag/thesis-data-20261218) or the existing local Large_railway_data.zip.
+- The [updated inventory](data/metadata/datasets.csv) lists 335 distributed files tracked here, 11 large files and two unmodified diagnostic sources retained separately. The original data release contains its original inventory. No field outcomes or approvals were added.
 
 ## Start here
 
