@@ -1,0 +1,16 @@
+PASS | 78 project source records, 76 Python files compiled, 335 data hashes
+PASS: 104 evidence hashes, 39 figure hashes, 2 historical figures present; 3 model rows and 13 replay rows reconciled.
+PASS: original phase script syntax checks. No model fits or operational intervention performed.
+PASS | 15 predictors, threshold and model digest. XML reconstruction 26 plans, 53 updates, 82/84 eligible, 0 TP and 27 FP.
+PASS | Zero passenger records and no effect estimate.
+PASS | January train / validation / test [27663, 9022, 10468] time ordered, distinct pair keys and 15-minute cutoff
+Rank check | archived 0.393820538552/0.828098765363, fresh 0.393820538552/0.828098765363, delta score 2.22e-16
+PASS | January n=10468 AP=0.39382054 AUC=0.82809877 max score delta=2.2e-16
+Rank check | archived 0.397606474757/0.825429695550, fresh 0.397606474757/0.825429695550, delta score 1.11e-16
+PASS | February n=70898 AP=0.39760647 AUC=0.82542970 max score delta=1.1e-16
+Rank check | archived 0.187274599698/0.821318601928, fresh 0.187296133992/0.821318599750, delta score 2.22e-16
+PASS | Additional stations in February n=562207 AP=0.18727460 AUC=0.82131860 max score delta=2.2e-16
+PASS | 84 shadow scores from locked features. Max score delta=1.1e-16
+PASS | 31 shadow scores from locked features. Max score delta=5.6e-17
+PASS | Six boundary tests, exploratory XML reconstruction 28/31 eligible, 1 TP and 10 FP. Five shared events. No pooling.
+PASS | Recomputed historical and two live-sample policy tables. These are simulations.

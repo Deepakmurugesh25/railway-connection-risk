@@ -1,0 +1,11 @@
+{
+  "seed": 20261218,
+  "replicates": 10000,
+  "dates": 28,
+  "percentiles_2_5_50_97_5": [
+    45.98193973948824,
+    48.45719852717035,
+    51.21636520087625
+  ],
+  "scope": "Day-block sensitivity of simulated restoration. No passenger inference."
+}

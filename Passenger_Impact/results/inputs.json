@@ -1,0 +1,11 @@
+{
+  "PHASE_21B_FEBRUARY_PREPROCESSING/PROCESSED_DATASETS/passenger_connections.parquet": "e6dd019a4ff13c01c20a012692ff87d01e5f1652e84c8a320cb8d38cfa36df10",
+  "PHASE_21C_TEMPORAL_VALIDATION/february_predictions.parquet": "602992f2b2c2cb93c2a5d17d74d4ba01cd707b7d2a1b01c7462a0c6476e02ff9",
+  "PHASE_20_INTERVENTION_OPTIMISATION/validation_selected_policies.csv": "e56caab3dc0b82bda19d78d0433fcd777c46b6e4e7a8b8c209e5ba0e1278bb1d",
+  "PHASE_21B_FEBRUARY_PREPROCESSING/PROCESSED_DATASETS/train_event_outcomes.parquet": "2c3482c41bbd9785feda8caf3cae1db24309972c15dfd58a9ebacffe3501f933",
+  "PHASE_22A_STATION_CONNECTIONS/eligible_station_connections.parquet": "89360091ddc4826633782af797f15b7582a3e66649cf0720b470f7d886042191",
+  "data/auxiliary/GTFS_DE_regional_20261217_no_contacts.zip": "4f2a8f9203e9b8ee7b0a349010a0b74d2e2f63d1520c97a4b0eb40b7a083dc4f",
+  "PHASE_24B_HISTORICAL_REPLAY/historical_replay_summary.json": "73318a3bd7bfe01583b5e3fc27ed28ca701ae4245e7d4f77d22d49d511f947e4",
+  "PHASE_25_IRIS_PILOT_20261217/exploratory/followup.csv": "62a03aa754d65f9a88ed5ed16bd8e7c503b26b9785643fc943a1679da81984ef",
+  "PHASE_26_FIELD_READINESS/audit_field.py": "3d331948fda96ba71bdb6fee686305d88f50830a3ae54ae584c96eebe3313c58"
+}

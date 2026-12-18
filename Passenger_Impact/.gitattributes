@@ -1,0 +1,11 @@
+forecast_18/*.csv -text
+forecast_18/*.json -text
+results/*.csv -text
+results/*.json -text
+results/*.png binary
+*.py -text
+*.svg -text
+*.md -text
+*.txt -text
+*.csv -text
+*.json -text

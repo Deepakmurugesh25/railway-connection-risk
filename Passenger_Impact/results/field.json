@@ -1,0 +1,12 @@
+{
+  "status": "no_assigned_clusters_or_passenger_observations",
+  "assignments": 0,
+  "outcomes": 0,
+  "baseline_rate": null,
+  "intervention_rate": null,
+  "absolute_benefit_pp": null,
+  "relative_reduction": null,
+  "confidence_interval": null,
+  "observed_waiting_minutes_saved": null,
+  "verified_downstream_harm": null
+}

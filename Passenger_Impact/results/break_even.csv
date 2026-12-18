@@ -1,0 +1,6 @@
+residual_min,conditional_terminal_gain_min,break_even_per_onboard_single_hold,break_even_per_mean_load_four_holds
+0,65,0.06153846,0.24615385
+1,64,0.06250000,0.25000000
+2,63,0.06349206,0.25396825
+3,62,0.06451613,0.25806452
+4,61,0.06557377,0.26229508

@@ -1,5 +1,17 @@
 # Small Delays, Large Consequences: A Network-Aware Machine Learning Framework for Predicting Missed Passenger Connections and Assessing Downstream Journey Risk in German Regional Rail
 
+## Dissertation and passenger impact evaluation · 18 December 2026
+
+[Dissertation PDF](Impact_Edition/Deepak_Murugesh_GH1039545_Dissertation.pdf) · [Editable Word document](Impact_Edition/Deepak_Murugesh_GH1039545_Dissertation.docx) · [Abstract](Impact_Edition/Deepak_Murugesh_GH1039545_Abstract.pdf) · [Complete package](Impact_Edition/GH1039545_Impact_Edition.zip)
+
+[Passenger impact report](Impact_Edition/Passenger_Impact_Evaluation.pdf) · [Verification checklist](Impact_Edition/Verification_Checklist.md) · [Research code and data tables](Passenger_Impact/) · [Source inventory](Passenger_Impact/inventory.csv) · [Code ZIP](Impact_Edition/GitHub_ready_Passenger_Impact.zip)
+
+The February simulation restored 3,209 of 6,624 short transfer intervals (48.45%). Actual passenger disruption reduction remains unmeasured. The 18 December forecast extension records 15 forecasts at closure. Subsequent follow-up is separate.
+
+The files and checksums preserve the edition as prepared before upload. References to local publication status in the archived checklist and supplement describe that earlier point in time. This private commit adds those files to the repository. The declaration remains unsigned.
+
+## Research baseline
+
 This private repository contains the complete dissertation evidence on its main branch. The [original study revision](https://github.com/Deepakmurugesh25/railway-connection-risk/tree/2fb9b821780fa443860abc457b853b3617f309c5) identifies the archived model and live pilot. The current edition adds the supplementary evidence and corrects the candidate and fitted predictor counts. The regional study centres on Hannover Hbf, Hildesheim Hbf and Göttingen. Its outcome is a reported gap below five minutes for a potential transfer. Individual boarding was unobserved.
 
 ## Dissertation evidence and data access

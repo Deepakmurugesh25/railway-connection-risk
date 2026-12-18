@@ -1,0 +1,37 @@
+{
+  "assumption": "Göttingen as illustrative destination only. Regional services scheduled on 17 December 2026.",
+  "arrival_report": "2026-12-17T20:23:00+01:00",
+  "departure_report": "2026-12-17T20:24:00+01:00",
+  "held_departure": "20:28",
+  "first_alternative": "21:36:00",
+  "conditional_departure_difference_min": 68.0,
+  "original_path": [
+    "Hannover Hbf",
+    "Sarstedt",
+    "Nordstemmen",
+    "Elze(Han)",
+    "Banteln",
+    "Alfeld(Leine)",
+    "Freden(Leine)",
+    "Kreiensen",
+    "Einbeck-Salzderhelden",
+    "Northeim(Han)",
+    "Nörten-Hardenberg",
+    "Göttingen"
+  ],
+  "alternative_path": [
+    "Hannover Hbf",
+    "Sarstedt",
+    "Nordstemmen",
+    "Elze(Han)",
+    "Banteln",
+    "Alfeld(Leine)",
+    "Freden(Leine)",
+    "Kreiensen",
+    "Einbeck-Salzderhelden",
+    "Northeim(Han)",
+    "Nörten-Hardenberg",
+    "Göttingen"
+  ],
+  "scheduled_arrival_difference_min": 65.0
+}
